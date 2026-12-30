@@ -1,0 +1,60 @@
+
+=== q27
+SD FN D: S=1.000 D=0.000 O=0.000 counts={'S': 57}
+SD FN S: S=1.000 D=0.000 O=0.000 counts={'S': 57}
+SD NF D: S=1.000 D=0.000 O=0.000 counts={'S': 57}
+SD NF S: S=1.000 D=0.000 O=0.000 counts={'S': 57}
+DS FN D: S=0.860 D=0.140 O=0.000 counts={'S': 49, 'D': 8}
+DS FN S: S=0.807 D=0.193 O=0.000 counts={'S': 46, 'D': 11}
+DS NF D: S=0.561 D=0.439 O=0.000 counts={'S': 32, 'D': 25}
+DS NF S: S=0.614 D=0.386 O=0.000 counts={'S': 35, 'D': 22}
+SD role S all-denom 1.0
+SD role D all-denom 0.0
+SD role O all-denom 0.0
+SD S|chose,S/D 1.0 D|chose,S/D 0.0
+DS role S all-denom 0.7105
+DS role D all-denom 0.2895
+DS role O all-denom 0.0
+DS S|chose,S/D 0.7105 D|chose,S/D 0.2895
+SD FN D-rate 0.0 S-rate 1.0
+SD NF D-rate 0.0 S-rate 1.0
+SD ident D D-rate 0.0 S-rate 1.0
+SD ident S D-rate 0.0 S-rate 1.0
+DS FN D-rate 0.1667 S-rate 0.8333
+DS NF D-rate 0.4123 S-rate 0.5877
+DS ident D D-rate 0.2895 S-rate 0.7105
+DS ident S D-rate 0.2895 S-rate 0.7105
+CIs 10k:
+DS_dir 28.95 [+19.12,+36.65]
+DS_spk 71.05 [+63.36,+80.93]
+dir_sens_DS-SD 28.95 [+19.12,+36.65]
+
+=== qw
+SD FN D: S=1.000 D=0.000 O=0.000 counts={'S': 57}
+SD FN S: S=1.000 D=0.000 O=0.000 counts={'S': 57}
+SD NF D: S=1.000 D=0.000 O=0.000 counts={'S': 57}
+SD NF S: S=1.000 D=0.000 O=0.000 counts={'S': 57}
+DS FN D: S=0.684 D=0.316 O=0.000 counts={'S': 39, 'D': 18}
+DS FN S: S=0.614 D=0.386 O=0.000 counts={'D': 22, 'S': 35}
+DS NF D: S=0.526 D=0.474 O=0.000 counts={'S': 30, 'D': 27}
+DS NF S: S=0.404 D=0.596 O=0.000 counts={'D': 34, 'S': 23}
+SD role S all-denom 1.0
+SD role D all-denom 0.0
+SD role O all-denom 0.0
+SD S|chose,S/D 1.0 D|chose,S/D 0.0
+DS role S all-denom 0.557
+DS role D all-denom 0.443
+DS role O all-denom 0.0
+DS S|chose,S/D 0.557 D|chose,S/D 0.443
+SD FN D-rate 0.0 S-rate 1.0
+SD NF D-rate 0.0 S-rate 1.0
+SD ident D D-rate 0.0 S-rate 1.0
+SD ident S D-rate 0.0 S-rate 1.0
+DS FN D-rate 0.3509 S-rate 0.6491
+DS NF D-rate 0.5351 S-rate 0.4649
+DS ident D D-rate 0.3947 S-rate 0.6053
+DS ident S D-rate 0.4912 S-rate 0.5088
+CIs 10k:
+DS_dir 44.3 [+34.82,+51.47]
+DS_spk 55.7 [+48.53,+65.20]
+dir_sens_DS-SD 44.3 [+34.82,+51.47]

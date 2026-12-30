@@ -1,0 +1,37 @@
+group 1 arms ['expBINT1_dspro_DS_NF_free_b2', 'expBINT1_glmH_DS_FN_free_b2', 'expBINT1_glmH_SD_NF_free_b2', 'expBINT2_dspro_SD_FN_free_b2', 'expBINT2_glmH_DS_NF_free_b2']
+expBINT1_dspro_DS_NF_free_b2 attempt 1 rc 0 {
+ "tag": "BINT_expBINT1_dspro_DS_NF_free_b2",
+ "tasks": 57,
+ "match": 34.2123,
+ "count": 57
+}
+
+expBINT1_glmH_DS_FN_free_b2 attempt 1 rc 0 {
+ "tag": "BINT_expBINT1_glmH_DS_FN_free_b2",
+ "tasks": 57,
+ "match": 47.3665,
+ "count": 57
+}
+
+expBINT1_glmH_SD_NF_free_b2 attempt 1 rc 0 {
+ "tag": "BINT_expBINT1_glmH_SD_NF_free_b2",
+ "tasks": 57,
+ "match": 35.964,
+ "count": 57
+}
+
+expBINT2_dspro_SD_FN_free_b2 attempt 1 rc 0 {
+ "tag": "BINT_expBINT2_dspro_SD_FN_free_b2",
+ "tasks": 57,
+ "match": 29.8246,
+ "count": 57
+}
+
+expBINT2_glmH_DS_NF_free_b2 attempt 1 rc 0 {
+ "tag": "BINT_expBINT2_glmH_DS_NF_free_b2",
+ "tasks": 57,
+ "match": 46.4918,
+ "count": 57
+}
+
+GROUP_DONE 1

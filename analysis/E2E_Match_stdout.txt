@@ -1,0 +1,59 @@
+=== End-to-end Match (0-100), BINT 57 tasks x GLM/DeepSeek ===
+
+Model glmH
+SD FN run1 33.33 run2 31.58 avg 32.46
+SD NF run1 35.96 run2 35.09 avg 35.53
+DS FN run1 47.37 run2 42.98 avg 45.18
+DS NF run1 50.88 run2 46.49 avg 48.68
+overall mean 40.46
+SWAP pairs {'n': 456, 'mean_a': 38.816, 'mean_b': 42.105, 'mean_diff': 3.289, 'mean_abs': 7.018, 'improve': 27, 'degrade': 11, 'tie': 418, 'improve_rate': 0.059, 'degrade_rate': 0.024, 'tie_rate': 0.917} trans {'miss->hit': 22, 'miss->miss': 264, 'hit->hit': 162, 'hit->miss': 8}
+REPEAT pairs {'n': 228, 'mean_a': 41.886, 'mean_b': 39.035, 'mean_diff': -2.851, 'mean_abs': 8.114, 'improve': 8, 'degrade': 15, 'tie': 205, 'improve_rate': 0.035, 'degrade_rate': 0.066, 'tie_rate': 0.899} trans {'miss->miss': 131, 'hit->miss': 12, 'hit->hit': 80, 'miss->hit': 5}
+swap signed mean NF-FN avg-runs 3.29
+BOOT:
+swap_abs 7.02 [4.17,10.51]
+swap_mean 3.29 [0.46,6.50]
+swap_impr 5.92 [3.60,8.73]
+swap_degr 2.41 [0.81,4.62]
+rep_abs 8.11 [5.04,11.68]
+rep_mean -2.85 [-6.52,0.96]
+rep_impr 3.51 [1.53,5.77]
+rep_degr 6.58 [3.06,10.10]
+abs_diff -109.65 [-204.08,-26.04]
+signed_swap_avg 3.29 [0.46,6.50]
+
+Model dspro
+SD FN run1 31.58 run2 29.82 avg 30.7
+SD NF run1 32.46 run2 32.46 avg 32.46
+DS FN run1 44.74 run2 44.74 avg 44.74
+DS NF run1 34.21 run2 33.33 avg 33.77
+overall mean 35.42
+SWAP pairs {'n': 456, 'mean_a': 37.719, 'mean_b': 33.114, 'mean_diff': -4.605, 'mean_abs': 7.895, 'improve': 8, 'degrade': 33, 'tie': 415, 'improve_rate': 0.018, 'degrade_rate': 0.072, 'tie_rate': 0.91} trans {'hit->hit': 141, 'miss->hit': 7, 'miss->miss': 279, 'hit->miss': 29}
+REPEAT pairs {'n': 228, 'mean_a': 35.746, 'mean_b': 35.088, 'mean_diff': -0.658, 'mean_abs': 3.289, 'improve': 4, 'degrade': 5, 'tie': 219, 'improve_rate': 0.018, 'degrade_rate': 0.022, 'tie_rate': 0.961} trans {'hit->miss': 5, 'hit->hit': 75, 'miss->miss': 144, 'miss->hit': 4}
+swap signed mean NF-FN avg-runs -4.61
+BOOT:
+swap_abs 7.89 [3.72,11.70]
+swap_mean -4.61 [-8.00,-0.71]
+swap_impr 1.75 [0.00,4.09]
+swap_degr 7.24 [3.49,10.50]
+rep_abs 3.29 [0.99,6.13]
+rep_mean -0.66 [-2.05,0.69]
+rep_impr 1.75 [0.00,4.17]
+rep_degr 2.19 [0.81,3.85]
+abs_diff 460.53 [131.58,745.19]
+signed_swap_avg -4.61 [-8.00,-0.71]
+
+By score:
+glmH SD swap_abs 3.07 swap_mean 3.07 swap_impr/degr 3.9 0.0 rep_abs 3.07 rep_mean -1.32
+glmH DS swap_abs 10.96 swap_mean 3.51 swap_impr/degr 7.9 4.8 rep_abs 13.16 rep_mean -4.39
+dspro SD swap_abs 3.51 swap_mean 1.75 swap_impr/degr 2.6 1.8 rep_abs 3.51 rep_mean -0.88
+dspro DS swap_abs 12.28 swap_mean -10.96 swap_impr/degr 0.9 12.7 rep_abs 3.07 rep_mean -0.44
+
+O subset:
+dspro 1 SD FN O 4 O_match_mean 25.0 O_ids ['hr_1_45', 'local_govt_in_alabama_2', 'music_1_84']
+dspro 1 SD NF O 2 O_match_mean 25.0 O_ids ['local_govt_in_alabama_2', 'store_product_21']
+dspro 1 DS FN O 3 O_match_mean 66.67 O_ids ['hr_1_45', 'local_govt_in_alabama_2', 'school_player_1']
+dspro 1 DS NF O 4 O_match_mean 25.0 O_ids ['customer_complaints_38', 'local_govt_in_alabama_2', 'products_gen_characteristics_72']
+dspro 2 SD FN O 2 O_match_mean 0.0 O_ids ['hr_1_45', 'products_gen_characteristics_72']
+dspro 2 SD NF O 2 O_match_mean 0.0 O_ids ['customer_complaints_38', 'store_product_21']
+dspro 2 DS FN O 2 O_match_mean 100.0 O_ids ['local_govt_in_alabama_2', 'school_player_1']
+dspro 2 DS NF O 7 O_match_mean 14.29 O_ids ['college_1_48', 'local_govt_in_alabama_2', 'match_season_19']

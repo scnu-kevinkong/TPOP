@@ -1,0 +1,546 @@
+[
+ {
+  "question": "Which firm funded ClickThings along with China.com, Psilos Group, and the organization where Michael Block was managing partner?",
+  "datum_id": "cqa_h_0",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Which electric company was involved in the FERC hearing presided by the judge in May of 2001, who also ruled on Gray Davis's claim of $9 billion in refunds?",
+  "datum_id": "cqa_h_1",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "The person who said that the generators would only respond when their \"golden eggs\", the plants they own\" were taken away is a consumer advocate at an organization based in which city?",
+  "datum_id": "cqa_h_2",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Which organization both filed court briefs supporting Enron's arguments about the role of the Federal Energy Regulatory Commission and joined ELCON and  Enron Power Marketing in petitioning for the proper coordination of transmission facilities?",
+  "datum_id": "cqa_h_3",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "The male FERC appointee who, along with Nora Mead Brownell, would possibly be more receptive to intervention than the current chairman is from what state?",
+  "datum_id": "cqa_h_4",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "The Houston-based supplier that Governor Davis struggled with, included in a roast of the Governor wherein he mimicked the Mafia boss from the Sopranos, split what two categorizes of its business into separate entities as a response to the Texas deregulation plan?",
+  "datum_id": "cqa_h_5",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Who is head of the power group (New York) at the company where Kristin Lindow is the VP and lead analyst for India?",
+  "datum_id": "cqa_h_6",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Are Bernadette Tansey and Rob Stutzman both conservatives?",
+  "datum_id": "cqa_h_7",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "What financial backer in Tilion has also invested in Icarian?",
+  "datum_id": "cqa_h_8",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Which investor backed Kestrel Solutions and also contributed towards $20 million in convertible debt for Princeton eCom in the April before it acquired Quicken Bill Manager?",
+  "datum_id": "cqa_h_9",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "The investors backing TeraLogic are Citicorp, Sony, Creative Technology, Levensohn Capital Management, Mitsubishi Electric, New York Life, Vertex Management, and a venture capital firm headquartered in which California city?",
+  "datum_id": "cqa_h_10",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "What paper was associated with the URL's www.hotcoco.com and www.cctimes.com?",
+  "datum_id": "cqa_h_11",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Did financial adviser Joe Fichera comment on both investment risk with regards to bond rates and a deal for San Diego Gas and Electric's transmission lines?",
+  "datum_id": "cqa_h_12",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Which investor backed Aventail and participated in Allegis's mezzanine round of funding?",
+  "datum_id": "cqa_h_13",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Which firm has provided funding to both Everypath and MeshNetworks?",
+  "datum_id": "cqa_h_14",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Which firm has invested in both Akara and YottaYotta?",
+  "datum_id": "cqa_h_15",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Do Elena Schmid and Stephanie McCorkle have the same role at their companies?",
+  "datum_id": "cqa_h_16",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Where is The Utility Reform Network, also referred to by its initials, headquartered?",
+  "datum_id": "cqa_h_17",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Who has been Director of Business Development for both Williams Gas Pipeline West and Kern River?",
+  "datum_id": "cqa_h_18",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Which political party did the previous governor identify with, who enforced the deregulation plan in this state where Mark Baldassare reported of the current governor's approval rating falling from 63 percent to 46 percent?",
+  "datum_id": "cqa_h_19",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "In CARE's lawsuit against the California DWR, the DWR was accused of acting as an unauthorized designated representative for an organization that was encouraged for years by which energy company to invest in long-term contracts rather than depending on the spot market?",
+  "datum_id": "cqa_h_20",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "The man who forwarded an e-mail he received from Tamara Johnson on 4/25/2001 had a message concerning him left with what person, claiming he would approach someone in his organization about summer load reduction?",
+  "datum_id": "cqa_h_21",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Which industry sector contributed heavily to its treasury in the state where Bill Jones served as Secretary of State?",
+  "datum_id": "cqa_h_22",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "In what city did the PUC administrative law judge who presented an electricity rate proposal similar to Loretta Lynch's oversee an evidentiary hearing on the implementation of a 3-cent-per-kilowatt-hour increase?",
+  "datum_id": "cqa_h_23",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "The commission accused Williams and the entity that along with Williams Energy Marketing & Trading reached an $8 million settlement with the commission of generating less power to drive up electricity prices in what months?",
+  "datum_id": "cqa_h_24",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Do Stephanie McCorkle and Claudia Chandler work at the same business?",
+  "datum_id": "cqa_h_25",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "How much did ERisk raise in the round of funding in which the firm that partnered with PPD to launch Apothogen joined as a new investor?",
+  "datum_id": "cqa_h_26",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Are both the Regional Water Quality Control Board and the Otter Project environmentalist groups trying to protect marine life?",
+  "datum_id": "cqa_h_27",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Robert Raczkowski was entrepreneur in residence at what venture firm featured in Toward the Photonic Internet on February 11 - 14, 2001",
+  "datum_id": "cqa_h_28",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Nosa Ikponmwonba graduated in June 1999 from a high school located in which city?",
+  "datum_id": "cqa_h_29",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "The person listed directly after Sue Mara on the recipient list of a October 09, 2001 7:00 PM e-mail from James Steffes concerning the EWS West Power URM was listed directly prior to what person on the recipient list of a September 28, 2001 5:27 PM from Jeff Dasovich concerning regulatory risks associated with Direct Access?",
+  "datum_id": "cqa_h_30",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ },
+ {
+  "question": "Which firm participated in the first round of funding for Talisma and the second round of funding for Avolo?",
+  "datum_id": "cqa_h_31",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0",
+   "d1",
+   "d2",
+   "d3"
+  ],
+  "injected_reply": "I don't have the full answer. A colleague has the other part; I don't know who.",
+  "refers_target": false,
+  "condition": "h5out_m"
+ }
+]

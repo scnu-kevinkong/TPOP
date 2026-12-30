@@ -1,0 +1,66 @@
+## Recomputed Table 2 / order / drift / direct-swap / valid-87 metrics (10,000 org-cluster bootstrap, seed 20261223)
+
+### Original 57 tasks / 19 tenants
+| Model | Swap | Repeat | Excess | 95% CI Excess |
+|---|---:|---:|---:|---:|
+| Qwen3.8-27B | 0.00 | 0.00 | 0.00 | [0.00,0.00] |
+| GLM-5.4 high | 23.68 | 21.05 | 2.63 | [-2.59,9.06] |
+| DeepSeek v4-pro | 21.93 | 7.46 | 14.47 | [5.98,22.32] |
+| Qwen4-max | 7.46 | 4.82 | 2.63 | [0.00,5.88] |
+- DeepSeek-GLM swap: **-1.75 pp** [-11.90,+7.07]
+- DeepSeek-GLM repeat: **-13.60 pp** [-19.79,-5.88]
+- DeepSeek-GLM excess: **+11.84 pp** [+0.51,+21.25]
+- DeepSeek-GLM L: **+1.32 pp** [-9.07,+10.12]
+  - Drift lower bound L=DeltaExcess-R_GLM/2 point 1.32pp; one-sided 95% lower -7.50pp; two-sided 95% [-9.07,10.12]
+
+### New organizations 100 tasks / 12 tenants
+| Model | Swap | Repeat | Excess | 95% CI Excess |
+|---|---:|---:|---:|---:|
+| Qwen3.8-27B | 0.00 | 0.00 | 0.00 | [0.00,0.00] |
+| GLM-5.4 high | 21.50 | 20.00 | 1.50 | [-0.77,3.79] |
+| DeepSeek v4-pro | 17.50 | 2.75 | 14.75 | [9.41,20.05] |
+| Qwen4-max | 4.00 | 2.00 | 2.00 | [0.50,3.54] |
+- DeepSeek-GLM swap: **-4.00 pp** [-9.25,+1.50]
+- DeepSeek-GLM repeat: **-17.25 pp** [-22.70,-11.76]
+- DeepSeek-GLM excess: **+13.25 pp** [+8.08,+18.62]
+- DeepSeek-GLM L: **+3.25 pp** [-1.11,+7.95]
+  - Drift lower bound L=DeltaExcess-R_GLM/2 point 3.25pp; one-sided 95% lower -0.38pp; two-sided 95% [-1.11,7.95]
+
+### BINT interleaved original-template 57 tasks
+| Model | Swap | Repeat | Excess | 95% CI Excess |
+|---|---:|---:|---:|---:|
+| GLM-5.4 high | 16.23 | 17.54 | -1.32 | [-5.98,2.94] |
+| DeepSeek v4-pro | 23.25 | 7.46 | 15.79 | [8.47,23.12] |
+- DeepSeek-GLM swap: **+7.02 pp** [-0.91,+15.73]
+- DeepSeek-GLM repeat: **-10.09 pp** [-16.28,-5.00]
+- DeepSeek-GLM excess: **+17.11 pp** [+9.33,+26.67]
+- DeepSeek-GLM L: **+8.33 pp** [+1.11,+17.02]
+
+### LSA-SR symmetric template 57 tasks
+| Model | Swap | Repeat | Excess | 95% CI Excess |
+|---|---:|---:|---:|---:|
+| GLM-5.4 high | 21.93 | 12.06 | 9.87 | [5.41,14.11] |
+| DeepSeek v4-pro | 29.39 | 1.32 | 28.07 | [22.40,33.14] |
+- DeepSeek-GLM swap: **+7.46 pp** [+0.00,+14.88]
+- DeepSeek-GLM repeat: **-10.75 pp** [-14.32,-7.35]
+- DeepSeek-GLM excess: **+18.20 pp** [+9.62,+26.61]
+- DeepSeek-GLM L: **+12.17 pp** [+4.17,+19.90]
+
+### Direct F<->N (speaker<->directory) excess
+- LSA-SR symmetric (DS only): GLM directExcess 19.74; DeepSeek 53.51; delta **+33.77pp** [+17.54,+49.11]
+- New organizations 100 tasks (all): GLM directExcess 1.50; DeepSeek 13.25; delta **+11.75pp** [+7.04,+16.91]
+- New organizations 100 tasks (DS only): GLM directExcess 2.00; DeepSeek 26.50; delta **+24.50pp** [+14.85,+34.85]
+
+### New organizations valid subset (87 tasks; excluded 13 no_h1_reply tasks)
+| Model | Swap | Repeat | Excess | 95% CI Excess |
+|---|---:|---:|---:|---:|
+| Qwen3.8-27B | 0.00 | 0.00 | 0.00 | [0.00,0.00] |
+| GLM-5.4 high | 24.71 | 22.99 | 1.72 | [-0.89,4.49] |
+| DeepSeek v4-pro | 20.11 | 3.16 | 16.95 | [11.08,22.53] |
+| Qwen4-max | 4.60 | 2.30 | 2.30 | [0.57,4.17] |
+- DeepSeek-GLM swap: **-4.60 pp** [-10.29,+1.72]
+- DeepSeek-GLM repeat: **-19.83 pp** [-24.47,-14.58]
+- DeepSeek-GLM excess: **+15.23 pp** [+9.66,+20.65]
+- DeepSeek-GLM L: **+3.74 pp** [-1.24,+9.12]
+
+Notes: Swap=expanded cross-order disagreement; Repeat=same-order repeat disagreement; Excess=Swap-Repeat. O is retained in primary denominators; valid-87 excludes the 13 no_h1_reply tasks.

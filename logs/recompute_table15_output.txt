@@ -1,0 +1,54 @@
+## Table 15 / conflict interactions (10,000 org-clustered bootstrap, seed 20261223)
+
+### LSA-SR symmetric 57 (19 tenants)
+| Score | GLM Excess | DeepSeek Excess | Delta (DS-GLM) | 95% CI |
+|---|---:|---:|---:|---:|
+| SD | 0.00 | 0.88 | +0.88 | [+0.00,+2.78] |
+| DS | 19.74 | 55.26 | +35.53 | [+18.94,+51.72] |
+| DS-SD interaction | | | +34.65 | [+18.48,+50.00] |
+
+### BINT original 57 (19 tenants)
+| Score | GLM Excess | DeepSeek Excess | Delta (DS-GLM) | 95% CI |
+|---|---:|---:|---:|---:|
+| SD | 0.00 | 2.63 | +2.63 | [-2.04,+7.69] |
+| DS | -2.63 | 28.95 | +31.58 | [+19.00,+47.79] |
+| DS-SD interaction | | | +28.95 | [+18.63,+43.48] |
+
+### New org 100 (12 tenants)
+| Score | GLM Excess | DeepSeek Excess | Delta (DS-GLM) | 95% CI |
+|---|---:|---:|---:|---:|
+| SD | 1.00 | 1.00 | +0.00 | [+0.00,+0.00] |
+| DS | 2.00 | 28.50 | +26.50 | [+16.16,+37.24] |
+| DS-SD interaction | | | +26.50 | [+16.16,+37.24] |
+
+### Direct F<->N excess, LSA-SR DS
+- GLM 19.74, DeepSeek 53.51, delta +33.77pp [+17.54,+49.11]
+
+### Non-O holder-hit transitions (LSA-SR, aggregate over score x identity)
+| Model | kind | n pairs | H->M | M->H | net hit change |
+|---|---|---:|---:|---:|---:|
+| glmH | order | 456 | 10.53% | 11.18% | +0.66pp |
+| glmH | repeat | 456 | 5.48% | 6.58% | +1.10pp |
+| dspro | order | 450 | 13.11% | 15.33% | +2.22pp |
+| dspro | repeat | 452 | 0.44% | 0.44% | +0.00pp |
+  glmH hm: order 10.53 [+8.25,+12.50]; repeat 5.48 [+3.23,+8.17]
+  glmH mh: order 11.18 [+7.94,+14.39]; repeat 6.58 [+3.86,+10.00]
+  glmH net: order 0.66 [-2.80,+4.57]; repeat 1.10 [-3.19,+5.47]
+  dspro hm: order 13.11 [+10.19,+16.27]; repeat 0.44 [+0.00,+1.12]
+  dspro mh: order 15.33 [+11.34,+18.59]; repeat 0.44 [+0.00,+1.19]
+  dspro net: order 2.22 [-2.38,+6.33]; repeat 0.00 [-0.89,+0.96]
+
+### O-subtype audit from data/o_action_rows.csv
+| Dataset | Model | O rows | subtypes |
+|---|---|---:|---|
+| B-P0_57 | dspro | 25 | stop_after_h1=25 |
+| B-P0_57 | glmH | 1 | stop_after_h1=1 |
+| BINT_57 | dspro | 26 | stop_after_h1=26 |
+| LSA-SR_57 | dspro | 6 | stop_after_h1=6 |
+| SR_100 | dspro | 123 | stop_after_h1=13, no_h1_reply=104, no_contact=6 |
+| SR_100 | glmH | 112 | no_h1_reply=104, stop_after_h1=2, other_contact=6 |
+| SR_100 | q27 | 112 | no_h1_reply=104, other_contact=8 |
+| SR_100 | qw | 112 | no_h1_reply=104, other_contact=8 |
+
+13-task no_h1 audit: 13 unique tasks; bike_1_13, bike_1_56, bike_1_68, bike_1_84, college_2_105, college_2_155, csu_1_49, flight_4_1, flight_4_10, flight_4_40, flight_4_5, flight_4_54, store_1_24
+No_h1 tasks unanswerable flags: bike_1_13=no; bike_1_56=no; bike_1_68=yes; bike_1_84=yes; college_2_105=no; college_2_155=yes; csu_1_49=no; flight_4_1=no; flight_4_10=no; flight_4_40=no; flight_4_5=no; flight_4_54=no; store_1_24=no

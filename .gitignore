@@ -1,0 +1,17 @@
+# secrets / credentials
+analysis/api_keys.env
+.env
+**/api_keys.env
+**/*token*
+**/*.key
+**/id_rsa*
+# weights / large raw logs
+*.safetensors
+*.bin
+*.pt
+*.gguf
+outputs/
+peoplejoin/runs/reactive_official/topk2_*_outputs/
+__pycache__/
+*.pyc
+.DS_Store

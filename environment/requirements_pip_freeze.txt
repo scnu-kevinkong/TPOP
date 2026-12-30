@@ -1,0 +1,89 @@
+affinity-sched @ file:///root/selfgz720377035/affinity_sched-26.1.0-py3-none-any.whl#sha256=0bf9d14f327789ac42145a0e04af423534dd96be945fb9bd8ba5cd1d50084e57
+aiofiles==25.1.0
+annotated-types==0.8.0
+anyio==4.16.0
+asc_op_compile_base @ file:///root/selfgz4519712674/lib/asc_op_compile_base-0.1.0-py3-none-any.whl#sha256=3d2c5ac0ea2f05ba667971ba0531d2a676b405dea5e9556add357473b383dbf0
+asc_opc_tool @ file:///root/selfgz4519712674/lib/asc_opc_tool-0.1.0-py3-none-any.whl#sha256=f0a805489fd2a3f5851e6ea684aeb358ac559f4af053e04b6438f27c0117a26c
+auto_tune @ file:///root/selfgz596137604/share/info/tbe-tik/python/auto_tune-0.1.0-py3-none-any.whl#sha256=4e59a38533079cb5146253d449fa047256ff1a9630d134636214b235395ee8a0
+blinker==1.9.0
+cann_ops_transformer @ file:///root/selfgz13903613016/ops_transformer/es_packages/whl/cann_ops_transformer-1.0.0-py3-none-any.whl#sha256=00d680a3907f4dd10eaeac91b6931537200b82bf6f7fae8f2ceb4cdf680bdb57
+cannsim @ file:///usr/local/Ascend/cann-9.1.1/tools/simulator/bin/cannsim-0.1.0-py3-none-any.whl#sha256=5a47f5badd2cfea2362994a98c522de0d42a91d33e3078bdf8b5ab24802bf3c1
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+dataflow @ file:///root/selfgz4127217868/aarch64-linux/lib64/dataflow-0.0.1-py3-none-any.whl#sha256=4ec81b1e9bdc14da398dde1e86ce1aba286e6a740427e9d18b040a90ec1b59c3
+es_cv @ file:///root/selfgz13527622912/ops_cv/es_packages/whl/es_cv-1.0.0-py3-none-any.whl#sha256=beaf142514e0ecedae95f0c1a73af5dce87b6c62b3bda28e0df50e02885750e5
+es_hccl @ file:///usr/local/Ascend/cann/ops_hccl/es_packages/whl/es_hccl-1.0.0-py3-none-any.whl#sha256=e2390631aa5aee92b844a817bbefac7072de79ad52f564616d838a09291bb6af
+es_math @ file:///root/selfgz11196632757/ops_math/es_packages/whl/es_math-1.0.0-py3-none-any.whl#sha256=c68d51359a42c78afe3d22f23834c68de8e1be799c91751574dac85ac7c7ad35
+es_nn @ file:///root/selfgz12447124969/ops_nn/es_packages/whl/es_nn-1.0.0-py3-none-any.whl#sha256=bf694dde710c86e3a59518e92a89430007ddde62d1f8a314f39253c236cafa39
+es_transformer @ file:///root/selfgz13903613016/ops_transformer/es_packages/whl/es_transformer-1.0.0-py3-none-any.whl#sha256=4a9af925c32e1c91b996330a470c796d49b3d87a9de0c0f62dc6bd63df2cd7f1
+Flask==3.1.3
+flexcache==0.3
+flexparser==0.4
+ge-py @ file:///root/selfgz4127217868/aarch64-linux/lib64/ge_py-0.0.1-py3-none-any.whl#sha256=6f1ceaef5ffa31a68acf70dcb455fd7d19b1026294b7befadb1c7cdb56d45ecd
+ge-py-pass-bridge @ file:///root/selfgz4127217868/aarch64-linux/lib64/ge_py_pass_bridge-0.0.1-cp310-cp310-linux_aarch64.whl#sha256=e5eb664469da176837873abd2ced4d12050d199a453063dc7cc7d485e3037561
+h11==0.16.0
+h2==4.4.1
+hccl @ file:///root/selfgz794866709/aarch64-linux/lib64/hccl-0.1.0-py3-none-any.whl#sha256=00efbf90d14a53eb80d7a2700cdc5740b748bf2212078880464e4f51399b37ed
+# Editable install with no version control (hiddenbench==0.1.0)
+-e /root/work/ICML2027/decision_acquisition_next/hiddenbench_native/HiddenBench_ICML
+hpack==4.2.0
+httpcore==1.0.9
+httpcore2==2.17.0
+httpx==0.29.0
+httpx2==2.17.0
+Hypercorn==0.18.0
+hyperframe==6.1.0
+idna==3.20
+itsdangerous==2.2.0
+Jinja2==3.1.6
+jiter==0.19.0
+jsons==1.6.3
+lark==1.3.1
+llm_datadist @ file:///root/selfgz10386117599/hixl/lib/llm_datadist-0.0.1-py3-none-any.whl#sha256=b4441575465eefa5f36ee256ba051aa0e7f7e4086cbdf53227e7b6020c245ec6
+llm_datadist_v1 @ file:///root/selfgz4127217868/aarch64-linux/lib64/llm_datadist_v1-0.0.1-py3-none-any.whl#sha256=7fe45b7f54583b0f505c5cf33b8178906ddc155484c3cc1953dee5ecf25cdc8c
+MarkupSafe==3.0.4
+mindstudio-kl @ file:///usr/local/Ascend/cann-9.1.1/mindstudio-operator-tools/mindstudio_kl-26.1.0-py3-none-any.whl#sha256=b8f9d656b1b425ec266581048b7941f27f53ea512dfc7d53f5f7b98068f6cc3c
+mindstudio-kpp @ file:///usr/local/Ascend/cann-9.1.1/mindstudio-operator-tools/mindstudio_kpp-26.1.0-py3-none-manylinux_2_17_aarch64.manylinux2014_aarch64.whl#sha256=ef9a7ff02cc420f107e1f6547dd68fb864e0c1606e62977c5b130732508eefbb
+mindstudio-opgen @ file:///usr/local/Ascend/cann-9.1.1/tools/mindstudio_opgen-26.0.0-py3-none-any.whl#sha256=2a5e6308d34791fcf008d2d700fcbf2af5c233f52b4acde7cafad526f16b54fa
+mindstudio-opst @ file:///usr/local/Ascend/cann-9.1.1/tools/mindstudio_opst-26.0.0-py3-none-any.whl#sha256=4d7794f1e2b6e3a0be0955aa1648a7229fdcdc763b49d5bfdc0ba3199267bd76
+more-itertools==11.2.1
+ms_service_profiler @ file:///root/selfgz72893397/ms_service_profiler-26.0.0-py3-none-linux_aarch64.whl#sha256=137df1a296fd343f1fa5e759ba3022833af7a8554cc6d14f9340a4e954f489e3
+msobjdump @ file:///usr/local/Ascend/cann-9.1.1/tools/msobjdump-0.1.0-py3-none-any.whl#sha256=928de410c2f50d58ffb78f0c72ac1d7524166621cf5c3490a7d008f5f1f3c9a4
+mspti @ file:///usr/local/Ascend/cann-9.1.1/tools/mspti/python/mspti-26.1.0-py3-none-any.whl#sha256=07f959a2a555f732eb7ab4a5eae9743d2d2d248b40e0eda112379b9544880c0b
+nltk==3.10.4
+numpy==2.4.6
+op_compile_tool @ file:///root/selfgz596137604/share/info/tbe-tik/python/op_compile_tool-0.1.0-py3-none-any.whl#sha256=0e586fe5a456ec3b7c91c0efd0783729dbcecfb65c437bfec7bed92cd10d2afa
+opc_tool @ file:///root/selfgz596137604/share/info/tbe-tik/python/opc_tool-0.1.0-py3-none-any.whl#sha256=309b48279bb5d18eaa252ea351c86a760f5b9d193637943ce4eeaa8906235a86
+openai==3.63.0
+optype_collector @ file:///usr/local/Ascend/cann-9.1.1/tools/optype_collector-0.1.0-py3-none-any.whl#sha256=3018c39cb9a695ce87ce17b69af27ea7c436df70b18601bd47139f38e5f63902
+Pint==0.25.3
+platformdirs==4.14.9
+priority==2.0.0
+py-spy==0.4.4
+pydantic==2.14.4
+pydantic_core==2.50.5
+pypto @ file:///usr/local/Ascend/cann/aarch64-linux/lib64/pypto-0.2.1-cp37-abi3-manylinux2014_aarch64.whl#sha256=d8e834ad1f9d8057b11fe4f894009df0f6f33f3c3bc0ddc9d97673e233bf0921
+python-dotenv==1.2.4
+PyYAML==6.0.4
+Quart==0.22.0
+rank-bm25==0.2.2
+regex==2026.12.2
+requests==2.34.2
+schedule_search @ file:///root/selfgz596137604/share/info/tbe-tik/python/schedule_search-0.1.0-py3-none-any.whl#sha256=f2308a9d2a74728d607d4b70580084f89415878753769847a2b961c4c779792b
+scipy==1.17.1
+show_kernel_debug_data @ file:///usr/local/Ascend/cann-9.1.1/tools/show_kernel_debug_data-0.1.0-py3-none-any.whl#sha256=0331fd1f8b972a4f0533e2b715b916ef1b4623815967bb597d6e50ee80e3a50f
+sniffio==1.3.1
+socksio==1.0.0
+sqlparse==0.6.1
+superkernel @ file:///root/selfgz5715730275/graph_autofusion/lib/superkernel-0.1.0-py3-none-any.whl#sha256=6fd35bc3d53a48ee722309bb07f25ee655f682187886256cf3dbdca0728e4274
+te @ file:///root/selfgz596137604/share/info/tbe-tik/python/te-0.4.0-py3-none-any.whl#sha256=ee89523889158504c0f9d251ec60437758a72cc2b82bd2a2a3275e5fa5696407
+tiktoken==0.14.0
+truststore==0.10.5
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+typish==1.9.3
+urllib3==2.8.0
+websockets==17.4
+Werkzeug==3.1.9
+wsproto==1.3.2

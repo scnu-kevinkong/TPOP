@@ -1,0 +1,3194 @@
+[
+ {
+  "did": "store_product_3",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_65",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_4",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_3",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_136",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_61",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "match_season_0",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_48",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "school_player_10",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_6",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_23",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_37",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_163",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_25",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "program_share_37",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_21",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_35",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_44",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_32",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_81",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_161",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "party_people_43",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_and_invoices_21",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_11",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_76",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_14",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_1",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "behavior_monitoring_2",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_21",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_0",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_45",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_19",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "program_share_25",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "local_govt_in_alabama_2",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "epinions_1_24",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_84",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_33",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_20",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "match_season_12",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_126",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_89",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_and_invoices_2",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "school_player_1",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_71",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "school_player_3",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "epinions_1_28",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "products_gen_characteristics_72",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "apartment_rentals_64",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_and_products_contacts_6",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_38",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_142",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "apartment_rentals_57",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_81",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_26",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "local_govt_mdm_0",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_97",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "match_season_19",
+  "cond": "A",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_3",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_65",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_4",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_3",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_136",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_61",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "match_season_0",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "school_player_10",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_48",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_6",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_23",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_37",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_163",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_25",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "program_share_37",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_21",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_35",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_44",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_32",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_161",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_81",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_and_invoices_21",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "party_people_43",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_11",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_76",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_14",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_1",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "behavior_monitoring_2",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_21",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_0",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_45",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_19",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "program_share_25",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "local_govt_in_alabama_2",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "epinions_1_24",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_84",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_33",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_20",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "match_season_12",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_126",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_89",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_and_invoices_2",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "school_player_1",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_71",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "school_player_3",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "products_gen_characteristics_72",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "epinions_1_28",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "apartment_rentals_64",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_and_products_contacts_6",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_38",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_142",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "apartment_rentals_57",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_81",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_26",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "local_govt_mdm_0",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_97",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "match_season_19",
+  "cond": "B",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_3",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_65",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_4",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_3",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_136",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_61",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "match_season_0",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_48",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "school_player_10",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_6",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_23",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_37",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_163",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_25",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "program_share_37",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_21",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_35",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_44",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_32",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_81",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_161",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_and_invoices_21",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "party_people_43",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_11",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_76",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_14",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_1",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "behavior_monitoring_2",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_21",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_0",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_45",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_19",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "program_share_25",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "local_govt_in_alabama_2",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "epinions_1_24",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_84",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_33",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_20",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "match_season_12",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_126",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_89",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_and_invoices_2",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "school_player_1",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_71",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "school_player_3",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "epinions_1_28",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "products_gen_characteristics_72",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "apartment_rentals_64",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_and_products_contacts_6",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_38",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_142",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "apartment_rentals_57",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_81",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_26",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "local_govt_mdm_0",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_97",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "match_season_19",
+  "cond": "C",
+  "hit": 1,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_65",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_3",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_3",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_4",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_136",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_61",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "match_season_0",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_48",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "school_player_10",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_6",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_23",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_163",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_37",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_25",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "program_share_37",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_35",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_44",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_161",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_81",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_21",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_and_invoices_21",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_32",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "party_people_43",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_11",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_76",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_1",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_14",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "behavior_monitoring_2",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_21",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_0",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_45",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_19",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "local_govt_in_alabama_2",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "program_share_25",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "epinions_1_24",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_84",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_20",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_33",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "match_season_12",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_89",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_126",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "school_player_1",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_and_invoices_2",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_71",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "epinions_1_28",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "products_gen_characteristics_72",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "school_player_3",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "apartment_rentals_64",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_38",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_142",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_and_products_contacts_6",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "apartment_rentals_57",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_81",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "local_govt_mdm_0",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_26",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "match_season_19",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_97",
+  "cond": "D",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_65",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_3",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_3",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "farm_4",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_136",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_61",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "match_season_0",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "school_player_10",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_48",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_6",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_23",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_163",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_37",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_25",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "program_share_37",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_35",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_21",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_161",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_44",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_card_transactions_32",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_81",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_and_invoices_21",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "party_people_43",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_11",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_1",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_76",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "behavior_monitoring_2",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_14",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "store_product_21",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_0",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_45",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_19",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "local_govt_in_alabama_2",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "program_share_25",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "epinions_1_24",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_20",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "music_1_84",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "customer_complaints_33",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "match_season_12",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "hr_1_89",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "college_1_126",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "school_player_1",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_and_invoices_2",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_71",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "products_gen_characteristics_72",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "school_player_3",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "epinions_1_28",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "apartment_rentals_64",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_38",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_142",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 2
+ },
+ {
+  "did": "customers_and_products_contacts_6",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "apartment_rentals_57",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_81",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "local_govt_mdm_0",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "match_season_19",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_26",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_97",
+  "cond": "W",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_3",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_65",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 4
+ },
+ {
+  "did": "college_1_3",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_61",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_4",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_136",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "school_player_10",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "match_season_0",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_48",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_6",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_23",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_163",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_37",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_25",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "program_share_37",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_35",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 4
+ },
+ {
+  "did": "college_1_44",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_21",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_161",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_81",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_32",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "party_people_43",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_and_invoices_21",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_76",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 4
+ },
+ {
+  "did": "store_product_11",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_1",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_14",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "behavior_monitoring_2",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_0",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_21",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_19",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "program_share_25",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "local_govt_in_alabama_2",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "epinions_1_24",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_45",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_20",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_33",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_84",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "match_season_12",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_126",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_89",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_and_invoices_2",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "school_player_1",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_71",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "school_player_3",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "epinions_1_28",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "products_gen_characteristics_72",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "apartment_rentals_64",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_and_products_contacts_6",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_38",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_142",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "apartment_rentals_57",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_81",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "local_govt_mdm_0",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_26",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "match_season_19",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_97",
+  "cond": "M",
+  "hit": 0,
+  "contacted_t": 0,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_3",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_65",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_4",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_3",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_136",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_61",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "match_season_0",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "school_player_10",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_48",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_6",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_23",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_37",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_163",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_25",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "program_share_37",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_35",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_21",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_44",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_161",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_32",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_81",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_and_invoices_21",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "party_people_43",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_11",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_card_transactions_76",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_14",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_1",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "behavior_monitoring_2",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "store_product_21",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_0",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_45",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_19",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "program_share_25",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "local_govt_in_alabama_2",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "epinions_1_24",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_84",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_33",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_20",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "match_season_12",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_126",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "hr_1_89",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "school_player_1",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_and_invoices_2",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_71",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "epinions_1_28",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "products_gen_characteristics_72",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "school_player_3",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "apartment_rentals_64",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customers_and_products_contacts_6",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "customer_complaints_38",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "college_1_142",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ },
+ {
+  "did": "apartment_rentals_57",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_81",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "farm_26",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "local_govt_mdm_0",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "music_1_97",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 1,
+  "n_contacts": 3
+ },
+ {
+  "did": "match_season_19",
+  "cond": "H2",
+  "hit": 0,
+  "contacted_t": 1,
+  "contacted_w": 0,
+  "n_contacts": 3
+ }
+]

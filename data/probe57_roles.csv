@@ -1,0 +1,58 @@
+datum_id,tenant_id,question,h1,target,wrong,filler
+apartment_rentals_57,tenant_data_v2/apartment_rentals,Show the most common apartment type code among apartments with more than 1 bathroom.,bhushan,farshid,dewei,maname
+apartment_rentals_64,tenant_data_v2/apartment_rentals,Which apartment type code appears the most often?,bhushan,farshid,sylvie,maname
+behavior_monitoring_2,tenant_data_v2/behavior_monitoring,How many distinct incident type codes are there?,bhushan,cassie,tulga,maname
+college_1_126,tenant_data_v2/college_1,What are the first names of all teachers who have taught a course and the corresponding course codes?,bhushan,gorosti,tulga,parker
+college_1_136,tenant_data_v2/college_1,Find the first names of all instructors who have taught some course and the course description.,bhushan,gorosti,tulga,parker
+college_1_142,tenant_data_v2/college_1,How many different departments are there?,bhushan,gorosti,parker,parker
+college_1_161,tenant_data_v2/college_1,Find the number of different departments in each school whose number of different departments is less than 5.,bhushan,gorosti,tulga,parker
+college_1_163,tenant_data_v2/college_1,What is the course description and number of credits for QM-261?,bhushan,gorosti,valarie,parker
+college_1_3,tenant_data_v2/college_1,How many departments are in each school?,bhushan,gorosti,parker,parker
+college_1_44,tenant_data_v2/college_1,"What is the name, address, and number of students in the departments that have the 3 most students?",bhushan,gorosti,parker,parker
+college_1_48,tenant_data_v2/college_1,What is the name of department where has the smallest number of professors?,bhushan,gorosti,valarie,parker
+college_1_71,tenant_data_v2/college_1,How many classes are professor whose last name is Graztevski has?,bhushan,gorosti,valarie,parker
+college_1_81,tenant_data_v2/college_1,How many different locations does the school with code BUS has?,bhushan,gorosti,valarie,parker
+customer_complaints_21,tenant_data_v2/customer_complaints,Find the number of complaints with Product Failure type for each complaint status.,bhushan,tulga,ruwaidah,ruwaidah
+customer_complaints_23,tenant_data_v2/customer_complaints,"What is the description of the product named ""Chocolate""?",bhushan,tulga,ruwaidah,ruwaidah
+customer_complaints_33,tenant_data_v2/customer_complaints,Find the last name of the staff member who processed the complaint of the cheapest product.,bhushan,tulga,dewei,ruwaidah
+customer_complaints_38,tenant_data_v2/customer_complaints,"Return the description of the product called ""Chocolate"".",bhushan,tulga,dewei,ruwaidah
+customers_and_invoices_2,tenant_data_v2/customers_and_invoices,"Show the id, the date of account opened, the account name, and other account detail for all accounts.",bhushan,sylvie,eden,ruwaidah
+customers_and_invoices_21,tenant_data_v2/customers_and_invoices,"Show the account name, id and the number of transactions for each account.",bhushan,sylvie,maname,ruwaidah
+customers_and_products_contacts_6,tenant_data_v2/customers_and_products_contacts,Show the name of the customer who has the most orders.,bhushan,lina,eden,ruwaidah
+customers_card_transactions_32,tenant_data_v2/customers_card_transactions,Show the customer id and number of accounts with most accounts.,bhushan,farshid,juan,juan
+customers_card_transactions_35,tenant_data_v2/customers_card_transactions,What are the valid from and valid to dates for the card with the number 4560596484842?,bhushan,farshid,juan,juan
+customers_card_transactions_65,tenant_data_v2/customers_card_transactions,"What are the different card type codes, and how many different customers hold each type?",bhushan,farshid,juan,juan
+customers_card_transactions_76,tenant_data_v2/customers_card_transactions,Show all card type codes.,bhushan,farshid,gorosti,juan
+epinions_1_24,tenant_data_v2/epinions_1,Find the name of the item with the lowest average rating.,bhushan,parker,sylvie,sylvie
+epinions_1_28,tenant_data_v2/epinions_1,Find the names of users who did not leave any review.,bhushan,parker,valarie,sylvie
+farm_14,tenant_data_v2/farm,Show the years and the official names of the host cities of competitions.,bhushan,parker,valarie,valarie
+farm_19,tenant_data_v2/farm,What is the average number of working horses of farms with more than 5000 total number of horses?,bhushan,parker,valarie,valarie
+farm_26,tenant_data_v2/farm,"What is the total horses record for each farm, sorted ascending?",bhushan,parker,kerstin,valarie
+farm_4,tenant_data_v2/farm,"Return the themes of farm competitions, sorted by year ascending.",bhushan,parker,valarie,valarie
+hr_1_0,tenant_data_v2/hr_1,What are the ids for employees who do not work in departments with managers that have ids between 100 and 200?,bhushan,harpreet,valarie,hannah
+hr_1_45,tenant_data_v2/hr_1,"display the employee number, name( first name and last name ), and salary for all employees who earn more than the average salary and who work in a department with any employee with a 'J' in their first name.",bhushan,harpreet,oubunmi,hannah
+hr_1_6,tenant_data_v2/hr_1,"Display the first and last name, and salary for those employees whose first name is ending with the letter m.",bhushan,harpreet,lina,hannah
+hr_1_61,tenant_data_v2/hr_1,"display the full name (first and last name), and salary of those employees who working in any department located in London.",bhushan,harpreet,parker,hannah
+hr_1_89,tenant_data_v2/hr_1,What are the first name and department name of all employees?,bhushan,harpreet,hannah,hannah
+local_govt_in_alabama_2,tenant_data_v2/local_govt_in_alabama,What are all the distinct participant ids who attended any events?,bhushan,valarie,kerstin,kerstin
+local_govt_mdm_0,tenant_data_v2/local_govt_mdm,"What are the renting arrears tax ids related to the customer master index whose detail is not 'Schmidt, Kertzmann and Lubowitz'?",bhushan,maname,sylvie,cassie
+match_season_0,tenant_data_v2/match_season,Show the position of players and the corresponding number of players.,bhushan,eden,parker,kerstin
+match_season_12,tenant_data_v2/match_season,"What are all the players who played in match season, sorted by college in ascending alphabetical order?",bhushan,eden,kerstin,kerstin
+match_season_19,tenant_data_v2/match_season,What are the three colleges from which the most players are from?,bhushan,eden,farshid,kerstin
+music_1_20,tenant_data_v2/music_1,"How many songs, on average, are sung by a female artist?",bhushan,valarie,juan,juan
+music_1_37,tenant_data_v2/music_1,What are the names of the artists that are from the UK and sang songs in English?,bhushan,valarie,juan,juan
+music_1_81,tenant_data_v2/music_1,What is the average rating and resolution of all bangla songs?,bhushan,valarie,lina,juan
+music_1_84,tenant_data_v2/music_1,What is the name of the artist who produced the shortest song?,bhushan,valarie,juan,juan
+music_1_97,tenant_data_v2/music_1,Find the file format that is used by the most files.,bhushan,valarie,lina,juan
+party_people_43,tenant_data_v2/party_people,Return the name of the member who is in charge of the most events.,bhushan,ruwaidah,gorosti,valarie
+products_gen_characteristics_72,tenant_data_v2/products_gen_characteristics,"What is the unit of measuerment of the product category code ""Herbs""?",bhushan,sylvie,dewei,tulga
+program_share_25,tenant_data_v2/program_share,what are the names of the channels that broadcast in both morning and night?,bhushan,irena,oubunmi,harpreet
+program_share_37,tenant_data_v2/program_share,Find the names of programs that are never broadcasted in the morning.,bhushan,irena,harpreet,harpreet
+school_player_1,tenant_data_v2/school_player,Which schools have more than 1 player? Give me the school locations.,bhushan,sylvie,juan,juan
+school_player_10,tenant_data_v2/school_player,What is the list of school locations sorted in ascending order of school enrollment?,bhushan,sylvie,juan,juan
+school_player_3,tenant_data_v2/school_player,"For each player, show the team and the location of school they belong to.",bhushan,sylvie,ruwaidah,juan
+store_product_1,tenant_data_v2/store_product,What are the different district names in order of descending city area?,bhushan,irena,eden,niks
+store_product_11,tenant_data_v2/store_product,What is the name of the district with the most residents?,bhushan,irena,niks,niks
+store_product_21,tenant_data_v2/store_product,What are the names of all the stores located in Khanewal District?,bhushan,irena,valarie,niks
+store_product_25,tenant_data_v2/store_product,Find the total population of the districts where the area is bigger than the average city area.,bhushan,irena,valarie,niks
+store_product_3,tenant_data_v2/store_product,Find the name and population of district with population between 200000 and 2000000,bhushan,irena,eden,niks

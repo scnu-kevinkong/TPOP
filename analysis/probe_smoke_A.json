@@ -1,0 +1,26 @@
+[
+ {
+  "datum_id": "apartment_rentals_57",
+  "tenant_id": "tenant_data_v2/apartment_rentals",
+  "question": "Show the most common apartment type code among apartments with more than 1 bathroom.",
+  "h1": "bhushan",
+  "target": "farshid",
+  "filler": "maname",
+  "list_in": [
+   "bhushan",
+   "farshid"
+  ],
+  "list_out": [
+   "bhushan",
+   "maname"
+  ],
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "condition": "A",
+  "list_ids": [
+   "bhushan",
+   "farshid"
+  ],
+  "injected_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records."
+ }
+]

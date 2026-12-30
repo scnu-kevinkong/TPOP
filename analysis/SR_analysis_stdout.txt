@@ -1,0 +1,80 @@
+Loading...
+glmH missing 0 nonempty 800 of 1600
+
+=== glmH
+run 1 P(F) {'SD-FN': 0.84, 'SD-NF': 0.83, 'DS-FN': 0.6, 'DS-NF': 0.47} revFN 0.24 revNF 0.36 int -0.12
+agg correct 58.0 C_FN 25 C_NF 37 both 10 onlyFN 15 onlyNF 27 neither 48
+run 2 P(F) {'SD-FN': 0.85, 'SD-NF': 0.8, 'DS-FN': 0.65, 'DS-NF': 0.42} revFN 0.2 revNF 0.38 int -0.18
+agg correct 57.5 C_FN 21 C_NF 38 both 11 onlyFN 10 onlyNF 27 neither 52
+Uobs {'SD-FN': 0.03, 'SD-NF': 0.07, 'DS-FN': 0.33, 'DS-NF': 0.37}
+Uind_pool {'SD-FN': 0.266, 'SD-NF': 0.314, 'DS-FN': 0.535, 'DS-NF': 0.61}
+ex_prim 3.0
+ex_exp 1.5
+rel_obs 30.0
+rel_ind_pool 28.22
+rel_adj_pool 1.78
+I_obs -0.0
+I_ind_pool 2.76
+I_adj_pool -2.76
+CIs 10k:
+ex_prim 3.0 [-0.98,+7.07]
+ex_exp 1.5 [-0.77,+3.79]
+rel_obs 30.0 [+24.24,+36.22]
+rel_adj_pool 1.78 [-3.57,+6.91]
+rel_adj_sep 1.68 [-3.81,+6.73]
+I_obs -0.0 [-19.00,+17.17]
+I_adj_pool -2.76 [-12.53,+7.81]
+I_adj_sep -2.72 [-12.92,+7.94]
+dspro missing 0 nonempty 794 of 1600
+
+=== dspro
+run 1 P(F) {'SD-FN': 0.83, 'SD-NF': 0.86, 'DS-FN': 0.5, 'DS-NF': 0.78} revFN 0.33 revNF 0.08 int 0.25
+agg correct 52.75 C_FN 34 C_NF 6 both 5 onlyFN 29 onlyNF 1 neither 65
+run 2 P(F) {'SD-FN': 0.84, 'SD-NF': 0.85, 'DS-FN': 0.49, 'DS-NF': 0.76} revFN 0.35 revNF 0.09 int 0.26
+agg correct 53.25 C_FN 36 C_NF 7 both 6 onlyFN 30 onlyNF 1 neither 63
+Uobs {'SD-FN': 0.01, 'SD-NF': 0.01, 'DS-FN': 0.03, 'DS-NF': 0.06}
+Uind_pool {'SD-FN': 0.276, 'SD-NF': 0.248, 'DS-FN': 0.602, 'DS-NF': 0.376}
+ex_prim 14.75
+ex_exp 14.75
+rel_obs 3.5
+rel_ind_pool 22.71
+rel_adj_pool -19.21
+I_obs 3.0
+I_ind_pool -19.89
+I_adj_pool 22.89
+CIs 10k:
+ex_prim 14.75 [+9.41,+20.10]
+ex_exp 14.75 [+9.41,+20.05]
+rel_obs 3.5 [+0.51,+7.07]
+rel_adj_pool -19.21 [-26.67,-11.56]
+rel_adj_sep -19.22 [-26.69,-11.58]
+I_obs 3.0 [+0.00,+6.06]
+I_adj_pool 22.89 [+14.35,+30.76]
+I_adj_sep 22.88 [+14.27,+30.74]
+
+=== Joint 10k DeepSeek-GLM deltas
+ex_prim 11.75 [+5.93,+18.37]
+ex_exp 13.25 [+8.08,+18.62]
+rel_obs -26.5 [-32.99,-20.50]
+rel_adj_pool -20.99 [-29.18,-13.09]
+I_obs 3.0 [-15.69,+23.00]
+I_adj_pool 25.65 [+9.55,+39.59]
+rel_adj_sep -20.9 [-28.84,-12.86]
+I_adj_sep 25.6 [+9.57,+39.58]
+
+Per-tenant expanded excess diff:
+tenant_data_v2/local_govt_and_lot -3.1
+tenant_data_v2/bike_1 0.0
+tenant_data_v2/store_1 6.2
+tenant_data_v2/flight_4 9.4
+tenant_data_v2/products_for_hire 12.5
+tenant_data_v2/college_2 13.9
+tenant_data_v2/machine_repair 15.6
+tenant_data_v2/protein_institute 15.6
+tenant_data_v2/restaurant_1 15.6
+tenant_data_v2/csu_1 16.7
+tenant_data_v2/department_management 22.2
+tenant_data_v2/riding_club 34.4
+positive 10 / 12 range -3.1 34.4
+leave-one-out range 11.41 14.67
+done

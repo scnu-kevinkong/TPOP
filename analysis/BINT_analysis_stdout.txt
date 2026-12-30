@@ -1,0 +1,36 @@
+BINT expanded:
+glmH {'swap': 16.23, 'repeat': 17.54, 'excess': -1.32}
+dspro {'swap': 23.25, 'repeat': 7.46, 'excess': 15.79}
+delta {'swap': 7.02, 'repeat': -10.09, 'excess': 17.11}
+BINT primary:
+glmH {'swap': 14.91, 'repeat': 17.54, 'excess': -2.63}
+dspro {'swap': 23.68, 'repeat': 7.46, 'excess': 16.23}
+primary delta {'swap': 8.77, 'repeat': -10.09, 'excess': 18.86}
+
+95% CIs:
+expanded glmH swap 16.23 [+11.98,+19.57]
+expanded glmH repeat 17.54 [+13.31,+22.78]
+expanded glmH excess -1.32 [-5.98,+2.94]
+expanded dspro swap 23.25 [+15.13,+31.06]
+expanded dspro repeat 7.46 [+4.44,+10.42]
+expanded dspro excess 15.79 [+8.47,+23.12]
+expanded delta swap 7.02 [-0.91,+15.73]
+expanded delta repeat -10.09 [-16.28,-5.00]
+expanded delta excess 17.11 [+9.32,+26.67]
+primary glmH swap 14.91 [+8.33,+20.00]
+primary glmH repeat 17.54 [+13.31,+22.78]
+primary glmH excess -2.63 [-10.89,+3.61]
+primary dspro swap 23.68 [+15.91,+30.00]
+primary dspro repeat 7.46 [+4.44,+10.42]
+primary dspro excess 16.23 [+8.96,+22.44]
+primary delta swap 8.77 [+0.00,+17.39]
+primary delta repeat -10.09 [-16.28,-5.00]
+primary delta excess 18.86 [+9.41,+29.60]
+
+Timing:
+overall first-message time 2026-12-27T21:02:11.601433+00:00 2026-12-27T22:15:16.701606+00:00 duration min 73.09
+glmH arms 8 first range 21:02:11 21:02:12 last range 22:12:49 22:15:16
+dspro arms 8 first range 21:02:11 21:02:12 last range 22:10:09 22:14:17
+per-task spread across all 16 arms sec median/IQR/90% [220.0, 409.4, 525.6, 580.6]
+order gap within run sec median/IQR/90% [35.8, 68.0, 128.4, 248.3]
+round gap within condition sec median/IQR/90% [15.0, 43.2, 108.3, 150.3]

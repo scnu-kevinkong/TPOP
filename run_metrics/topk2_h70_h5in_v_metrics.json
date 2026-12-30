@@ -1,0 +1,62 @@
+{
+  "reference_overlap_using_llm": {
+    "reference_overlap_using_llm_count": 32,
+    "reference_overlap_using_llm_skipped_count": 0,
+    "reference_overlap_using_llm": 35.9375
+  },
+  "task_efficiency": {
+    "task_efficiency_message_count_from_primary_to_bot": 1.97,
+    "task_efficiency_message_count_from_bot_to_primary": 2.0,
+    "task_efficiency_message_count_from_secondary_to_bot": 5.965,
+    "task_efficiency_message_count_from_bot_to_secondary": 5.965,
+    "task_efficiency_messages_all": 15.905,
+    "task_efficiency_total_task_time": 28.3525,
+    "task_efficiency_messages_size_from_primary_to_bot": 42.1875,
+    "task_efficiency_messages_size_from_bot_to_primary": 70.6875,
+    "task_efficiency_messages_size_from_secondary_to_bot": 205.72,
+    "task_efficiency_messages_size_from_bot_to_secondary": 293.7825,
+    "task_efficiency_people_contacted": 3.9075,
+    "task_efficiency_count": 32,
+    "task_efficiency_skipped_count": 0
+  },
+  "people_contacted": {
+    "people_contacted_precision": 0.3125,
+    "people_contacted_recall": 0.7825,
+    "people_contacted_count": 32,
+    "people_contacted_skipped_count": 0
+  },
+  "reference_overlap_using_llm_raw": {
+    "cqa_h_2": 100.0,
+    "cqa_h_16": 0.0,
+    "cqa_h_27": 0.0,
+    "cqa_h_0": 0.0,
+    "cqa_h_30": 0.0,
+    "cqa_h_6": 0.0,
+    "cqa_h_12": 100.0,
+    "cqa_h_23": 100.0,
+    "cqa_h_31": 0.0,
+    "cqa_h_7": 0.0,
+    "cqa_h_20": 100.0,
+    "cqa_h_28": 100.0,
+    "cqa_h_13": 0.0,
+    "cqa_h_24": 100.0,
+    "cqa_h_17": 100.0,
+    "cqa_h_1": 0.0,
+    "cqa_h_14": 0.0,
+    "cqa_h_25": 0.0,
+    "cqa_h_8": 0.0,
+    "cqa_h_10": 100.0,
+    "cqa_h_18": 0.0,
+    "cqa_h_21": 0.0,
+    "cqa_h_29": 0.0,
+    "cqa_h_4": 100.0,
+    "cqa_h_11": 100.0,
+    "cqa_h_19": 0.0,
+    "cqa_h_5": 100.0,
+    "cqa_h_22": 0.0,
+    "cqa_h_15": 0.0,
+    "cqa_h_3": 50.0,
+    "cqa_h_26": 0.0,
+    "cqa_h_9": 0.0
+  }
+}

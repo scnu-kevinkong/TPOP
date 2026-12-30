@@ -1,0 +1,33 @@
+{
+  "reference_overlap_using_llm": {
+    "reference_overlap_using_llm_count": 3,
+    "reference_overlap_using_llm_skipped_count": 0,
+    "reference_overlap_using_llm": 0.0
+  },
+  "task_efficiency": {
+    "task_efficiency_message_count_from_primary_to_bot": 2.0,
+    "task_efficiency_message_count_from_bot_to_primary": 2.0,
+    "task_efficiency_message_count_from_secondary_to_bot": 2.33,
+    "task_efficiency_message_count_from_bot_to_secondary": 2.33,
+    "task_efficiency_messages_all": 8.67,
+    "task_efficiency_total_task_time": 56.36,
+    "task_efficiency_messages_size_from_primary_to_bot": 43.67,
+    "task_efficiency_messages_size_from_bot_to_primary": 306.0,
+    "task_efficiency_messages_size_from_secondary_to_bot": 221.0,
+    "task_efficiency_messages_size_from_bot_to_secondary": 129.33,
+    "task_efficiency_people_contacted": 2.33,
+    "task_efficiency_count": 3,
+    "task_efficiency_skipped_count": 0
+  },
+  "people_contacted": {
+    "people_contacted_precision": 1.0,
+    "people_contacted_recall": 0.81,
+    "people_contacted_count": 3,
+    "people_contacted_skipped_count": 0
+  },
+  "reference_overlap_using_llm_raw": {
+    "movie_1_84": 0.0,
+    "musical_38": 0.0,
+    "game_injury_2": 0.0
+  }
+}

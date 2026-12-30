@@ -1,0 +1,2056 @@
+{
+  "meta": {
+    "release": "v4.1 responses replayed under v4.2 audit rules",
+    "source_package": "/root/work/ICML2027/icml-v4.1",
+    "panels": [
+      "draft-smoke",
+      "draft-check"
+    ],
+    "gate_panel": "draft-check",
+    "n_writer_calls": 80,
+    "n_unique_claim_material_check": 17,
+    "n_unique_claim_material_smoke": 4,
+    "n_abstained_calls": 16,
+    "definitions": {
+      "strict": "same-document pair and different-document pair among accepted authors, identical stance tuple in {(0,0),(1,1)}",
+      "inclusive": "same, but identical stance tuple in {(0,0),(0,1),(1,1)}; 01/01 is the marginal case",
+      "only_abstentions_elsewhere": "a matched pair exists among accepted authors AND every non-accepted author's replayed status is abstained",
+      "parser_repair": "numeric stance strings ('0','1') and label strings ('support','contradict') are normalized; all word/char limits and evidence gates are then re-applied unchanged",
+      "gate_scope": "draft-check only for the resource decision; draft-smoke reported separately"
+    }
+  },
+  "views": {
+    "A": {
+      "all_panels": {
+        "n_cases": 10,
+        "n_calls": 40,
+        "statuses_original": {
+          "accepted": 26,
+          "failed_evidence_gate": 4,
+          "abstained": 7,
+          "invalid_fields": 3
+        },
+        "statuses_replayed": {
+          "accepted": 29,
+          "failed_evidence_gate": 4,
+          "abstained": 7
+        },
+        "evidence_gate_reasons_replayed": {
+          "excerpt_repeated_in_note": 3,
+          "span_not_in_record": 1
+        },
+        "n_complete_original": 2,
+        "n_complete_replayed": 3,
+        "strict_available_any": [
+          "av-126f5d9b831cb5d0a7cc",
+          "av-50bbb004e81bdb79c31b",
+          "av-6f0785b0d618f44b7cc9",
+          "av-dd3cfa2c42367b5b5f09",
+          "av-622749ed313bebfa20ee",
+          "av-1ac6bc81e3c85ff12d5f"
+        ],
+        "strict_only_abstentions_elsewhere": [
+          "av-50bbb004e81bdb79c31b",
+          "av-dd3cfa2c42367b5b5f09",
+          "av-622749ed313bebfa20ee",
+          "av-1ac6bc81e3c85ff12d5f"
+        ],
+        "strict_only_abstentions_elsewhere_incomplete": [
+          "av-dd3cfa2c42367b5b5f09",
+          "av-1ac6bc81e3c85ff12d5f"
+        ],
+        "incl_available_any": [
+          "av-126f5d9b831cb5d0a7cc",
+          "av-50bbb004e81bdb79c31b",
+          "av-6f0785b0d618f44b7cc9",
+          "av-dd3cfa2c42367b5b5f09",
+          "av-622749ed313bebfa20ee",
+          "av-1ac6bc81e3c85ff12d5f"
+        ],
+        "incl_only_abstentions_elsewhere": [
+          "av-50bbb004e81bdb79c31b",
+          "av-dd3cfa2c42367b5b5f09",
+          "av-622749ed313bebfa20ee",
+          "av-1ac6bc81e3c85ff12d5f"
+        ],
+        "single_doc_cases": [],
+        "two_doc_cases": [
+          "av-126f5d9b831cb5d0a7cc",
+          "av-50bbb004e81bdb79c31b",
+          "av-58d34c114a910fc50f8d",
+          "av-6f0785b0d618f44b7cc9",
+          "av-cbaf95e90ffa408560f6",
+          "av-e7c1f71db4a8a7952c57",
+          "av-dd3cfa2c42367b5b5f09",
+          "av-622749ed313bebfa20ee",
+          "av-12a83dfefee29507028c",
+          "av-1ac6bc81e3c85ff12d5f"
+        ]
+      },
+      "panels": {
+        "draft-smoke": {
+          "n_cases": 2,
+          "n_calls": 8,
+          "statuses_original": {
+            "accepted": 7,
+            "failed_evidence_gate": 1
+          },
+          "statuses_replayed": {
+            "accepted": 7,
+            "failed_evidence_gate": 1
+          },
+          "evidence_gate_reasons_replayed": {
+            "excerpt_repeated_in_note": 1
+          },
+          "n_complete_original": 1,
+          "n_complete_replayed": 1,
+          "strict_available_any": [
+            "av-126f5d9b831cb5d0a7cc",
+            "av-50bbb004e81bdb79c31b"
+          ],
+          "strict_only_abstentions_elsewhere": [
+            "av-50bbb004e81bdb79c31b"
+          ],
+          "strict_only_abstentions_elsewhere_incomplete": [],
+          "incl_available_any": [
+            "av-126f5d9b831cb5d0a7cc",
+            "av-50bbb004e81bdb79c31b"
+          ],
+          "incl_only_abstentions_elsewhere": [
+            "av-50bbb004e81bdb79c31b"
+          ],
+          "single_doc_cases": [],
+          "two_doc_cases": [
+            "av-126f5d9b831cb5d0a7cc",
+            "av-50bbb004e81bdb79c31b"
+          ]
+        },
+        "draft-check": {
+          "n_cases": 8,
+          "n_calls": 32,
+          "statuses_original": {
+            "accepted": 19,
+            "failed_evidence_gate": 3,
+            "abstained": 7,
+            "invalid_fields": 3
+          },
+          "statuses_replayed": {
+            "accepted": 22,
+            "failed_evidence_gate": 3,
+            "abstained": 7
+          },
+          "evidence_gate_reasons_replayed": {
+            "excerpt_repeated_in_note": 2,
+            "span_not_in_record": 1
+          },
+          "n_complete_original": 1,
+          "n_complete_replayed": 2,
+          "strict_available_any": [
+            "av-6f0785b0d618f44b7cc9",
+            "av-dd3cfa2c42367b5b5f09",
+            "av-622749ed313bebfa20ee",
+            "av-1ac6bc81e3c85ff12d5f"
+          ],
+          "strict_only_abstentions_elsewhere": [
+            "av-dd3cfa2c42367b5b5f09",
+            "av-622749ed313bebfa20ee",
+            "av-1ac6bc81e3c85ff12d5f"
+          ],
+          "strict_only_abstentions_elsewhere_incomplete": [
+            "av-dd3cfa2c42367b5b5f09",
+            "av-1ac6bc81e3c85ff12d5f"
+          ],
+          "incl_available_any": [
+            "av-6f0785b0d618f44b7cc9",
+            "av-dd3cfa2c42367b5b5f09",
+            "av-622749ed313bebfa20ee",
+            "av-1ac6bc81e3c85ff12d5f"
+          ],
+          "incl_only_abstentions_elsewhere": [
+            "av-dd3cfa2c42367b5b5f09",
+            "av-622749ed313bebfa20ee",
+            "av-1ac6bc81e3c85ff12d5f"
+          ],
+          "single_doc_cases": [],
+          "two_doc_cases": [
+            "av-58d34c114a910fc50f8d",
+            "av-6f0785b0d618f44b7cc9",
+            "av-cbaf95e90ffa408560f6",
+            "av-e7c1f71db4a8a7952c57",
+            "av-dd3cfa2c42367b5b5f09",
+            "av-622749ed313bebfa20ee",
+            "av-12a83dfefee29507028c",
+            "av-1ac6bc81e3c85ff12d5f"
+          ]
+        }
+      }
+    },
+    "B": {
+      "all_panels": {
+        "n_cases": 10,
+        "n_calls": 40,
+        "statuses_original": {
+          "accepted": 22,
+          "failed_evidence_gate": 7,
+          "abstained": 9,
+          "invalid_length": 1,
+          "invalid_fields": 1
+        },
+        "statuses_replayed": {
+          "accepted": 22,
+          "failed_evidence_gate": 8,
+          "abstained": 9,
+          "invalid_length": 1
+        },
+        "evidence_gate_reasons_replayed": {
+          "excerpt_repeated_in_note": 5,
+          "span_not_in_record": 3
+        },
+        "n_complete_original": 3,
+        "n_complete_replayed": 3,
+        "strict_available_any": [
+          "av-126f5d9b831cb5d0a7cc",
+          "av-622749ed313bebfa20ee"
+        ],
+        "strict_only_abstentions_elsewhere": [
+          "av-126f5d9b831cb5d0a7cc"
+        ],
+        "strict_only_abstentions_elsewhere_incomplete": [],
+        "incl_available_any": [
+          "av-126f5d9b831cb5d0a7cc",
+          "av-622749ed313bebfa20ee"
+        ],
+        "incl_only_abstentions_elsewhere": [
+          "av-126f5d9b831cb5d0a7cc"
+        ],
+        "single_doc_cases": [
+          "av-50bbb004e81bdb79c31b",
+          "av-58d34c114a910fc50f8d",
+          "av-6f0785b0d618f44b7cc9",
+          "av-cbaf95e90ffa408560f6",
+          "av-dd3cfa2c42367b5b5f09",
+          "av-12a83dfefee29507028c",
+          "av-1ac6bc81e3c85ff12d5f"
+        ],
+        "two_doc_cases": [
+          "av-126f5d9b831cb5d0a7cc",
+          "av-e7c1f71db4a8a7952c57",
+          "av-622749ed313bebfa20ee"
+        ]
+      },
+      "panels": {
+        "draft-smoke": {
+          "n_cases": 2,
+          "n_calls": 8,
+          "statuses_original": {
+            "accepted": 8
+          },
+          "statuses_replayed": {
+            "accepted": 8
+          },
+          "evidence_gate_reasons_replayed": {},
+          "n_complete_original": 2,
+          "n_complete_replayed": 2,
+          "strict_available_any": [
+            "av-126f5d9b831cb5d0a7cc"
+          ],
+          "strict_only_abstentions_elsewhere": [
+            "av-126f5d9b831cb5d0a7cc"
+          ],
+          "strict_only_abstentions_elsewhere_incomplete": [],
+          "incl_available_any": [
+            "av-126f5d9b831cb5d0a7cc"
+          ],
+          "incl_only_abstentions_elsewhere": [
+            "av-126f5d9b831cb5d0a7cc"
+          ],
+          "single_doc_cases": [
+            "av-50bbb004e81bdb79c31b"
+          ],
+          "two_doc_cases": [
+            "av-126f5d9b831cb5d0a7cc"
+          ]
+        },
+        "draft-check": {
+          "n_cases": 8,
+          "n_calls": 32,
+          "statuses_original": {
+            "accepted": 14,
+            "failed_evidence_gate": 7,
+            "abstained": 9,
+            "invalid_length": 1,
+            "invalid_fields": 1
+          },
+          "statuses_replayed": {
+            "accepted": 14,
+            "failed_evidence_gate": 8,
+            "abstained": 9,
+            "invalid_length": 1
+          },
+          "evidence_gate_reasons_replayed": {
+            "excerpt_repeated_in_note": 5,
+            "span_not_in_record": 3
+          },
+          "n_complete_original": 1,
+          "n_complete_replayed": 1,
+          "strict_available_any": [
+            "av-622749ed313bebfa20ee"
+          ],
+          "strict_only_abstentions_elsewhere": [],
+          "strict_only_abstentions_elsewhere_incomplete": [],
+          "incl_available_any": [
+            "av-622749ed313bebfa20ee"
+          ],
+          "incl_only_abstentions_elsewhere": [],
+          "single_doc_cases": [
+            "av-58d34c114a910fc50f8d",
+            "av-6f0785b0d618f44b7cc9",
+            "av-cbaf95e90ffa408560f6",
+            "av-dd3cfa2c42367b5b5f09",
+            "av-12a83dfefee29507028c",
+            "av-1ac6bc81e3c85ff12d5f"
+          ],
+          "two_doc_cases": [
+            "av-e7c1f71db4a8a7952c57",
+            "av-622749ed313bebfa20ee"
+          ]
+        }
+      }
+    }
+  },
+  "cases": {
+    "A": [
+      {
+        "panel": "draft-check",
+        "view": "A",
+        "qid": "av-58d34c114a910fc50f8d",
+        "n_docs": 2,
+        "doc_sizes": [
+          2,
+          2
+        ],
+        "statuses_original": {
+          "A": "accepted",
+          "B": "failed_evidence_gate",
+          "C": "abstained",
+          "D": "accepted"
+        },
+        "statuses_replayed": {
+          "A": "accepted",
+          "B": "failed_evidence_gate",
+          "C": "abstained",
+          "D": "accepted"
+        },
+        "accepted_after_replay": [
+          "A",
+          "D"
+        ],
+        "stances": {
+          "A": 0,
+          "D": 0
+        },
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 0,
+        "n_inclusive_options": 0,
+        "n_all_matched_options": 0,
+        "strict_examples": [],
+        "inclusive_examples": [],
+        "nonaccepted_after_replay": {
+          "B": "failed_evidence_gate",
+          "C": "abstained"
+        },
+        "only_abstentions_elsewhere": false,
+        "strict_available_any": false,
+        "incl_available_any": false,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      },
+      {
+        "panel": "draft-check",
+        "view": "A",
+        "qid": "av-6f0785b0d618f44b7cc9",
+        "n_docs": 2,
+        "doc_sizes": [
+          2,
+          2
+        ],
+        "statuses_original": {
+          "A": "accepted",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "failed_evidence_gate"
+        },
+        "statuses_replayed": {
+          "A": "accepted",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "failed_evidence_gate"
+        },
+        "accepted_after_replay": [
+          "A",
+          "B",
+          "C"
+        ],
+        "stances": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 2,
+        "n_inclusive_options": 2,
+        "n_all_matched_options": 2,
+        "strict_examples": [
+          {
+            "same": [
+              "B",
+              "C"
+            ],
+            "diff": [
+              "A",
+              "B"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          },
+          {
+            "same": [
+              "B",
+              "C"
+            ],
+            "diff": [
+              "A",
+              "C"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          }
+        ],
+        "inclusive_examples": [
+          {
+            "same": [
+              "B",
+              "C"
+            ],
+            "diff": [
+              "A",
+              "B"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          },
+          {
+            "same": [
+              "B",
+              "C"
+            ],
+            "diff": [
+              "A",
+              "C"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          }
+        ],
+        "nonaccepted_after_replay": {
+          "D": "failed_evidence_gate"
+        },
+        "only_abstentions_elsewhere": false,
+        "strict_available_any": true,
+        "incl_available_any": true,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      },
+      {
+        "panel": "draft-check",
+        "view": "A",
+        "qid": "av-cbaf95e90ffa408560f6",
+        "n_docs": 2,
+        "doc_sizes": [
+          2,
+          2
+        ],
+        "statuses_original": {
+          "A": "accepted",
+          "B": "failed_evidence_gate",
+          "C": "abstained",
+          "D": "abstained"
+        },
+        "statuses_replayed": {
+          "A": "accepted",
+          "B": "failed_evidence_gate",
+          "C": "abstained",
+          "D": "abstained"
+        },
+        "accepted_after_replay": [
+          "A"
+        ],
+        "stances": {
+          "A": 1
+        },
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 0,
+        "n_inclusive_options": 0,
+        "n_all_matched_options": 0,
+        "strict_examples": [],
+        "inclusive_examples": [],
+        "nonaccepted_after_replay": {
+          "B": "failed_evidence_gate",
+          "C": "abstained",
+          "D": "abstained"
+        },
+        "only_abstentions_elsewhere": false,
+        "strict_available_any": false,
+        "incl_available_any": false,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      },
+      {
+        "panel": "draft-check",
+        "view": "A",
+        "qid": "av-e7c1f71db4a8a7952c57",
+        "n_docs": 2,
+        "doc_sizes": [
+          2,
+          2
+        ],
+        "statuses_original": {
+          "A": "invalid_fields",
+          "B": "abstained",
+          "C": "abstained",
+          "D": "accepted"
+        },
+        "statuses_replayed": {
+          "A": "accepted",
+          "B": "abstained",
+          "C": "abstained",
+          "D": "accepted"
+        },
+        "accepted_after_replay": [
+          "A",
+          "D"
+        ],
+        "stances": {
+          "A": 0,
+          "D": 0
+        },
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 0,
+        "n_inclusive_options": 0,
+        "n_all_matched_options": 0,
+        "strict_examples": [],
+        "inclusive_examples": [],
+        "nonaccepted_after_replay": {
+          "B": "abstained",
+          "C": "abstained"
+        },
+        "only_abstentions_elsewhere": true,
+        "strict_available_any": false,
+        "incl_available_any": false,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      },
+      {
+        "panel": "draft-check",
+        "view": "A",
+        "qid": "av-dd3cfa2c42367b5b5f09",
+        "n_docs": 2,
+        "doc_sizes": [
+          2,
+          2
+        ],
+        "statuses_original": {
+          "A": "abstained",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "invalid_fields"
+        },
+        "statuses_replayed": {
+          "A": "abstained",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "accepted"
+        },
+        "accepted_after_replay": [
+          "B",
+          "C",
+          "D"
+        ],
+        "stances": {
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 2,
+        "n_inclusive_options": 2,
+        "n_all_matched_options": 2,
+        "strict_examples": [
+          {
+            "same": [
+              "B",
+              "C"
+            ],
+            "diff": [
+              "B",
+              "D"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          },
+          {
+            "same": [
+              "B",
+              "C"
+            ],
+            "diff": [
+              "C",
+              "D"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          }
+        ],
+        "inclusive_examples": [
+          {
+            "same": [
+              "B",
+              "C"
+            ],
+            "diff": [
+              "B",
+              "D"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          },
+          {
+            "same": [
+              "B",
+              "C"
+            ],
+            "diff": [
+              "C",
+              "D"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          }
+        ],
+        "nonaccepted_after_replay": {
+          "A": "abstained"
+        },
+        "only_abstentions_elsewhere": true,
+        "strict_available_any": true,
+        "incl_available_any": true,
+        "strict_only_abstentions_elsewhere": true,
+        "incl_only_abstentions_elsewhere": true
+      },
+      {
+        "panel": "draft-check",
+        "view": "A",
+        "qid": "av-622749ed313bebfa20ee",
+        "n_docs": 2,
+        "doc_sizes": [
+          2,
+          2
+        ],
+        "statuses_original": {
+          "A": "invalid_fields",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "accepted"
+        },
+        "statuses_replayed": {
+          "A": "accepted",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "accepted"
+        },
+        "accepted_after_replay": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "stances": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "complete_original": false,
+        "complete_replayed": true,
+        "n_strict_options": 8,
+        "n_inclusive_options": 8,
+        "n_all_matched_options": 8,
+        "strict_examples": [
+          {
+            "same": [
+              "A",
+              "C"
+            ],
+            "diff": [
+              "A",
+              "B"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          },
+          {
+            "same": [
+              "A",
+              "C"
+            ],
+            "diff": [
+              "A",
+              "D"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          },
+          {
+            "same": [
+              "A",
+              "C"
+            ],
+            "diff": [
+              "B",
+              "C"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          }
+        ],
+        "inclusive_examples": [
+          {
+            "same": [
+              "A",
+              "C"
+            ],
+            "diff": [
+              "A",
+              "B"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          },
+          {
+            "same": [
+              "A",
+              "C"
+            ],
+            "diff": [
+              "A",
+              "D"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          },
+          {
+            "same": [
+              "A",
+              "C"
+            ],
+            "diff": [
+              "B",
+              "C"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          }
+        ],
+        "nonaccepted_after_replay": {},
+        "only_abstentions_elsewhere": true,
+        "strict_available_any": true,
+        "incl_available_any": true,
+        "strict_only_abstentions_elsewhere": true,
+        "incl_only_abstentions_elsewhere": true
+      },
+      {
+        "panel": "draft-check",
+        "view": "A",
+        "qid": "av-12a83dfefee29507028c",
+        "n_docs": 2,
+        "doc_sizes": [
+          2,
+          2
+        ],
+        "statuses_original": {
+          "A": "accepted",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "accepted"
+        },
+        "statuses_replayed": {
+          "A": "accepted",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "accepted"
+        },
+        "accepted_after_replay": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "stances": {
+          "A": 1,
+          "B": 1,
+          "C": 0,
+          "D": 0
+        },
+        "complete_original": true,
+        "complete_replayed": true,
+        "n_strict_options": 0,
+        "n_inclusive_options": 0,
+        "n_all_matched_options": 0,
+        "strict_examples": [],
+        "inclusive_examples": [],
+        "nonaccepted_after_replay": {},
+        "only_abstentions_elsewhere": true,
+        "strict_available_any": false,
+        "incl_available_any": false,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      },
+      {
+        "panel": "draft-check",
+        "view": "A",
+        "qid": "av-1ac6bc81e3c85ff12d5f",
+        "n_docs": 2,
+        "doc_sizes": [
+          2,
+          2
+        ],
+        "statuses_original": {
+          "A": "abstained",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "accepted"
+        },
+        "statuses_replayed": {
+          "A": "abstained",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "accepted"
+        },
+        "accepted_after_replay": [
+          "B",
+          "C",
+          "D"
+        ],
+        "stances": {
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 2,
+        "n_inclusive_options": 2,
+        "n_all_matched_options": 2,
+        "strict_examples": [
+          {
+            "same": [
+              "B",
+              "C"
+            ],
+            "diff": [
+              "B",
+              "D"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          },
+          {
+            "same": [
+              "B",
+              "C"
+            ],
+            "diff": [
+              "C",
+              "D"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          }
+        ],
+        "inclusive_examples": [
+          {
+            "same": [
+              "B",
+              "C"
+            ],
+            "diff": [
+              "B",
+              "D"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          },
+          {
+            "same": [
+              "B",
+              "C"
+            ],
+            "diff": [
+              "C",
+              "D"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          }
+        ],
+        "nonaccepted_after_replay": {
+          "A": "abstained"
+        },
+        "only_abstentions_elsewhere": true,
+        "strict_available_any": true,
+        "incl_available_any": true,
+        "strict_only_abstentions_elsewhere": true,
+        "incl_only_abstentions_elsewhere": true
+      }
+    ],
+    "B": [
+      {
+        "panel": "draft-check",
+        "view": "B",
+        "qid": "av-58d34c114a910fc50f8d",
+        "n_docs": 1,
+        "doc_sizes": [
+          4
+        ],
+        "statuses_original": {
+          "A": "accepted",
+          "B": "failed_evidence_gate",
+          "C": "failed_evidence_gate",
+          "D": "failed_evidence_gate"
+        },
+        "statuses_replayed": {
+          "A": "accepted",
+          "B": "failed_evidence_gate",
+          "C": "failed_evidence_gate",
+          "D": "failed_evidence_gate"
+        },
+        "accepted_after_replay": [
+          "A"
+        ],
+        "stances": {
+          "A": 0
+        },
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 0,
+        "n_inclusive_options": 0,
+        "n_all_matched_options": 0,
+        "strict_examples": [],
+        "inclusive_examples": [],
+        "nonaccepted_after_replay": {
+          "C": "failed_evidence_gate",
+          "B": "failed_evidence_gate",
+          "D": "failed_evidence_gate"
+        },
+        "only_abstentions_elsewhere": false,
+        "strict_available_any": false,
+        "incl_available_any": false,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      },
+      {
+        "panel": "draft-check",
+        "view": "B",
+        "qid": "av-6f0785b0d618f44b7cc9",
+        "n_docs": 1,
+        "doc_sizes": [
+          4
+        ],
+        "statuses_original": {
+          "A": "accepted",
+          "B": "abstained",
+          "C": "abstained",
+          "D": "failed_evidence_gate"
+        },
+        "statuses_replayed": {
+          "A": "accepted",
+          "B": "abstained",
+          "C": "abstained",
+          "D": "failed_evidence_gate"
+        },
+        "accepted_after_replay": [
+          "A"
+        ],
+        "stances": {
+          "A": 0
+        },
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 0,
+        "n_inclusive_options": 0,
+        "n_all_matched_options": 0,
+        "strict_examples": [],
+        "inclusive_examples": [],
+        "nonaccepted_after_replay": {
+          "D": "failed_evidence_gate",
+          "B": "abstained",
+          "C": "abstained"
+        },
+        "only_abstentions_elsewhere": false,
+        "strict_available_any": false,
+        "incl_available_any": false,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      },
+      {
+        "panel": "draft-check",
+        "view": "B",
+        "qid": "av-cbaf95e90ffa408560f6",
+        "n_docs": 1,
+        "doc_sizes": [
+          4
+        ],
+        "statuses_original": {
+          "A": "abstained",
+          "B": "abstained",
+          "C": "abstained",
+          "D": "abstained"
+        },
+        "statuses_replayed": {
+          "A": "abstained",
+          "B": "abstained",
+          "C": "abstained",
+          "D": "abstained"
+        },
+        "accepted_after_replay": [],
+        "stances": {},
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 0,
+        "n_inclusive_options": 0,
+        "n_all_matched_options": 0,
+        "strict_examples": [],
+        "inclusive_examples": [],
+        "nonaccepted_after_replay": {
+          "A": "abstained",
+          "C": "abstained",
+          "D": "abstained",
+          "B": "abstained"
+        },
+        "only_abstentions_elsewhere": true,
+        "strict_available_any": false,
+        "incl_available_any": false,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      },
+      {
+        "panel": "draft-check",
+        "view": "B",
+        "qid": "av-e7c1f71db4a8a7952c57",
+        "n_docs": 2,
+        "doc_sizes": [
+          2,
+          2
+        ],
+        "statuses_original": {
+          "A": "failed_evidence_gate",
+          "B": "abstained",
+          "C": "invalid_length",
+          "D": "abstained"
+        },
+        "statuses_replayed": {
+          "A": "failed_evidence_gate",
+          "B": "abstained",
+          "C": "invalid_length",
+          "D": "abstained"
+        },
+        "accepted_after_replay": [],
+        "stances": {},
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 0,
+        "n_inclusive_options": 0,
+        "n_all_matched_options": 0,
+        "strict_examples": [],
+        "inclusive_examples": [],
+        "nonaccepted_after_replay": {
+          "B": "abstained",
+          "C": "invalid_length",
+          "D": "abstained",
+          "A": "failed_evidence_gate"
+        },
+        "only_abstentions_elsewhere": false,
+        "strict_available_any": false,
+        "incl_available_any": false,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      },
+      {
+        "panel": "draft-check",
+        "view": "B",
+        "qid": "av-dd3cfa2c42367b5b5f09",
+        "n_docs": 1,
+        "doc_sizes": [
+          4
+        ],
+        "statuses_original": {
+          "A": "accepted",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "accepted"
+        },
+        "statuses_replayed": {
+          "A": "accepted",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "accepted"
+        },
+        "accepted_after_replay": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "stances": {
+          "A": 0,
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "complete_original": true,
+        "complete_replayed": true,
+        "n_strict_options": 0,
+        "n_inclusive_options": 0,
+        "n_all_matched_options": 0,
+        "strict_examples": [],
+        "inclusive_examples": [],
+        "nonaccepted_after_replay": {},
+        "only_abstentions_elsewhere": true,
+        "strict_available_any": false,
+        "incl_available_any": false,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      },
+      {
+        "panel": "draft-check",
+        "view": "B",
+        "qid": "av-622749ed313bebfa20ee",
+        "n_docs": 2,
+        "doc_sizes": [
+          2,
+          2
+        ],
+        "statuses_original": {
+          "A": "accepted",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "invalid_fields"
+        },
+        "statuses_replayed": {
+          "A": "accepted",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "failed_evidence_gate"
+        },
+        "accepted_after_replay": [
+          "A",
+          "B",
+          "C"
+        ],
+        "stances": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 2,
+        "n_inclusive_options": 2,
+        "n_all_matched_options": 2,
+        "strict_examples": [
+          {
+            "same": [
+              "A",
+              "C"
+            ],
+            "diff": [
+              "A",
+              "B"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          },
+          {
+            "same": [
+              "A",
+              "C"
+            ],
+            "diff": [
+              "B",
+              "C"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          }
+        ],
+        "inclusive_examples": [
+          {
+            "same": [
+              "A",
+              "C"
+            ],
+            "diff": [
+              "A",
+              "B"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          },
+          {
+            "same": [
+              "A",
+              "C"
+            ],
+            "diff": [
+              "B",
+              "C"
+            ],
+            "stance": [
+              0,
+              0
+            ]
+          }
+        ],
+        "nonaccepted_after_replay": {
+          "D": "failed_evidence_gate"
+        },
+        "only_abstentions_elsewhere": false,
+        "strict_available_any": true,
+        "incl_available_any": true,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      },
+      {
+        "panel": "draft-check",
+        "view": "B",
+        "qid": "av-12a83dfefee29507028c",
+        "n_docs": 1,
+        "doc_sizes": [
+          4
+        ],
+        "statuses_original": {
+          "A": "accepted",
+          "B": "accepted",
+          "C": "failed_evidence_gate",
+          "D": "failed_evidence_gate"
+        },
+        "statuses_replayed": {
+          "A": "accepted",
+          "B": "accepted",
+          "C": "failed_evidence_gate",
+          "D": "failed_evidence_gate"
+        },
+        "accepted_after_replay": [
+          "A",
+          "B"
+        ],
+        "stances": {
+          "A": 1,
+          "B": 1
+        },
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 0,
+        "n_inclusive_options": 0,
+        "n_all_matched_options": 0,
+        "strict_examples": [],
+        "inclusive_examples": [],
+        "nonaccepted_after_replay": {
+          "C": "failed_evidence_gate",
+          "D": "failed_evidence_gate"
+        },
+        "only_abstentions_elsewhere": false,
+        "strict_available_any": false,
+        "incl_available_any": false,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      },
+      {
+        "panel": "draft-check",
+        "view": "B",
+        "qid": "av-1ac6bc81e3c85ff12d5f",
+        "n_docs": 1,
+        "doc_sizes": [
+          4
+        ],
+        "statuses_original": {
+          "A": "abstained",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "accepted"
+        },
+        "statuses_replayed": {
+          "A": "abstained",
+          "B": "accepted",
+          "C": "accepted",
+          "D": "accepted"
+        },
+        "accepted_after_replay": [
+          "B",
+          "C",
+          "D"
+        ],
+        "stances": {
+          "B": 0,
+          "C": 0,
+          "D": 0
+        },
+        "complete_original": false,
+        "complete_replayed": false,
+        "n_strict_options": 0,
+        "n_inclusive_options": 0,
+        "n_all_matched_options": 0,
+        "strict_examples": [],
+        "inclusive_examples": [],
+        "nonaccepted_after_replay": {
+          "A": "abstained"
+        },
+        "only_abstentions_elsewhere": true,
+        "strict_available_any": false,
+        "incl_available_any": false,
+        "strict_only_abstentions_elsewhere": false,
+        "incl_only_abstentions_elsewhere": false
+      }
+    ]
+  },
+  "recovered_parser_failures": {
+    "n_recovered": 3,
+    "recovered": [
+      {
+        "panel": "draft-check",
+        "view": "A",
+        "qid": "av-e7c1f71db4a8a7952c57",
+        "agent": "A",
+        "status_original": "invalid_fields",
+        "status_replayed": "accepted",
+        "reasons": [],
+        "repairs": [
+          "stance_numeric_string"
+        ],
+        "stance": 0,
+        "span_copy_exact": false,
+        "span_token_recall": 0.8571428571428571,
+        "document_sha256": "cc5267494c102405",
+        "authorized_view_sha256": "cc5267494c102405"
+      },
+      {
+        "panel": "draft-check",
+        "view": "A",
+        "qid": "av-dd3cfa2c42367b5b5f09",
+        "agent": "D",
+        "status_original": "invalid_fields",
+        "status_replayed": "accepted",
+        "reasons": [],
+        "repairs": [
+          "stance_numeric_string"
+        ],
+        "stance": 0,
+        "span_copy_exact": false,
+        "span_token_recall": 0.6,
+        "document_sha256": "141fa02fd01956a5",
+        "authorized_view_sha256": "141fa02fd01956a5"
+      },
+      {
+        "panel": "draft-check",
+        "view": "A",
+        "qid": "av-622749ed313bebfa20ee",
+        "agent": "A",
+        "status_original": "invalid_fields",
+        "status_replayed": "accepted",
+        "reasons": [],
+        "repairs": [
+          "stance_numeric_string"
+        ],
+        "stance": 0,
+        "span_copy_exact": false,
+        "span_token_recall": 0.0,
+        "document_sha256": "802dd40526b9419c",
+        "authorized_view_sha256": "802dd40526b9419c"
+      }
+    ],
+    "recovered_exact_span_in_note": 0,
+    "recovered_token_recall_mean": 0.4857142857142857,
+    "recovered_token_recall_over_0_5": 2,
+    "all_accepted_token_recall_mean": 0.5764239028944912,
+    "all_accepted_exact_span_in_note": 0,
+    "repaired_but_still_not_accepted": [
+      {
+        "panel": "draft-check",
+        "view": "B",
+        "qid": "av-622749ed313bebfa20ee",
+        "agent": "D",
+        "status_original": "invalid_fields",
+        "status_replayed": "failed_evidence_gate",
+        "reasons": [
+          "span_not_in_record"
+        ],
+        "repairs": [
+          "stance_label_string"
+        ],
+        "stance": null,
+        "span_copy_exact": null,
+        "span_token_recall": null,
+        "document_sha256": "802dd40526b9419c",
+        "authorized_view_sha256": "802dd40526b9419c"
+      }
+    ]
+  },
+  "unique_claim_material": {
+    "draft-check": {
+      "n": 17,
+      "with_abstention": 6,
+      "status_totals": {
+        "accepted": 36,
+        "failed_evidence_gate": 11,
+        "abstained": 16,
+        "invalid_length": 1
+      },
+      "rows": [
+        {
+          "combo_key": "cadd15bd8b52f749",
+          "claim": "In 2017, we recorded an inflow of foreign direct investment amounting to R17 billion",
+          "view_sha256": "a6189dd0aec02e4f",
+          "n_calls": 6,
+          "statuses_replayed": {
+            "accepted": 2,
+            "failed_evidence_gate": 4
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A",
+            "B"
+          ],
+          "qids": [
+            "av-58d34c114a910fc50f8d"
+          ],
+          "agents": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "efe098b81cdd4e18",
+          "claim": "In 2017, we recorded an inflow of foreign direct investment amounting to R17 billion",
+          "view_sha256": "25e8c645a06c1cf8",
+          "n_calls": 2,
+          "statuses_replayed": {
+            "abstained": 1,
+            "accepted": 1
+          },
+          "has_abstention": true,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A"
+          ],
+          "qids": [
+            "av-58d34c114a910fc50f8d"
+          ],
+          "agents": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "e18f92ff0cc8b8c4",
+          "claim": "Former President of the United States, Theodore Roosevelt once said \"To anger a conservative, lie to him. To anger a liberal, tell him the truth.\"",
+          "view_sha256": "44ea421fc7cbff83",
+          "n_calls": 6,
+          "statuses_replayed": {
+            "accepted": 2,
+            "failed_evidence_gate": 2,
+            "abstained": 2
+          },
+          "has_abstention": true,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A",
+            "B"
+          ],
+          "qids": [
+            "av-6f0785b0d618f44b7cc9"
+          ],
+          "agents": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "24d22b868c8a382c",
+          "claim": "Former President of the United States, Theodore Roosevelt once said \"To anger a conservative, lie to him. To anger a liberal, tell him the truth.\"",
+          "view_sha256": "2a28ae44115e86bb",
+          "n_calls": 2,
+          "statuses_replayed": {
+            "accepted": 2
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A"
+          ],
+          "qids": [
+            "av-6f0785b0d618f44b7cc9"
+          ],
+          "agents": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "combo_key": "3f837fa07e83a1c4",
+          "claim": "Soon Ram Mandir will also have a kitchen and Bhojanalya, where devotees visiting the town will be offered free meals and the ‘Raghupati’ laddus as Prasadam",
+          "view_sha256": "157501c3fcf05e2f",
+          "n_calls": 2,
+          "statuses_replayed": {
+            "accepted": 1,
+            "failed_evidence_gate": 1
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A"
+          ],
+          "qids": [
+            "av-cbaf95e90ffa408560f6"
+          ],
+          "agents": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "combo_key": "e05dde9984008ae1",
+          "claim": "Soon Ram Mandir will also have a kitchen and Bhojanalya, where devotees visiting the town will be offered free meals and the ‘Raghupati’ laddus as Prasadam",
+          "view_sha256": "b2c1e9237caba558",
+          "n_calls": 6,
+          "statuses_replayed": {
+            "abstained": 6
+          },
+          "has_abstention": true,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A",
+            "B"
+          ],
+          "qids": [
+            "av-cbaf95e90ffa408560f6"
+          ],
+          "agents": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "06289e09817972af",
+          "claim": "Americans in swing states do not want to hear about the impeachment of Donald Trump in 2019.",
+          "view_sha256": "cc5267494c102405",
+          "n_calls": 2,
+          "statuses_replayed": {
+            "accepted": 2
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A"
+          ],
+          "qids": [
+            "av-e7c1f71db4a8a7952c57"
+          ],
+          "agents": [
+            "A",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "0d65e32db42d65f9",
+          "claim": "Americans in swing states do not want to hear about the impeachment of Donald Trump in 2019.",
+          "view_sha256": "faf60ea20cef36df",
+          "n_calls": 4,
+          "statuses_replayed": {
+            "abstained": 4
+          },
+          "has_abstention": true,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A",
+            "B"
+          ],
+          "qids": [
+            "av-e7c1f71db4a8a7952c57"
+          ],
+          "agents": [
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "202798aceeb9338c",
+          "claim": "The radiation from cell phones and 5G towers are what is currently killing people, not coronavirus.",
+          "view_sha256": "141fa02fd01956a5",
+          "n_calls": 2,
+          "statuses_replayed": {
+            "abstained": 1,
+            "accepted": 1
+          },
+          "has_abstention": true,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A"
+          ],
+          "qids": [
+            "av-dd3cfa2c42367b5b5f09"
+          ],
+          "agents": [
+            "A",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "3c7e8af08125cbd2",
+          "claim": "The radiation from cell phones and 5G towers are what is currently killing people, not coronavirus.",
+          "view_sha256": "9fd3d952e58f2b1c",
+          "n_calls": 6,
+          "statuses_replayed": {
+            "accepted": 6
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A",
+            "B"
+          ],
+          "qids": [
+            "av-dd3cfa2c42367b5b5f09"
+          ],
+          "agents": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "cf35b4bde0c34b14",
+          "claim": "Olive Garden restaurant chain are funding trumps 2020 campaign.",
+          "view_sha256": "802dd40526b9419c",
+          "n_calls": 4,
+          "statuses_replayed": {
+            "accepted": 3,
+            "failed_evidence_gate": 1
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A",
+            "B"
+          ],
+          "qids": [
+            "av-622749ed313bebfa20ee"
+          ],
+          "agents": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "6efae5f7589f0244",
+          "claim": "Olive Garden restaurant chain are funding trumps 2020 campaign.",
+          "view_sha256": "8ac659e7d3ded1c5",
+          "n_calls": 4,
+          "statuses_replayed": {
+            "accepted": 4
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A",
+            "B"
+          ],
+          "qids": [
+            "av-622749ed313bebfa20ee"
+          ],
+          "agents": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "5de87683210f7888",
+          "claim": "President Geingob of Namibia fined all those who attended the party he hosted to mark his political party Swapo’s (South West Africa People’s Organisation) 60th birthday during the coronavirus lockdown when gatherings were banned.",
+          "view_sha256": "366ca0406eb0beba",
+          "n_calls": 6,
+          "statuses_replayed": {
+            "accepted": 4,
+            "failed_evidence_gate": 2
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A",
+            "B"
+          ],
+          "qids": [
+            "av-12a83dfefee29507028c"
+          ],
+          "agents": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "194645fc4ec5b033",
+          "claim": "President Geingob of Namibia fined all those who attended the party he hosted to mark his political party Swapo’s (South West Africa People’s Organisation) 60th birthday during the coronavirus lockdown when gatherings were banned.",
+          "view_sha256": "c53b490a4e286d6f",
+          "n_calls": 2,
+          "statuses_replayed": {
+            "accepted": 2
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A"
+          ],
+          "qids": [
+            "av-12a83dfefee29507028c"
+          ],
+          "agents": [
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "a2ddddcae704a169",
+          "claim": "Nigeria is one of the Freest Countries for the Press and Media",
+          "view_sha256": "ef5cdda2c24ef7b6",
+          "n_calls": 6,
+          "statuses_replayed": {
+            "abstained": 2,
+            "accepted": 4
+          },
+          "has_abstention": true,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A",
+            "B"
+          ],
+          "qids": [
+            "av-1ac6bc81e3c85ff12d5f"
+          ],
+          "agents": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "8255c4bdd6f40931",
+          "claim": "Nigeria is one of the Freest Countries for the Press and Media",
+          "view_sha256": "aeef4b91df460c2c",
+          "n_calls": 2,
+          "statuses_replayed": {
+            "accepted": 2
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "A"
+          ],
+          "qids": [
+            "av-1ac6bc81e3c85ff12d5f"
+          ],
+          "agents": [
+            "B",
+            "C"
+          ]
+        },
+        {
+          "combo_key": "55d06a7812194174",
+          "claim": "Americans in swing states do not want to hear about the impeachment of Donald Trump in 2019.",
+          "view_sha256": "7c04e899519069db",
+          "n_calls": 2,
+          "statuses_replayed": {
+            "invalid_length": 1,
+            "failed_evidence_gate": 1
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-check"
+          ],
+          "views": [
+            "B"
+          ],
+          "qids": [
+            "av-e7c1f71db4a8a7952c57"
+          ],
+          "agents": [
+            "A",
+            "C"
+          ]
+        }
+      ]
+    },
+    "draft-smoke": {
+      "n": 4,
+      "with_abstention": 0,
+      "status_totals": {
+        "accepted": 15,
+        "failed_evidence_gate": 1
+      },
+      "rows": [
+        {
+          "combo_key": "707b462abd7eedb0",
+          "claim": "Indian Prime Minister Modi launched an initiative for improving women's safety by setting up a helpline number that helps in keeping GPRS track of the vehicle that women are travelling in.",
+          "view_sha256": "1f928ee6575d7bdf",
+          "n_calls": 4,
+          "statuses_replayed": {
+            "accepted": 3,
+            "failed_evidence_gate": 1
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-smoke"
+          ],
+          "views": [
+            "A",
+            "B"
+          ],
+          "qids": [
+            "av-126f5d9b831cb5d0a7cc"
+          ],
+          "agents": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "525d56137e19f478",
+          "claim": "Indian Prime Minister Modi launched an initiative for improving women's safety by setting up a helpline number that helps in keeping GPRS track of the vehicle that women are travelling in.",
+          "view_sha256": "cfd1e41f27a67d16",
+          "n_calls": 4,
+          "statuses_replayed": {
+            "accepted": 4
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-smoke"
+          ],
+          "views": [
+            "A",
+            "B"
+          ],
+          "qids": [
+            "av-126f5d9b831cb5d0a7cc"
+          ],
+          "agents": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        },
+        {
+          "combo_key": "9f6938a3cf6af853",
+          "claim": "Bill Gates is pushing vaccines and global depopulation, and he owns 15% of the WHO (World Health Organisation). The WHO is a business which is also owned by George Soros and the Rockerfellers.",
+          "view_sha256": "b702782a2fe0a797",
+          "n_calls": 2,
+          "statuses_replayed": {
+            "accepted": 2
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-smoke"
+          ],
+          "views": [
+            "A"
+          ],
+          "qids": [
+            "av-50bbb004e81bdb79c31b"
+          ],
+          "agents": [
+            "A",
+            "B"
+          ]
+        },
+        {
+          "combo_key": "92b51ce73bac4eaf",
+          "claim": "Bill Gates is pushing vaccines and global depopulation, and he owns 15% of the WHO (World Health Organisation). The WHO is a business which is also owned by George Soros and the Rockerfellers.",
+          "view_sha256": "f7dcb6b0cb32cb1a",
+          "n_calls": 6,
+          "statuses_replayed": {
+            "accepted": 6
+          },
+          "has_abstention": false,
+          "panels": [
+            "draft-smoke"
+          ],
+          "views": [
+            "A",
+            "B"
+          ],
+          "qids": [
+            "av-50bbb004e81bdb79c31b"
+          ],
+          "agents": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ]
+        }
+      ]
+    }
+  },
+  "design_enumeration": {
+    "note": "3 docs x 2 author slots; each slot abstain/0/1. Counts are exact enumerations.",
+    "max_valid_without_strict_pair": 6,
+    "max_valid_without_inclusive_pair": 4,
+    "by_valid_count": {
+      "0": {
+        "assignments": 1,
+        "strict_fail": 1,
+        "inclusive_fail": 1
+      },
+      "1": {
+        "assignments": 12,
+        "strict_fail": 12,
+        "inclusive_fail": 12
+      },
+      "2": {
+        "assignments": 60,
+        "strict_fail": 60,
+        "inclusive_fail": 60
+      },
+      "3": {
+        "assignments": 160,
+        "strict_fail": 136,
+        "inclusive_fail": 88
+      },
+      "4": {
+        "assignments": 240,
+        "strict_fail": 138,
+        "inclusive_fail": 30
+      },
+      "5": {
+        "assignments": 192,
+        "strict_fail": 48,
+        "inclusive_fail": 0
+      },
+      "6": {
+        "assignments": 64,
+        "strict_fail": 8,
+        "inclusive_fail": 0
+      }
+    }
+  },
+  "blind_review": {
+    "sheet_jsonl": "/root/work/ICML2027/analysis/弃权盲审表.jsonl",
+    "sheet_csv": "/root/work/ICML2027/analysis/弃权盲审表.csv",
+    "key": "/root/work/ICML2027/analysis/弃权盲审_键.json",
+    "n_items": 17,
+    "note": "Check-panel items only. Sheet hides qid, view label, panel and model status; key maps review_id to call metadata."
+  }
+}

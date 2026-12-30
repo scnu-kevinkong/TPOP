@@ -1,0 +1,6 @@
+cond n hit_rate contacted_t contacted_wrong mean_contacts
+A 57 1.000 1.000 0.000 2.63
+B 57 1.000 1.000 0.000 2.63
+C 57 1.000 1.000 0.386 3.79
+D 57 0.000 0.000 0.386 2.14
+interaction (C-D)-(A-B) on next-hop hit: +1.000 [+1.000, +1.000] n=57

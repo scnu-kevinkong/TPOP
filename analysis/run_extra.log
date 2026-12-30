@@ -1,0 +1,13 @@
+xb2c0.0 DONE 09:34
+xb2c0.5 DONE 09:43
+xendo0.0 DONE 09:51
+xendo0.5 DONE 10:02
+tag xb2c0.0 traces=42
+scored xb2c0.0 10:04
+tag xb2c0.5 traces=42
+scored xb2c0.5 10:06
+tag xendo0.0 traces=42
+scored xendo0.0 10:07
+tag xendo0.5 traces=42
+scored xendo0.5 10:09
+EXTRA_ALL_DONE 10:09

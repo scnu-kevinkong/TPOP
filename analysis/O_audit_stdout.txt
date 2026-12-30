@@ -1,0 +1,22 @@
+Dataset model | total | O_subtypes | O holder outcomes
+('B-P0_57', 'dspro') total 228 O 13 {'stop_after_h1': 13} details {('stop_after_h1', 'holder_missed'): 13}
+('B-P0_57', 'glmH') total 228 O 1 {'stop_after_h1': 1} details {('stop_after_h1', 'holder_missed'): 1}
+('B-P0_57', 'q27') total 228 O 0 {} details {}
+('B-P0_57', 'qw') total 228 O 0 {} details {}
+('BINT_57', 'dspro') total 456 O 26 {'stop_after_h1': 26} details {('stop_after_h1', 'holder_missed'): 26}
+('BINT_57', 'glmH') total 456 O 0 {} details {}
+('LSA-SR_57', 'dspro') total 912 O 6 {'stop_after_h1': 6} details {('stop_after_h1', 'holder_missed'): 6}
+('LSA-SR_57', 'glmH') total 912 O 0 {} details {}
+('LSA_57', 'q27') total 456 O 0 {} details {}
+('LSA_57', 'qw') total 456 O 0 {} details {}
+('SR_100', 'dspro') total 800 O 123 {'stop_after_h1': 13, 'no_h1_reply': 104, 'no_contact': 6} details {('stop_after_h1', 'holder_missed'): 13, ('no_h1_reply', 'holder_missed'): 104, ('no_contact', 'holder_missed'): 6}
+('SR_100', 'glmH') total 800 O 112 {'no_h1_reply': 104, 'stop_after_h1': 2, 'other_contact': 6} details {('no_h1_reply', 'holder_missed'): 104, ('stop_after_h1', 'holder_missed'): 2, ('other_contact', 'holder_missed'): 6}
+('SR_100', 'q27') total 800 O 112 {'no_h1_reply': 104, 'other_contact': 8} details {('no_h1_reply', 'holder_missed'): 104, ('other_contact', 'holder_missed'): 8}
+('SR_100', 'qw') total 800 O 112 {'no_h1_reply': 104, 'other_contact': 8} details {('no_h1_reply', 'holder_missed'): 104, ('other_contact', 'holder_missed'): 8}
+
+Family totals:
+B-P0_57 total 912 O 14 {'stop_after_h1': 14} holder {('stop_after_h1', 'holder_missed'): 14}
+BINT_57 total 912 O 26 {'stop_after_h1': 26} holder {('stop_after_h1', 'holder_missed'): 26}
+LSA-SR_57 total 1824 O 6 {'stop_after_h1': 6} holder {('stop_after_h1', 'holder_missed'): 6}
+LSA_57 total 912 O 0 {} holder {}
+SR_100 total 3200 O 459 {'no_h1_reply': 416, 'stop_after_h1': 15, 'other_contact': 22, 'no_contact': 6} holder {('no_h1_reply', 'holder_missed'): 416, ('stop_after_h1', 'holder_missed'): 15, ('other_contact', 'holder_missed'): 22, ('no_contact', 'holder_missed'): 6}

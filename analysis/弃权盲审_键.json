@@ -1,0 +1,412 @@
+{
+  "R01": {
+    "agents": [
+      "A",
+      "C"
+    ],
+    "combo_key": "55d06a7812194174",
+    "has_abstention": false,
+    "n_calls": 2,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-e7c1f71db4a8a7952c57"
+    ],
+    "statuses_replayed": {
+      "failed_evidence_gate": 1,
+      "invalid_length": 1
+    },
+    "view_sha256": "7c04e899519069db",
+    "views": [
+      "B"
+    ]
+  },
+  "R02": {
+    "agents": [
+      "C",
+      "D"
+    ],
+    "combo_key": "194645fc4ec5b033",
+    "has_abstention": false,
+    "n_calls": 2,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-12a83dfefee29507028c"
+    ],
+    "statuses_replayed": {
+      "accepted": 2
+    },
+    "view_sha256": "c53b490a4e286d6f",
+    "views": [
+      "A"
+    ]
+  },
+  "R03": {
+    "agents": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "combo_key": "6efae5f7589f0244",
+    "has_abstention": false,
+    "n_calls": 4,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-622749ed313bebfa20ee"
+    ],
+    "statuses_replayed": {
+      "accepted": 4
+    },
+    "view_sha256": "8ac659e7d3ded1c5",
+    "views": [
+      "A",
+      "B"
+    ]
+  },
+  "R04": {
+    "agents": [
+      "A",
+      "D"
+    ],
+    "combo_key": "202798aceeb9338c",
+    "has_abstention": true,
+    "n_calls": 2,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-dd3cfa2c42367b5b5f09"
+    ],
+    "statuses_replayed": {
+      "abstained": 1,
+      "accepted": 1
+    },
+    "view_sha256": "141fa02fd01956a5",
+    "views": [
+      "A"
+    ]
+  },
+  "R05": {
+    "agents": [
+      "B",
+      "C"
+    ],
+    "combo_key": "8255c4bdd6f40931",
+    "has_abstention": false,
+    "n_calls": 2,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-1ac6bc81e3c85ff12d5f"
+    ],
+    "statuses_replayed": {
+      "accepted": 2
+    },
+    "view_sha256": "aeef4b91df460c2c",
+    "views": [
+      "A"
+    ]
+  },
+  "R06": {
+    "agents": [
+      "A",
+      "B"
+    ],
+    "combo_key": "3f837fa07e83a1c4",
+    "has_abstention": false,
+    "n_calls": 2,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-cbaf95e90ffa408560f6"
+    ],
+    "statuses_replayed": {
+      "accepted": 1,
+      "failed_evidence_gate": 1
+    },
+    "view_sha256": "157501c3fcf05e2f",
+    "views": [
+      "A"
+    ]
+  },
+  "R07": {
+    "agents": [
+      "B",
+      "C",
+      "D"
+    ],
+    "combo_key": "0d65e32db42d65f9",
+    "has_abstention": true,
+    "n_calls": 4,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-e7c1f71db4a8a7952c57"
+    ],
+    "statuses_replayed": {
+      "abstained": 4
+    },
+    "view_sha256": "faf60ea20cef36df",
+    "views": [
+      "A",
+      "B"
+    ]
+  },
+  "R08": {
+    "agents": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "combo_key": "3c7e8af08125cbd2",
+    "has_abstention": false,
+    "n_calls": 6,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-dd3cfa2c42367b5b5f09"
+    ],
+    "statuses_replayed": {
+      "accepted": 6
+    },
+    "view_sha256": "9fd3d952e58f2b1c",
+    "views": [
+      "A",
+      "B"
+    ]
+  },
+  "R09": {
+    "agents": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "combo_key": "5de87683210f7888",
+    "has_abstention": false,
+    "n_calls": 6,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-12a83dfefee29507028c"
+    ],
+    "statuses_replayed": {
+      "accepted": 4,
+      "failed_evidence_gate": 2
+    },
+    "view_sha256": "366ca0406eb0beba",
+    "views": [
+      "A",
+      "B"
+    ]
+  },
+  "R10": {
+    "agents": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "combo_key": "e18f92ff0cc8b8c4",
+    "has_abstention": true,
+    "n_calls": 6,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-6f0785b0d618f44b7cc9"
+    ],
+    "statuses_replayed": {
+      "abstained": 2,
+      "accepted": 2,
+      "failed_evidence_gate": 2
+    },
+    "view_sha256": "44ea421fc7cbff83",
+    "views": [
+      "A",
+      "B"
+    ]
+  },
+  "R11": {
+    "agents": [
+      "A",
+      "D"
+    ],
+    "combo_key": "06289e09817972af",
+    "has_abstention": false,
+    "n_calls": 2,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-e7c1f71db4a8a7952c57"
+    ],
+    "statuses_replayed": {
+      "accepted": 2
+    },
+    "view_sha256": "cc5267494c102405",
+    "views": [
+      "A"
+    ]
+  },
+  "R12": {
+    "agents": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "combo_key": "e05dde9984008ae1",
+    "has_abstention": true,
+    "n_calls": 6,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-cbaf95e90ffa408560f6"
+    ],
+    "statuses_replayed": {
+      "abstained": 6
+    },
+    "view_sha256": "b2c1e9237caba558",
+    "views": [
+      "A",
+      "B"
+    ]
+  },
+  "R13": {
+    "agents": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "combo_key": "cf35b4bde0c34b14",
+    "has_abstention": false,
+    "n_calls": 4,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-622749ed313bebfa20ee"
+    ],
+    "statuses_replayed": {
+      "accepted": 3,
+      "failed_evidence_gate": 1
+    },
+    "view_sha256": "802dd40526b9419c",
+    "views": [
+      "A",
+      "B"
+    ]
+  },
+  "R14": {
+    "agents": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "combo_key": "cadd15bd8b52f749",
+    "has_abstention": false,
+    "n_calls": 6,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-58d34c114a910fc50f8d"
+    ],
+    "statuses_replayed": {
+      "accepted": 2,
+      "failed_evidence_gate": 4
+    },
+    "view_sha256": "a6189dd0aec02e4f",
+    "views": [
+      "A",
+      "B"
+    ]
+  },
+  "R15": {
+    "agents": [
+      "C",
+      "D"
+    ],
+    "combo_key": "efe098b81cdd4e18",
+    "has_abstention": true,
+    "n_calls": 2,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-58d34c114a910fc50f8d"
+    ],
+    "statuses_replayed": {
+      "abstained": 1,
+      "accepted": 1
+    },
+    "view_sha256": "25e8c645a06c1cf8",
+    "views": [
+      "A"
+    ]
+  },
+  "R16": {
+    "agents": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "combo_key": "a2ddddcae704a169",
+    "has_abstention": true,
+    "n_calls": 6,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-1ac6bc81e3c85ff12d5f"
+    ],
+    "statuses_replayed": {
+      "abstained": 2,
+      "accepted": 4
+    },
+    "view_sha256": "ef5cdda2c24ef7b6",
+    "views": [
+      "A",
+      "B"
+    ]
+  },
+  "R17": {
+    "agents": [
+      "B",
+      "C"
+    ],
+    "combo_key": "24d22b868c8a382c",
+    "has_abstention": false,
+    "n_calls": 2,
+    "panels": [
+      "draft-check"
+    ],
+    "qids": [
+      "av-6f0785b0d618f44b7cc9"
+    ],
+    "statuses_replayed": {
+      "accepted": 2
+    },
+    "view_sha256": "2a28ae44115e86bb",
+    "views": [
+      "A"
+    ]
+  }
+}

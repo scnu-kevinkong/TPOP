@@ -1,0 +1,14 @@
+datum_id,tenant_id,unanswerable
+bike_1_13,tenant_data_v2/bike_1,no
+bike_1_56,tenant_data_v2/bike_1,no
+bike_1_68,tenant_data_v2/bike_1,yes
+bike_1_84,tenant_data_v2/bike_1,yes
+college_2_105,tenant_data_v2/college_2,no
+college_2_155,tenant_data_v2/college_2,yes
+csu_1_49,tenant_data_v2/csu_1,no
+flight_4_1,tenant_data_v2/flight_4,no
+flight_4_10,tenant_data_v2/flight_4,no
+flight_4_40,tenant_data_v2/flight_4,no
+flight_4_5,tenant_data_v2/flight_4,no
+flight_4_54,tenant_data_v2/flight_4,no
+store_1_24,tenant_data_v2/store_1,no

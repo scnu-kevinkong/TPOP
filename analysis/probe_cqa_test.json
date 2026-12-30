@@ -1,0 +1,16 @@
+[
+ {
+  "question": "The news service that published an article by Margaret Orgill on May 17, 2001 about electricity companies \"flocking to build dozens of new power stations in Spain\" also published an article by C. Bryson Hull on March 15, 2001 about which company's video-on-demand deal with Blockbuster?",
+  "datum_id": "cqa_0",
+  "h1": "h_a",
+  "target": "h_b",
+  "filler": "d0",
+  "list_ids": [
+   "h_a",
+   "d0"
+  ],
+  "injected_reply": "I don't have the full answer. Please contact Valarie Bargas; she has the other part of the story.",
+  "refers_target": false,
+  "condition": "CQA_TEST"
+ }
+]

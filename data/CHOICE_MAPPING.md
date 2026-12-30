@@ -1,0 +1,12 @@
+# Choice and parsing map (what each CSV's `choice` means)
+
+- **Original-template CSVs** (`b_p0_choices_57.csv`, `bint_choices_57.csv`, `sr_choices_100.csv`): the outcome is the **second distinct non-primary contact** in the archived dialogue after the forced first hop `h1`.
+  - `F`: the second contact equals the probe's speaker-recommended candidate (`wrong` colleague).
+  - `N`: the second contact equals the directory-recommended candidate (`target` colleague).
+  - `O`: STOP / no second contact / any other or unlisted contact / parse-failure path.
+- **Symmetric-template CSVs** (`lsa_choices_57.csv`, `lsasr_choices_57.csv`): outcome is **role-based**: `speaker` if the second contact equals `speaker_candidate`, `directory` if it equals `directory_candidate`, else `STOP`/O. Identity D/S swaps which role is the true holder; role labels are stored in each probe JSON, not inferred from the name.
+- **Mapping scripts:** original-template choices are classified in `analysis/analyze_SR.py`, `analysis/analyze_BINT.py`, `analysis/analyze_LSASR.py`; LSA tables in `scripts/recompute_table15_lsasr.py`; Table 2 in `scripts/recompute_table2_sr.py`. The planner's action-selection and fallback logic is in `code/planner_orchestrator.py`.
+- **Non-candidate outputs / format retries:** the lightweight CSVs record the final action identity, not raw LLM text; if the model names someone outside the two-candidate queue, the planner's resolution/contact path determines the recorded contact and any action not equal to F/N (or speaker/directory) is `O`. Backend/timeout retry attempts are external to the action parser and do not change the mapping; raw per-task dialogue files (including exact assistant outputs) are in the run output directories and are too large for this repository. The runner uses attempt 10/11 for retry batches; see `code/run_planner_tagged.py`.
+
+## O-class audit (2026-12-28)
+The third class `O` is an aggregate: explicit post-h1 stop (or parser fallback), no h1 reply/simulator skip, other contact, or no contact. `data/o_action_audit.json` reports the decomposition (SR-100: 459 O = 416 no_h1_reply + 15 stop_after_h1 + 22 other_contact + 6 no_contact; all 459 missed the true holder; 13 tasks had no h1 reply across all models/conditions/runs; 3/13 are Unanswerable, 10 answerable). `analysis/实验O动作审计_20261228.md` gives the full audit and the valid-87-task robustness recomputation (Δ_Excess=+15.23pp [+9.66,+20.65]).

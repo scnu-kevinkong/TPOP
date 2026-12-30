@@ -1,0 +1,28 @@
+glmH loaded 912 cells
+dspro loaded 912 cells
+
+Overall Table-2-style symmetric metrics:
+glmH Swap 21.93 Repeat 12.06 Excess 9.87
+dspro Swap 29.39 Repeat 1.32 Excess 28.07
+Delta Excess DeepSeek-GLM 18.2
+glmH swap 21.93 [+17.45,+25.71]
+glmH repeat 12.06 [+8.80,+15.77]
+glmH excess 9.87 [+5.41,+14.10]
+dspro swap 29.39 [+23.86,+34.47]
+dspro repeat 1.32 [+0.50,+2.33]
+dspro excess 28.07 [+22.40,+33.14]
+delta_swap 7.46 [+0.00,+14.88]
+delta_rep -10.75 [-14.32,-7.35]
+delta_ex 18.2 [+9.62,+26.60]
+
+Stratified:
+SD GLM swap/rep/ex 5.26 5.26 0.0 DS 1.75 0.88 0.88 delta_ex 0.88
+DS GLM swap/rep/ex 38.6 18.86 19.74 DS 57.02 1.75 55.26 delta_ex 35.53
+identityD GLM swap/rep/ex 22.37 11.84 10.53 DS 30.26 0.44 29.82 delta_ex 19.3
+identityS GLM swap/rep/ex 21.49 12.28 9.21 DS 28.51 2.19 26.32 delta_ex 17.11
+
+Choice role rates by score (across all conditions/runs):
+glmH SD {'S': 97.37, 'D': 2.63, 'O': 0.0}
+glmH DS {'S': 19.96, 'D': 80.04, 'O': 0.0}
+dspro SD {'S': 99.12, 'D': 0.66, 'O': 0.22}
+dspro DS {'S': 64.69, 'D': 34.21, 'O': 1.1}

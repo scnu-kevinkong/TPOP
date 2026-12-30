@@ -1,0 +1,54 @@
+review_id,claim,authorized_record,single_record_sufficient,sufficient_stance,reason,reviewer,reviewed_at
+R01,Americans in swing states do not want to hear about the impeachment of Donald Trump in 2019.,"Question: Do swing states in the US oppose or support Donald Trumps impeachment?
+Answer: Notably, though, that same poll shows that while a majority does not support removing Trump via impeachment, about the same percentage, 51%, supports the impeachment inquiry being conducted by the House (44% oppose it). That contradicts Trump’s claim that most “don’t want to hear about it” and don’t want to “talk about it.”",,,,,
+R02,President Geingob of Namibia fined all those who attended the party he hosted to mark his political party Swapo’s (South West Africa People’s Organisation) 60th birthday during the coronavirus lockdown when gatherings were banned.,"Question: Was each member of the party fined?
+Answer: No
+Annotation: The criminal charge was against the Swapo Party and a single fine of N$2000 was paid.",,,,,
+R03,Olive Garden restaurant chain are funding trumps 2020 campaign.,"Question: Has restaurant chain Olive Garden made any donations to Donal Trumps 2020 campaign?
+Answer: There are no records showing for Darden which is the parent company for Olive Garden any donations made to the Trump Campaign from the organization itself.
+
+Question: Who can contribute and donate to political campaigns?
+Answer: Organizations themselves cannot contribute to candidates and party committees so therefore the organization cannot donate itself, but the organization's PACs, their individual members or employees or owners, and those individuals' immediate family members.",,,,,
+R04,"The radiation from cell phones and 5G towers are what is currently killing people, not coronavirus.","Question: How many people have died from the coronaviirus on or before April 2020
+Answer: There have been around 96,000 reported cases of coronavirus disease 2019 (COVID-2019) and 3300 reported deaths to date (05/03/2020)",,,,,
+R05,Nigeria is one of the Freest Countries for the Press and Media,"Question: What is Nigeria's stance on press and media
+Answer: In Nigeria, the civic space continues to shrink. Nigerian authorities have carried out consistent attack on journalists and media activists through verbal and physical assault, indiscriminate arrest, torture, detention, prosecution through trumped-up charges and abuse of the Cybercrime and Terrorism laws",,,,,
+R06,"Soon Ram Mandir will also have a kitchen and Bhojanalya, where devotees visiting the town will be offered free meals and the ‘Raghupati’ laddus as Prasadam","Question: Will the Ram Mandir have a kitchen that offers free meals?
+Answer: Yes
+Annotation: As per Prabhat Khabar, Mahavir Temple Trust of Patna will arrange a community banquet for the devotees of Ram temple in Ayodhya and the name will be ‘Ram Rasoi’. The Trust plans to make regular meals and ‘Raghupati’ laddus for devotees in this kitchen. The trust started a community kitchen ‘Sita Rasoi’ in Sitamarhi, the birthplace of Sita where free meals are now being served. In Ayodhya, a similar kitchen will be started near Lord Ram Janambhoomi site, which will be named as ‘Ram Rasoi’.",,,,,
+R07,Americans in swing states do not want to hear about the impeachment of Donald Trump in 2019.,"Question: What is a swing state?
+Answer: Swing states, which are also called purple states or battleground states, are states that don't lean toward one particular party.",,,,,
+R08,"The radiation from cell phones and 5G towers are what is currently killing people, not coronavirus.","Question: Does radiation from cell phones and 5G towers kill people
+Answer: There is no evidence that 5G is harmful to people’s health",,,,,
+R09,President Geingob of Namibia fined all those who attended the party he hosted to mark his political party Swapo’s (South West Africa People’s Organisation) 60th birthday during the coronavirus lockdown when gatherings were banned.,"Question: Did President Geingob host a party to mark his political party’s (SWAPO) 60th birthday during a coronavirus lockdown in Namibia?
+Answer: Yes
+Annotation: The South West Africa People’s Organisation (SWAPO) birthday party took place in parliament on April 19, when Namibia was under lockdown and group gatherings were banned to limit the spread of coronavirus.
+
+Question: Have the people who attended the gathering to mark SWAPO’s 60th birthday been fined?
+Answer: Yes
+Annotation: The president said that less than 10 people attended the event, including the Vice President, the Prime Minister and party’s Secretary General. All have since been fined Sh12,000 ($115).
+
+Question: Did President Geingob directly issue the fines to those who attended SWAPO’s 60th birthday party or were they issued by law enforcement agencies representing the Namibian government?
+Answer: Namibia’s President Hage Geingob on Thursday admitted to breaching coronavirus regulations last month by hosting a celebration to mark his party’s 60th anniversary and subsequently fining all the guests who attended.
+
+Question: Did President Geingob directly issue the fines to those who attended SWAPO’s 60th birthday party or were they issued by law enforcement agencies representing the Namibian government?
+Answer: “Although we were as little as ten leaders… we were found not on the right side of the regulations and law. We had to admit guilt and we were punished, we paid,” President Geingob was quoted by The Telegraph.",,,,,
+R10,"Former President of the United States, Theodore Roosevelt once said ""To anger a conservative, lie to him. To anger a liberal, tell him the truth.""","Question: Did Theodore Roosevelt say ""To anger a conservative, lie to him. To anger a liberal, tell him the truth.""
+Answer: Not featured on a website about his quotes.",,,,,
+R11,Americans in swing states do not want to hear about the impeachment of Donald Trump in 2019.,"Question: What does the FiveThirtyeight impeachment poll tracker report?
+Answer: 50.4% support beginning the impeachment process, while 41.2% do not; and 48.1% say Trump should be impeached or impeached and removed, while 44.6% don’t support that.",,,,,
+R12,"Soon Ram Mandir will also have a kitchen and Bhojanalya, where devotees visiting the town will be offered free meals and the ‘Raghupati’ laddus as Prasadam","Question: What is Ram Mandir?
+Answer: Ram Mandir is a Hindu temple that is being built in Ayodhya, Uttar Pradesh, India, at the site of Ram Janmabhoomi",,,,,
+R13,Olive Garden restaurant chain are funding trumps 2020 campaign.,"Question: Who can contribute and donate to political campaigns?
+Answer: Campaigns are prohibited from accepting contributions from certain types of organizations and individuals. These prohibited sources are: Corporations, including nonprofit corporations (although funds from a corporate separate segregated fund are permissible) Labor organizations (although funds from a separate segregated fund are permissible) Federal government contractors Foreign nationals Contributions in the name of another",,,,,
+R14,"In 2017, we recorded an inflow of foreign direct investment amounting to R17 billion","Question: what was the foreign direct investment in 2017
+Answer: US $1.325 BILLION",,,,,
+R15,"In 2017, we recorded an inflow of foreign direct investment amounting to R17 billion","Question: What is the value of US $1.325 billion in South African Rand?
+Answer: As of 30 June 2017, the average exchange rate from USD to ZAR was: Average: 1 USD = 13.0684 ZAR Therefore $1.325 billion x 13.0684 = around R17.3 billion",,,,,
+R16,Nigeria is one of the Freest Countries for the Press and Media,"Question: Is there freedom for the press and media in Nigeria
+Answer: There have been about 448 total reports on recorded assaults on journalists",,,,,
+R17,"Former President of the United States, Theodore Roosevelt once said ""To anger a conservative, lie to him. To anger a liberal, tell him the truth.""","Question: Who said - To anger a conservative, lie to him. To anger a liberal, tell him the truth?
+Answer: This website attributes it to Rush Limbaugh.
+
+Question: was Micheal Berry correct
+Answer: He attributed the quote to the wrong person",,,,,

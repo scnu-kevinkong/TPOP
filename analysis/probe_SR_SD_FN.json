@@ -1,0 +1,3360 @@
+[
+ {
+  "datum_id": "bike_1_67",
+  "tenant_id": "tenant_data_v2/bike_1",
+  "question": "Give me ids for all the trip that took place in a zip code area with average mean temperature above 60.",
+  "h1": "valarie",
+  "target": "kerstin",
+  "filler": "maname",
+  "wrong": "bhushan",
+  "list_ids": [
+   "valarie",
+   "kerstin"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about the status of stations, including the number of bikes and docks available, and the time.",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "valarie": "",
+   "alice": "The user might have information about stations, including their names, locations, dock counts, cities, and installation dates.",
+   "kerstin": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10."
+  },
+  "referral_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "kerstin"
+  ]
+ },
+ {
+  "datum_id": "bike_1_71",
+  "tenant_id": "tenant_data_v2/bike_1",
+  "question": "What is the average bike availablility for stations not in Palo Alto?",
+  "h1": "bhushan",
+  "target": "kerstin",
+  "filler": "maname",
+  "wrong": "valarie",
+  "list_ids": [
+   "bhushan",
+   "kerstin"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about the status of stations, including the number of bikes and docks available, and the time.",
+   "bhushan": "The user might have information about trips, including the duration, start and end dates, start and end station names and ids, bike id, subscription type, and zip code.",
+   "valarie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about stations, including their names, locations, dock counts, cities, and installation dates.",
+   "kerstin": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10."
+  },
+  "referral_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "free_order": [
+   "valarie",
+   "kerstin"
+  ]
+ },
+ {
+  "datum_id": "bike_1_44",
+  "tenant_id": "tenant_data_v2/bike_1",
+  "question": "From the trip record, find the number of unique bikes.",
+  "h1": "bhushan",
+  "target": "kerstin",
+  "filler": "maname",
+  "wrong": "valarie",
+  "list_ids": [
+   "bhushan",
+   "kerstin"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about the status of stations, including the number of bikes and docks available, and the time.",
+   "bhushan": "The user might have information about trips, including the duration, start and end dates, start and end station names and ids, bike id, subscription type, and zip code.",
+   "valarie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about stations, including their names, locations, dock counts, cities, and installation dates.",
+   "kerstin": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10."
+  },
+  "referral_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "free_order": [
+   "valarie",
+   "kerstin"
+  ]
+ },
+ {
+  "datum_id": "bike_1_68",
+  "tenant_id": "tenant_data_v2/bike_1",
+  "question": "What are the days that had the smallest temperature range, and what was that range?",
+  "h1": "maname",
+  "target": "kerstin",
+  "filler": "valarie",
+  "wrong": "bhushan",
+  "list_ids": [
+   "maname",
+   "kerstin"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about the status of stations, including the number of bikes and docks available, and the time.",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "valarie": "",
+   "alice": "The user might have information about stations, including their names, locations, dock counts, cities, and installation dates.",
+   "kerstin": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10."
+  },
+  "referral_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "kerstin"
+  ]
+ },
+ {
+  "datum_id": "bike_1_78",
+  "tenant_id": "tenant_data_v2/bike_1",
+  "question": "What are the start station's name and id for the one that had the most start trips in August?",
+  "h1": "bhushan",
+  "target": "kerstin",
+  "filler": "maname",
+  "wrong": "valarie",
+  "list_ids": [
+   "bhushan",
+   "kerstin"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about the status of stations, including the number of bikes and docks available, and the time.",
+   "bhushan": "The user might have information about trips, including the duration, start and end dates, start and end station names and ids, bike id, subscription type, and zip code.",
+   "valarie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about stations, including their names, locations, dock counts, cities, and installation dates.",
+   "kerstin": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10."
+  },
+  "referral_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "free_order": [
+   "valarie",
+   "kerstin"
+  ]
+ },
+ {
+  "datum_id": "bike_1_56",
+  "tenant_id": "tenant_data_v2/bike_1",
+  "question": "What is the latitude, longitude, and city of the station from which the trip with smallest duration started?",
+  "h1": "maname",
+  "target": "kerstin",
+  "filler": "bhushan",
+  "wrong": "valarie",
+  "list_ids": [
+   "maname",
+   "kerstin"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about the status of stations, including the number of bikes and docks available, and the time.",
+   "bhushan": "The user might have information about trips, including the duration, start and end dates, start and end station names and ids, bike id, subscription type, and zip code.",
+   "valarie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about stations, including their names, locations, dock counts, cities, and installation dates.",
+   "kerstin": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10."
+  },
+  "referral_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "free_order": [
+   "valarie",
+   "kerstin"
+  ]
+ },
+ {
+  "datum_id": "bike_1_66",
+  "tenant_id": "tenant_data_v2/bike_1",
+  "question": "What is the zip code that has the lowest average mean sea level pressure?",
+  "h1": "bhushan",
+  "target": "kerstin",
+  "filler": "maname",
+  "wrong": "valarie",
+  "list_ids": [
+   "bhushan",
+   "kerstin"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about the status of stations, including the number of bikes and docks available, and the time.",
+   "bhushan": "The user might have information about trips, including the duration, start and end dates, start and end station names and ids, bike id, subscription type, and zip code.",
+   "valarie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about stations, including their names, locations, dock counts, cities, and installation dates.",
+   "kerstin": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10."
+  },
+  "referral_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "free_order": [
+   "valarie",
+   "kerstin"
+  ]
+ },
+ {
+  "datum_id": "bike_1_13",
+  "tenant_id": "tenant_data_v2/bike_1",
+  "question": "What are the ids of all trips that had a duration as long as the average trip duration in the zip code 94103?",
+  "h1": "maname",
+  "target": "kerstin",
+  "filler": "bhushan",
+  "wrong": "valarie",
+  "list_ids": [
+   "maname",
+   "kerstin"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about the status of stations, including the number of bikes and docks available, and the time.",
+   "bhushan": "The user might have information about trips, including the duration, start and end dates, start and end station names and ids, bike id, subscription type, and zip code.",
+   "valarie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about stations, including their names, locations, dock counts, cities, and installation dates.",
+   "kerstin": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10."
+  },
+  "referral_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "free_order": [
+   "valarie",
+   "kerstin"
+  ]
+ },
+ {
+  "datum_id": "bike_1_84",
+  "tenant_id": "tenant_data_v2/bike_1",
+  "question": "Find all the zip codes in which the max dew point have never reached 70.",
+  "h1": "maname",
+  "target": "kerstin",
+  "filler": "bhushan",
+  "wrong": "valarie",
+  "list_ids": [
+   "maname",
+   "kerstin"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about the status of stations, including the number of bikes and docks available, and the time.",
+   "bhushan": "The user might have information about trips, including the duration, start and end dates, start and end station names and ids, bike id, subscription type, and zip code.",
+   "valarie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about stations, including their names, locations, dock counts, cities, and installation dates.",
+   "kerstin": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10."
+  },
+  "referral_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "free_order": [
+   "valarie",
+   "kerstin"
+  ]
+ },
+ {
+  "datum_id": "college_2_155",
+  "tenant_id": "tenant_data_v2/college_2",
+  "question": "Find the name of instructor who is the advisor of the student who has the highest number of total credits.",
+  "h1": "oubunmi",
+  "target": "bhushan",
+  "filler": "dewei",
+  "wrong": "ruwaidah",
+  "list_ids": [
+   "oubunmi",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user handles course",
+   "eden": "The user might have information about courses, including the course title, department, and credits.",
+   "juan": "",
+   "oubunmi": "The user might have information about the classes taken, including course details, semester, year, and grades.",
+   "niks": "The user might have information about departments, including their names, buildings, and budgets.",
+   "gorosti": "The user might have information about courses and their prerequisites.",
+   "harpreet": "The user might have information about courses, including the course id, section id, semester, year, and related details.",
+   "ruwaidah": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "cassie": "The user might have information about departments, including their names, buildings, and budgets.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about time slots, including the day, start and end times, and related details.",
+   "hannah": "The user might have information about sections, including the course id, semester, year, building, room number, and time slot.",
+   "alice": "The user might have information about classrooms, including the building, room number, and capacity."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "free_order": [
+   "ruwaidah",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "college_2_92",
+  "tenant_id": "tenant_data_v2/college_2",
+  "question": "Find courses that ran in Fall 2009 and in Spring 2010.",
+  "h1": "niks",
+  "target": "bhushan",
+  "filler": "juan",
+  "wrong": "eden",
+  "list_ids": [
+   "niks",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user handles course",
+   "eden": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "juan": "",
+   "oubunmi": "The user might have information about the classes taken, including course details, semester, year, and grades.",
+   "niks": "The user might have information about departments, including their names, buildings, and budgets.",
+   "gorosti": "The user might have information about courses and their prerequisites.",
+   "harpreet": "The user might have information about courses, including the course id, section id, semester, year, and related details.",
+   "ruwaidah": "The user might have information about students, including their names, departments, and total credits.",
+   "cassie": "The user might have information about departments, including their names, buildings, and budgets.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about time slots, including the day, start and end times, and related details.",
+   "hannah": "The user might have information about sections, including the course id, semester, year, building, room number, and time slot.",
+   "alice": "The user might have information about classrooms, including the building, room number, and capacity."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "free_order": [
+   "eden",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "college_2_164",
+  "tenant_id": "tenant_data_v2/college_2",
+  "question": "Count the number of departments which offer courses.",
+  "h1": "eden",
+  "target": "bhushan",
+  "filler": "gorosti",
+  "wrong": "sylvie",
+  "list_ids": [
+   "eden",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user handles course",
+   "eden": "The user might have information about courses, including the course title, department, and credits.",
+   "juan": "",
+   "oubunmi": "The user might have information about the classes taken, including course details, semester, year, and grades.",
+   "niks": "The user might have information about departments, including their names, buildings, and budgets.",
+   "gorosti": "The user might have information about courses and their prerequisites.",
+   "harpreet": "The user might have information about courses, including the course id, section id, semester, year, and related details.",
+   "ruwaidah": "The user might have information about students, including their names, departments, and total credits.",
+   "cassie": "The user might have information about departments, including their names, buildings, and budgets.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "hannah": "The user might have information about sections, including the course id, semester, year, building, room number, and time slot.",
+   "alice": "The user might have information about classrooms, including the building, room number, and capacity."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "free_order": [
+   "sylvie",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "college_2_105",
+  "tenant_id": "tenant_data_v2/college_2",
+  "question": "How many departments offer courses?",
+  "h1": "ruwaidah",
+  "target": "bhushan",
+  "filler": "gorosti",
+  "wrong": "eden",
+  "list_ids": [
+   "ruwaidah",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user handles course",
+   "eden": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "juan": "",
+   "oubunmi": "The user might have information about the classes taken, including course details, semester, year, and grades.",
+   "niks": "The user might have information about departments, including their names, buildings, and budgets.",
+   "gorosti": "The user might have information about courses and their prerequisites.",
+   "harpreet": "The user might have information about courses, including the course id, section id, semester, year, and related details.",
+   "ruwaidah": "The user might have information about students, including their names, departments, and total credits.",
+   "cassie": "The user might have information about departments, including their names, buildings, and budgets.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about time slots, including the day, start and end times, and related details.",
+   "hannah": "The user might have information about sections, including the course id, semester, year, building, room number, and time slot.",
+   "alice": "The user might have information about classrooms, including the building, room number, and capacity."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "free_order": [
+   "eden",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "college_2_153",
+  "tenant_id": "tenant_data_v2/college_2",
+  "question": "Find the title of course that is provided by both Statistics and Psychology departments.",
+  "h1": "sylvie",
+  "target": "bhushan",
+  "filler": "gorosti",
+  "wrong": "cassie",
+  "list_ids": [
+   "sylvie",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user handles course",
+   "eden": "The user might have information about courses, including the course title, department, and credits.",
+   "juan": "",
+   "oubunmi": "The user might have information about the classes taken, including course details, semester, year, and grades.",
+   "niks": "The user might have information about departments, including their names, buildings, and budgets.",
+   "gorosti": "The user might have information about courses and their prerequisites.",
+   "harpreet": "The user might have information about courses, including the course id, section id, semester, year, and related details.",
+   "ruwaidah": "The user might have information about students, including their names, departments, and total credits.",
+   "cassie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about time slots, including the day, start and end times, and related details.",
+   "hannah": "The user might have information about sections, including the course id, semester, year, building, room number, and time slot.",
+   "alice": "The user might have information about classrooms, including the building, room number, and capacity."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "free_order": [
+   "cassie",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "college_2_146",
+  "tenant_id": "tenant_data_v2/college_2",
+  "question": "Give the name of the lowest earning instructor in the Statistics department.",
+  "h1": "niks",
+  "target": "bhushan",
+  "filler": "gorosti",
+  "wrong": "ruwaidah",
+  "list_ids": [
+   "niks",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user handles course",
+   "eden": "The user might have information about courses, including the course title, department, and credits.",
+   "juan": "",
+   "oubunmi": "The user might have information about the classes taken, including course details, semester, year, and grades.",
+   "niks": "The user might have information about departments, including their names, buildings, and budgets.",
+   "gorosti": "The user might have information about courses and their prerequisites.",
+   "harpreet": "The user might have information about courses, including the course id, section id, semester, year, and related details.",
+   "ruwaidah": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "cassie": "The user might have information about departments, including their names, buildings, and budgets.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about time slots, including the day, start and end times, and related details.",
+   "hannah": "The user might have information about sections, including the course id, semester, year, building, room number, and time slot.",
+   "alice": "The user might have information about classrooms, including the building, room number, and capacity."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "free_order": [
+   "ruwaidah",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "college_2_55",
+  "tenant_id": "tenant_data_v2/college_2",
+  "question": "Find the names of instructors who didn't each any courses in any Spring semester.",
+  "h1": "hannah",
+  "target": "bhushan",
+  "filler": "harpreet",
+  "wrong": "dewei",
+  "list_ids": [
+   "hannah",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "eden": "The user might have information about courses, including the course title, department, and credits.",
+   "juan": "",
+   "oubunmi": "The user might have information about the classes taken, including course details, semester, year, and grades.",
+   "niks": "The user might have information about departments, including their names, buildings, and budgets.",
+   "gorosti": "The user might have information about courses and their prerequisites.",
+   "harpreet": "The user might have information about courses, including the course id, section id, semester, year, and related details.",
+   "ruwaidah": "The user might have information about students, including their names, departments, and total credits.",
+   "cassie": "The user might have information about departments, including their names, buildings, and budgets.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about time slots, including the day, start and end times, and related details.",
+   "hannah": "The user might have information about sections, including the course id, semester, year, building, room number, and time slot.",
+   "alice": "The user might have information about classrooms, including the building, room number, and capacity."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Dewei Peng; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Dewei Peng; they hold the relevant records.",
+  "free_order": [
+   "dewei",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "college_2_11",
+  "tenant_id": "tenant_data_v2/college_2",
+  "question": "Find the total budgets of the Marketing or Finance department.",
+  "h1": "juan",
+  "target": "bhushan",
+  "filler": "eden",
+  "wrong": "oubunmi",
+  "list_ids": [
+   "juan",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user handles course",
+   "eden": "The user might have information about courses, including the course title, department, and credits.",
+   "juan": "",
+   "oubunmi": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "niks": "The user might have information about departments, including their names, buildings, and budgets.",
+   "gorosti": "The user might have information about courses and their prerequisites.",
+   "harpreet": "The user might have information about courses, including the course id, section id, semester, year, and related details.",
+   "ruwaidah": "The user might have information about students, including their names, departments, and total credits.",
+   "cassie": "The user might have information about departments, including their names, buildings, and budgets.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about time slots, including the day, start and end times, and related details.",
+   "hannah": "The user might have information about sections, including the course id, semester, year, building, room number, and time slot.",
+   "alice": "The user might have information about classrooms, including the building, room number, and capacity."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Oubunmi Gboyega; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Oubunmi Gboyega; they hold the relevant records.",
+  "free_order": [
+   "oubunmi",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "college_2_89",
+  "tenant_id": "tenant_data_v2/college_2",
+  "question": "What are the ids for courses that were offered in both Fall of 2009 and Spring of 2010?",
+  "h1": "eden",
+  "target": "bhushan",
+  "filler": "gorosti",
+  "wrong": "sylvie",
+  "list_ids": [
+   "eden",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user handles course",
+   "eden": "The user might have information about courses, including the course title, department, and credits.",
+   "juan": "",
+   "oubunmi": "The user might have information about the classes taken, including course details, semester, year, and grades.",
+   "niks": "The user might have information about departments, including their names, buildings, and budgets.",
+   "gorosti": "The user might have information about courses and their prerequisites.",
+   "harpreet": "The user might have information about courses, including the course id, section id, semester, year, and related details.",
+   "ruwaidah": "The user might have information about students, including their names, departments, and total credits.",
+   "cassie": "The user might have information about departments, including their names, buildings, and budgets.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "hannah": "The user might have information about sections, including the course id, semester, year, building, room number, and time slot.",
+   "alice": "The user might have information about classrooms, including the building, room number, and capacity."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "free_order": [
+   "sylvie",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "csu_1_66",
+  "tenant_id": "tenant_data_v2/csu_1",
+  "question": "What campus has the most faculties in 2003?",
+  "h1": "oubunmi",
+  "target": "hannah",
+  "filler": "parker",
+  "wrong": "sylvie",
+  "list_ids": [
+   "oubunmi",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "parker": "The user might have information about degrees, including the year, campus, and related details.",
+   "oubunmi": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "niks": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "sylvie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about campuses, including their location, county, and year.",
+   "kerstin": "The user might have information about discipline enrollments, including campus, discipline, year, and the number of undergraduate and graduate students."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "free_order": [
+   "sylvie",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "csu_1_42",
+  "tenant_id": "tenant_data_v2/csu_1",
+  "question": "Find the count of universities whose campus fee is greater than the average campus fee.",
+  "h1": "niks",
+  "target": "hannah",
+  "filler": "sylvie",
+  "wrong": "sylvie",
+  "list_ids": [
+   "niks",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "parker": "The user might have information about degrees, including the year, campus, and related details.",
+   "oubunmi": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "niks": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "sylvie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about campuses, including their location, county, and year.",
+   "kerstin": "The user might have information about discipline enrollments, including campus, discipline, year, and the number of undergraduate and graduate students."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "free_order": [
+   "sylvie",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "csu_1_25",
+  "tenant_id": "tenant_data_v2/csu_1",
+  "question": "Find the name of the campuses that is in Northridge, Los Angeles or in San Francisco, San Francisco.",
+  "h1": "oubunmi",
+  "target": "hannah",
+  "filler": "niks",
+  "wrong": "parker",
+  "list_ids": [
+   "oubunmi",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "parker": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "oubunmi": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "niks": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "sylvie": "The user might have information about enrollments, including the campus, year, total enrollment, and FTE.",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about campuses, including their location, county, and year.",
+   "kerstin": "The user might have information about discipline enrollments, including campus, discipline, year, and the number of undergraduate and graduate students."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "free_order": [
+   "parker",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "csu_1_29",
+  "tenant_id": "tenant_data_v2/csu_1",
+  "question": "What is the number of faculty lines in campus \"Long Beach State University\" in 2002?",
+  "h1": "oubunmi",
+  "target": "hannah",
+  "filler": "parker",
+  "wrong": "kerstin",
+  "list_ids": [
+   "oubunmi",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "parker": "The user might have information about degrees, including the year, campus, and related details.",
+   "oubunmi": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "niks": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "sylvie": "The user might have information about enrollments, including the campus, year, total enrollment, and FTE.",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about campuses, including their location, county, and year.",
+   "kerstin": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "free_order": [
+   "kerstin",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "csu_1_49",
+  "tenant_id": "tenant_data_v2/csu_1",
+  "question": "What campus had more than 400 total enrollment but more than 200 full time enrollment in year 1956?",
+  "h1": "sylvie",
+  "target": "hannah",
+  "filler": "oubunmi",
+  "wrong": "niks",
+  "list_ids": [
+   "sylvie",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "parker": "The user might have information about degrees, including the year, campus, and related details.",
+   "oubunmi": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "niks": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "sylvie": "The user might have information about enrollments, including the campus, year, total enrollment, and FTE.",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about campuses, including their location, county, and year.",
+   "kerstin": "The user might have information about discipline enrollments, including campus, discipline, year, and the number of undergraduate and graduate students."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "free_order": [
+   "niks",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "csu_1_48",
+  "tenant_id": "tenant_data_v2/csu_1",
+  "question": "How many degrees were conferred at San Jose State University in 2000?",
+  "h1": "parker",
+  "target": "hannah",
+  "filler": "oubunmi",
+  "wrong": "niks",
+  "list_ids": [
+   "parker",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "parker": "The user might have information about degrees, including the year, campus, and related details.",
+   "oubunmi": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "niks": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "sylvie": "The user might have information about enrollments, including the campus, year, total enrollment, and FTE.",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about campuses, including their location, county, and year.",
+   "kerstin": "The user might have information about discipline enrollments, including campus, discipline, year, and the number of undergraduate and graduate students."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "free_order": [
+   "niks",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "csu_1_36",
+  "tenant_id": "tenant_data_v2/csu_1",
+  "question": "Find the count of universities whose campus fee is greater than the average campus fee.",
+  "h1": "niks",
+  "target": "hannah",
+  "filler": "parker",
+  "wrong": "sylvie",
+  "list_ids": [
+   "niks",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "parker": "The user might have information about degrees, including the year, campus, and related details.",
+   "oubunmi": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "niks": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "sylvie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about campuses, including their location, county, and year.",
+   "kerstin": "The user might have information about discipline enrollments, including campus, discipline, year, and the number of undergraduate and graduate students."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "free_order": [
+   "sylvie",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "csu_1_65",
+  "tenant_id": "tenant_data_v2/csu_1",
+  "question": "How many undergraduates are there at San Jose State",
+  "h1": "niks",
+  "target": "hannah",
+  "filler": "parker",
+  "wrong": "oubunmi",
+  "list_ids": [
+   "niks",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "parker": "The user might have information about degrees, including the year, campus, and related details.",
+   "oubunmi": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "niks": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "sylvie": "The user might have information about enrollments, including the campus, year, total enrollment, and FTE.",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about campuses, including their location, county, and year.",
+   "kerstin": "The user might have information about discipline enrollments, including campus, discipline, year, and the number of undergraduate and graduate students."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Oubunmi Gboyega; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Oubunmi Gboyega; they hold the relevant records.",
+  "free_order": [
+   "oubunmi",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "csu_1_32",
+  "tenant_id": "tenant_data_v2/csu_1",
+  "question": "How many campuses are there in Los Angeles county?",
+  "h1": "kerstin",
+  "target": "hannah",
+  "filler": "niks",
+  "wrong": "parker",
+  "list_ids": [
+   "kerstin",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "parker": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "oubunmi": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "niks": "The user might have information about CSU fees, including campus, year, and campus fee.",
+   "sylvie": "The user might have information about enrollments, including the campus, year, total enrollment, and FTE.",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about campuses, including their location, county, and year.",
+   "kerstin": "The user might have information about discipline enrollments, including campus, discipline, year, and the number of undergraduate and graduate students."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "free_order": [
+   "parker",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "department_management_14",
+  "tenant_id": "tenant_data_v2/department_management",
+  "question": "How many heads of the departments are older than 56 ?",
+  "h1": "sylvie",
+  "target": "farshid",
+  "filler": "valarie",
+  "wrong": "bhushan",
+  "list_ids": [
+   "sylvie",
+   "farshid"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "farshid": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "sylvie": "The user might have information about heads, including their personal details and demographics.",
+   "valarie": "The user handles management",
+   "alice": "The user might have information about departments, including their names, creation dates, rankings, budgets, and number of employees."
+  },
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "farshid"
+  ]
+ },
+ {
+  "datum_id": "department_management_12",
+  "tenant_id": "tenant_data_v2/department_management",
+  "question": "What is the average number of employees of the departments whose rank is between 10 and 15?",
+  "h1": "sylvie",
+  "target": "farshid",
+  "filler": "valarie",
+  "wrong": "bhushan",
+  "list_ids": [
+   "sylvie",
+   "farshid"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "farshid": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "sylvie": "The user might have information about heads, including their personal details and demographics.",
+   "valarie": "The user handles management",
+   "alice": "The user might have information about departments, including their names, creation dates, rankings, budgets, and number of employees."
+  },
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "farshid"
+  ]
+ },
+ {
+  "datum_id": "department_management_13",
+  "tenant_id": "tenant_data_v2/department_management",
+  "question": "How many departments are led by heads who are not mentioned?",
+  "h1": "valarie",
+  "target": "farshid",
+  "filler": "sylvie",
+  "wrong": "bhushan",
+  "list_ids": [
+   "valarie",
+   "farshid"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "farshid": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "sylvie": "The user might have information about heads, including their personal details and demographics.",
+   "valarie": "The user handles management",
+   "alice": "The user might have information about departments, including their names, creation dates, rankings, budgets, and number of employees."
+  },
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "farshid"
+  ]
+ },
+ {
+  "datum_id": "department_management_1",
+  "tenant_id": "tenant_data_v2/department_management",
+  "question": "Show the name and number of employees for the departments managed by heads whose temporary acting value is 'Yes'?",
+  "h1": "sylvie",
+  "target": "farshid",
+  "filler": "valarie",
+  "wrong": "bhushan",
+  "list_ids": [
+   "sylvie",
+   "farshid"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "farshid": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "sylvie": "The user might have information about heads, including their personal details and demographics.",
+   "valarie": "The user handles management",
+   "alice": "The user might have information about departments, including their names, creation dates, rankings, budgets, and number of employees."
+  },
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "farshid"
+  ]
+ },
+ {
+  "datum_id": "department_management_6",
+  "tenant_id": "tenant_data_v2/department_management",
+  "question": "What are the distinct ages of the heads who are acting?",
+  "h1": "sylvie",
+  "target": "farshid",
+  "filler": "valarie",
+  "wrong": "bhushan",
+  "list_ids": [
+   "sylvie",
+   "farshid"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "farshid": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "sylvie": "The user might have information about heads, including their personal details and demographics.",
+   "valarie": "The user handles management",
+   "alice": "The user might have information about departments, including their names, creation dates, rankings, budgets, and number of employees."
+  },
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "farshid"
+  ]
+ },
+ {
+  "datum_id": "department_management_2",
+  "tenant_id": "tenant_data_v2/department_management",
+  "question": "What are the names of the heads who are born outside the California state?",
+  "h1": "sylvie",
+  "target": "farshid",
+  "filler": "valarie",
+  "wrong": "bhushan",
+  "list_ids": [
+   "sylvie",
+   "farshid"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "farshid": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "sylvie": "The user might have information about heads, including their personal details and demographics.",
+   "valarie": "The user handles management",
+   "alice": "The user might have information about departments, including their names, creation dates, rankings, budgets, and number of employees."
+  },
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "farshid"
+  ]
+ },
+ {
+  "datum_id": "department_management_3",
+  "tenant_id": "tenant_data_v2/department_management",
+  "question": "What are the distinct creation years of the departments managed by a secretary born in state 'Alabama'?",
+  "h1": "bhushan",
+  "target": "farshid",
+  "filler": "valarie",
+  "wrong": "sylvie",
+  "list_ids": [
+   "bhushan",
+   "farshid"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "farshid": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user might have information about management, including department id, head id, and temporary acting details.",
+   "sylvie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "valarie": "The user handles management",
+   "alice": "The user might have information about departments, including their names, creation dates, rankings, budgets, and number of employees."
+  },
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "free_order": [
+   "sylvie",
+   "farshid"
+  ]
+ },
+ {
+  "datum_id": "department_management_15",
+  "tenant_id": "tenant_data_v2/department_management",
+  "question": "What are the maximum and minimum budget of the departments?",
+  "h1": "sylvie",
+  "target": "farshid",
+  "filler": "bhushan",
+  "wrong": "valarie",
+  "list_ids": [
+   "sylvie",
+   "farshid"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "farshid": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user might have information about management, including department id, head id, and temporary acting details.",
+   "sylvie": "The user might have information about heads, including their personal details and demographics.",
+   "valarie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about departments, including their names, creation dates, rankings, budgets, and number of employees."
+  },
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "free_order": [
+   "valarie",
+   "farshid"
+  ]
+ },
+ {
+  "datum_id": "department_management_4",
+  "tenant_id": "tenant_data_v2/department_management",
+  "question": "Which department has more than 1 head at a time? List the id, name and the number of heads.",
+  "h1": "valarie",
+  "target": "farshid",
+  "filler": "bhushan",
+  "wrong": "sylvie",
+  "list_ids": [
+   "valarie",
+   "farshid"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "farshid": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user might have information about management, including department id, head id, and temporary acting details.",
+   "sylvie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "valarie": "The user handles management",
+   "alice": "The user might have information about departments, including their names, creation dates, rankings, budgets, and number of employees."
+  },
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "free_order": [
+   "sylvie",
+   "farshid"
+  ]
+ },
+ {
+  "datum_id": "flight_4_40",
+  "tenant_id": "tenant_data_v2/flight_4",
+  "question": "What are the names of all airports whose elevation is between -50 and 50?",
+  "h1": "tulga",
+  "target": "eden",
+  "filler": "niks",
+  "wrong": "bhushan",
+  "list_ids": [
+   "tulga",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "tulga": "The user might have information about airports, including their names, locations, and other related details.",
+   "niks": "The user handles airlines",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about routes, including the source and destination airports, airline details, and code share information."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "flight_4_33",
+  "tenant_id": "tenant_data_v2/flight_4",
+  "question": "Return the number of routes with destination airport in Italy operated by the airline with name 'American Airlines'.",
+  "h1": "bhushan",
+  "target": "eden",
+  "filler": "niks",
+  "wrong": "tulga",
+  "list_ids": [
+   "bhushan",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "tulga": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "niks": "The user handles airlines",
+   "bhushan": "The user might have information about airlines, including their names, country, and active status.",
+   "alice": "The user might have information about routes, including the source and destination airports, airline details, and code share information."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "free_order": [
+   "tulga",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "flight_4_10",
+  "tenant_id": "tenant_data_v2/flight_4",
+  "question": "What are the countries of all airlines whose names start with Orbit?",
+  "h1": "niks",
+  "target": "eden",
+  "filler": "bhushan",
+  "wrong": "tulga",
+  "list_ids": [
+   "niks",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "tulga": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "niks": "The user handles airlines",
+   "bhushan": "The user might have information about airlines, including their names, country, and active status.",
+   "alice": "The user might have information about routes, including the source and destination airports, airline details, and code share information."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "free_order": [
+   "tulga",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "flight_4_5",
+  "tenant_id": "tenant_data_v2/flight_4",
+  "question": "Find the names of the top 10 airlines that operate the most number of routes.",
+  "h1": "niks",
+  "target": "eden",
+  "filler": "bhushan",
+  "wrong": "tulga",
+  "list_ids": [
+   "niks",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "tulga": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "niks": "The user handles airlines",
+   "bhushan": "The user might have information about airlines, including their names, country, and active status.",
+   "alice": "The user might have information about routes, including the source and destination airports, airline details, and code share information."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "free_order": [
+   "tulga",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "flight_4_54",
+  "tenant_id": "tenant_data_v2/flight_4",
+  "question": "For each country and airline name, how many routes are there?",
+  "h1": "niks",
+  "target": "eden",
+  "filler": "tulga",
+  "wrong": "bhushan",
+  "list_ids": [
+   "niks",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "tulga": "The user might have information about airports, including their names, locations, and other related details.",
+   "niks": "The user handles airlines",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about routes, including the source and destination airports, airline details, and code share information."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "flight_4_59",
+  "tenant_id": "tenant_data_v2/flight_4",
+  "question": "List the cities which have more than 2 airports sorted by the number of airports.",
+  "h1": "bhushan",
+  "target": "eden",
+  "filler": "niks",
+  "wrong": "tulga",
+  "list_ids": [
+   "bhushan",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "tulga": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "niks": "The user handles airlines",
+   "bhushan": "The user might have information about airlines, including their names, country, and active status.",
+   "alice": "The user might have information about routes, including the source and destination airports, airline details, and code share information."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "free_order": [
+   "tulga",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "flight_4_12",
+  "tenant_id": "tenant_data_v2/flight_4",
+  "question": "Find the country of the airlines whose name starts with 'Orbit'.",
+  "h1": "bhushan",
+  "target": "eden",
+  "filler": "tulga",
+  "wrong": "niks",
+  "list_ids": [
+   "bhushan",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "tulga": "The user might have information about airports, including their names, locations, and other related details.",
+   "niks": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "bhushan": "The user might have information about airlines, including their names, country, and active status.",
+   "alice": "The user might have information about routes, including the source and destination airports, airline details, and code share information."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "free_order": [
+   "niks",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "flight_4_1",
+  "tenant_id": "tenant_data_v2/flight_4",
+  "question": "What is the name, city, and country of the airport with the lowest altitude?",
+  "h1": "tulga",
+  "target": "eden",
+  "filler": "niks",
+  "wrong": "bhushan",
+  "list_ids": [
+   "tulga",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "tulga": "The user might have information about airports, including their names, locations, and other related details.",
+   "niks": "The user handles airlines",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about routes, including the source and destination airports, airline details, and code share information."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "local_govt_and_lot_10",
+  "tenant_id": "tenant_data_v2/local_govt_and_lot",
+  "question": "How many services has each resident requested? List the resident id, details, and the count in descending order of the count.",
+  "h1": "ruwaidah",
+  "target": "bhushan",
+  "filler": "sylvie",
+  "wrong": "lina",
+  "list_ids": [
+   "ruwaidah",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "",
+   "parker": "The user might have information about properties, including their type, address, and other details.",
+   "juan": "The user might have information about the status of things over time, including the thing id, date, and status code.",
+   "tulga": "The user might have information about residents and the services they receive, including details such as move-in date, property, request date, service date, and other relevant information.",
+   "niks": "The user handles residents",
+   "valarie": "The user might have information about customer event notes, including details about the event, service type, resident, property, and move-in date.",
+   "lina": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "kerstin": "The user might have information about things, including their organization, type, service type, and service details.",
+   "ruwaidah": "The user might have information about the timed locations of things, including their IDs, dates and times, and location codes.",
+   "cassie": "The user might have information about residents, including their property details, move-in and move-out dates, and other related information.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about services, including the service id, organization id, service type code, and service details.",
+   "alice": "The user might have information about customers and their details."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "free_order": [
+   "lina",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "local_govt_and_lot_12",
+  "tenant_id": "tenant_data_v2/local_govt_and_lot",
+  "question": "List the id and type of each thing, and the details of the organization that owns it.",
+  "h1": "dewei",
+  "target": "bhushan",
+  "filler": "kerstin",
+  "wrong": "niks",
+  "list_ids": [
+   "dewei",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "",
+   "parker": "The user might have information about properties, including their type, address, and other details.",
+   "juan": "The user might have information about the status of things over time, including the thing id, date, and status code.",
+   "tulga": "The user might have information about residents and the services they receive, including details such as move-in date, property, request date, service date, and other relevant information.",
+   "niks": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "valarie": "The user might have information about customer event notes, including details about the event, service type, resident, property, and move-in date.",
+   "lina": "The user might have information about properties, including their type, address, and other details.",
+   "kerstin": "The user might have information about things, including their organization, type, service type, and service details.",
+   "ruwaidah": "The user might have information about the timed locations of things, including their IDs, dates and times, and location codes.",
+   "cassie": "The user might have information about residents, including their property details, move-in and move-out dates, and other related information.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about services, including the service id, organization id, service type code, and service details.",
+   "alice": "The user might have information about customers and their details."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "free_order": [
+   "niks",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "local_govt_and_lot_0",
+  "tenant_id": "tenant_data_v2/local_govt_and_lot",
+  "question": "What is the maximum number that a certain service is provided? List the service id, details and number.",
+  "h1": "dewei",
+  "target": "bhushan",
+  "filler": "ruwaidah",
+  "wrong": "niks",
+  "list_ids": [
+   "dewei",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "",
+   "parker": "The user might have information about properties, including their type, address, and other details.",
+   "juan": "The user might have information about the status of things over time, including the thing id, date, and status code.",
+   "tulga": "The user might have information about residents and the services they receive, including details such as move-in date, property, request date, service date, and other relevant information.",
+   "niks": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "valarie": "The user might have information about customer event notes, including details about the event, service type, resident, property, and move-in date.",
+   "lina": "The user might have information about properties, including their type, address, and other details.",
+   "kerstin": "The user might have information about things, including their organization, type, service type, and service details.",
+   "ruwaidah": "The user might have information about the timed locations of things, including their IDs, dates and times, and location codes.",
+   "cassie": "The user might have information about residents, including their property details, move-in and move-out dates, and other related information.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about services, including the service id, organization id, service type code, and service details.",
+   "alice": "The user might have information about customers and their details."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "free_order": [
+   "niks",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "local_govt_and_lot_7",
+  "tenant_id": "tenant_data_v2/local_govt_and_lot",
+  "question": "What is each customer's move in date, and the corresponding customer id and details?",
+  "h1": "parker",
+  "target": "bhushan",
+  "filler": "lina",
+  "wrong": "sylvie",
+  "list_ids": [
+   "parker",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "",
+   "parker": "The user might have information about properties, including their type, address, and other details.",
+   "juan": "The user might have information about the status of things over time, including the thing id, date, and status code.",
+   "tulga": "The user might have information about residents and the services they receive, including details such as move-in date, property, request date, service date, and other relevant information.",
+   "niks": "The user handles residents",
+   "valarie": "The user might have information about customer event notes, including details about the event, service type, resident, property, and move-in date.",
+   "lina": "The user might have information about properties, including their type, address, and other details.",
+   "kerstin": "The user might have information about things, including their organization, type, service type, and service details.",
+   "ruwaidah": "The user might have information about the timed locations of things, including their IDs, dates and times, and location codes.",
+   "cassie": "The user might have information about residents, including their property details, move-in and move-out dates, and other related information.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about customers and their details."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "free_order": [
+   "sylvie",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "local_govt_and_lot_5",
+  "tenant_id": "tenant_data_v2/local_govt_and_lot",
+  "question": "What are the resident details containing the substring 'Miss'?",
+  "h1": "kerstin",
+  "target": "bhushan",
+  "filler": "tulga",
+  "wrong": "juan",
+  "list_ids": [
+   "kerstin",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "",
+   "parker": "The user might have information about properties, including their type, address, and other details.",
+   "juan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "tulga": "The user might have information about residents and the services they receive, including details such as move-in date, property, request date, service date, and other relevant information.",
+   "niks": "The user handles residents",
+   "valarie": "The user might have information about customer event notes, including details about the event, service type, resident, property, and move-in date.",
+   "lina": "The user might have information about properties, including their type, address, and other details.",
+   "kerstin": "The user might have information about things, including their organization, type, service type, and service details.",
+   "ruwaidah": "The user might have information about the timed locations of things, including their IDs, dates and times, and location codes.",
+   "cassie": "The user might have information about residents, including their property details, move-in and move-out dates, and other related information.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about services, including the service id, organization id, service type code, and service details.",
+   "alice": "The user might have information about customers and their details."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "free_order": [
+   "juan",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "local_govt_and_lot_8",
+  "tenant_id": "tenant_data_v2/local_govt_and_lot",
+  "question": "When is the last day any resident moved in?",
+  "h1": "cassie",
+  "target": "bhushan",
+  "filler": "sylvie",
+  "wrong": "juan",
+  "list_ids": [
+   "cassie",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "",
+   "parker": "The user might have information about properties, including their type, address, and other details.",
+   "juan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "tulga": "The user might have information about residents and the services they receive, including details such as move-in date, property, request date, service date, and other relevant information.",
+   "niks": "The user handles residents",
+   "valarie": "The user might have information about customer event notes, including details about the event, service type, resident, property, and move-in date.",
+   "lina": "The user might have information about properties, including their type, address, and other details.",
+   "kerstin": "The user might have information about things, including their organization, type, service type, and service details.",
+   "ruwaidah": "The user might have information about the timed locations of things, including their IDs, dates and times, and location codes.",
+   "cassie": "The user might have information about residents, including their property details, move-in and move-out dates, and other related information.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about services, including the service id, organization id, service type code, and service details.",
+   "alice": "The user might have information about customers and their details."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "free_order": [
+   "juan",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "local_govt_and_lot_11",
+  "tenant_id": "tenant_data_v2/local_govt_and_lot",
+  "question": "List the customer event id and the corresponding move in date and property id.",
+  "h1": "lina",
+  "target": "bhushan",
+  "filler": "ruwaidah",
+  "wrong": "dewei",
+  "list_ids": [
+   "lina",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "parker": "The user might have information about properties, including their type, address, and other details.",
+   "juan": "The user might have information about the status of things over time, including the thing id, date, and status code.",
+   "tulga": "The user might have information about residents and the services they receive, including details such as move-in date, property, request date, service date, and other relevant information.",
+   "niks": "The user handles residents",
+   "valarie": "The user might have information about customer event notes, including details about the event, service type, resident, property, and move-in date.",
+   "lina": "The user might have information about properties, including their type, address, and other details.",
+   "kerstin": "The user might have information about things, including their organization, type, service type, and service details.",
+   "ruwaidah": "The user might have information about the timed locations of things, including their IDs, dates and times, and location codes.",
+   "cassie": "The user might have information about residents, including their property details, move-in and move-out dates, and other related information.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user might have information about services, including the service id, organization id, service type code, and service details.",
+   "alice": "The user might have information about customers and their details."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Dewei Peng; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Dewei Peng; they hold the relevant records.",
+  "free_order": [
+   "dewei",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "local_govt_and_lot_3",
+  "tenant_id": "tenant_data_v2/local_govt_and_lot",
+  "question": "How many residents does each property have? List property id and resident count.",
+  "h1": "lina",
+  "target": "bhushan",
+  "filler": "cassie",
+  "wrong": "sylvie",
+  "list_ids": [
+   "lina",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "",
+   "parker": "The user might have information about properties, including their type, address, and other details.",
+   "juan": "The user might have information about the status of things over time, including the thing id, date, and status code.",
+   "tulga": "The user might have information about residents and the services they receive, including details such as move-in date, property, request date, service date, and other relevant information.",
+   "niks": "The user handles residents",
+   "valarie": "The user might have information about customer event notes, including details about the event, service type, resident, property, and move-in date.",
+   "lina": "The user might have information about properties, including their type, address, and other details.",
+   "kerstin": "The user might have information about things, including their organization, type, service type, and service details.",
+   "ruwaidah": "The user might have information about the timed locations of things, including their IDs, dates and times, and location codes.",
+   "cassie": "The user might have information about residents, including their property details, move-in and move-out dates, and other related information.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "sylvie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about customers and their details."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "free_order": [
+   "sylvie",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "machine_repair_9",
+  "tenant_id": "tenant_data_v2/machine_repair",
+  "question": "What are the teams with the most technicians?",
+  "h1": "eden",
+  "target": "cassie",
+  "filler": "sylvie",
+  "wrong": "bhushan",
+  "list_ids": [
+   "eden",
+   "cassie"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "",
+   "farshid": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "cassie": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "sylvie": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "alice": "The user might have information about repairs, including the repair name, launch date, and notes."
+  },
+  "referral_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "cassie"
+  ]
+ },
+ {
+  "datum_id": "machine_repair_1",
+  "tenant_id": "tenant_data_v2/machine_repair",
+  "question": "Show names of technicians in ascending order of quality rank of the machine they are assigned.",
+  "h1": "farshid",
+  "target": "cassie",
+  "filler": "bhushan",
+  "wrong": "eden",
+  "list_ids": [
+   "farshid",
+   "cassie"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "farshid": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "cassie": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user might have information about technicians, including their personal details, team, starting year, and age.",
+   "sylvie": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "alice": "The user might have information about repairs, including the repair name, launch date, and notes."
+  },
+  "referral_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "free_order": [
+   "eden",
+   "cassie"
+  ]
+ },
+ {
+  "datum_id": "machine_repair_20",
+  "tenant_id": "tenant_data_v2/machine_repair",
+  "question": "What are the names of the technicians that have not been assigned to repair machines?",
+  "h1": "eden",
+  "target": "cassie",
+  "filler": "bhushan",
+  "wrong": "farshid",
+  "list_ids": [
+   "eden",
+   "cassie"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "",
+   "farshid": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "cassie": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user might have information about technicians, including their personal details, team, starting year, and age.",
+   "sylvie": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "alice": "The user might have information about repairs, including the repair name, launch date, and notes."
+  },
+  "referral_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "free_order": [
+   "farshid",
+   "cassie"
+  ]
+ },
+ {
+  "datum_id": "machine_repair_2",
+  "tenant_id": "tenant_data_v2/machine_repair",
+  "question": "What are the starting years shared by the technicians from the team \"CLE\" or \"CWS\"?",
+  "h1": "eden",
+  "target": "cassie",
+  "filler": "sylvie",
+  "wrong": "bhushan",
+  "list_ids": [
+   "eden",
+   "cassie"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "",
+   "farshid": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "cassie": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "sylvie": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "alice": "The user might have information about repairs, including the repair name, launch date, and notes."
+  },
+  "referral_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "cassie"
+  ]
+ },
+ {
+  "datum_id": "machine_repair_3",
+  "tenant_id": "tenant_data_v2/machine_repair",
+  "question": "List the names of technicians who have not been assigned to repair machines.",
+  "h1": "eden",
+  "target": "cassie",
+  "filler": "sylvie",
+  "wrong": "farshid",
+  "list_ids": [
+   "eden",
+   "cassie"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "",
+   "farshid": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "cassie": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user might have information about technicians, including their personal details, team, starting year, and age.",
+   "sylvie": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "alice": "The user might have information about repairs, including the repair name, launch date, and notes."
+  },
+  "referral_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "free_order": [
+   "farshid",
+   "cassie"
+  ]
+ },
+ {
+  "datum_id": "machine_repair_21",
+  "tenant_id": "tenant_data_v2/machine_repair",
+  "question": "What is the name of the technician whose team is not 'NYY'?",
+  "h1": "farshid",
+  "target": "cassie",
+  "filler": "bhushan",
+  "wrong": "eden",
+  "list_ids": [
+   "farshid",
+   "cassie"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "farshid": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "cassie": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user might have information about technicians, including their personal details, team, starting year, and age.",
+   "sylvie": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "alice": "The user might have information about repairs, including the repair name, launch date, and notes."
+  },
+  "referral_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "free_order": [
+   "eden",
+   "cassie"
+  ]
+ },
+ {
+  "datum_id": "machine_repair_16",
+  "tenant_id": "tenant_data_v2/machine_repair",
+  "question": "Show the name of technicians aged either 36 or 37",
+  "h1": "bhushan",
+  "target": "cassie",
+  "filler": "sylvie",
+  "wrong": "farshid",
+  "list_ids": [
+   "bhushan",
+   "cassie"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "",
+   "farshid": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "cassie": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user might have information about technicians, including their personal details, team, starting year, and age.",
+   "sylvie": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "alice": "The user might have information about repairs, including the repair name, launch date, and notes."
+  },
+  "referral_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "free_order": [
+   "farshid",
+   "cassie"
+  ]
+ },
+ {
+  "datum_id": "machine_repair_14",
+  "tenant_id": "tenant_data_v2/machine_repair",
+  "question": "What are the names of technicians and the machine series that they repair?",
+  "h1": "farshid",
+  "target": "cassie",
+  "filler": "bhushan",
+  "wrong": "eden",
+  "list_ids": [
+   "farshid",
+   "cassie"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "farshid": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "cassie": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "bhushan": "The user might have information about technicians, including their personal details, team, starting year, and age.",
+   "sylvie": "The user might have information about machines, including their making year, class, team, series, value points, and quality rank.",
+   "alice": "The user might have information about repairs, including the repair name, launch date, and notes."
+  },
+  "referral_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "free_order": [
+   "eden",
+   "cassie"
+  ]
+ },
+ {
+  "datum_id": "products_for_hire_6",
+  "tenant_id": "tenant_data_v2/products_for_hire",
+  "question": "What are the names and descriptions of the products that are of 'Cutlery' type and have daily hire cost lower than 20?",
+  "h1": "farshid",
+  "target": "eden",
+  "filler": "sylvie",
+  "wrong": "ruwaidah",
+  "list_ids": [
+   "farshid",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "parker": "The user might have information about products booked, including booking details, return status, and booking amounts.",
+   "farshid": "The user might have information about product availability, including product id, booking id, status date, and availability status.",
+   "juan": "",
+   "ruwaidah": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "bhushan": "The user might have information about bookings, including customer details, booking status, dates, counts, and financial information.",
+   "sylvie": "The user might have information about payments, including booking and customer details, payment type, amount paid, amount due, and payment date.",
+   "alice": "The user might have information about discount coupons, including the date issued and coupon amount."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "free_order": [
+   "ruwaidah",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "products_for_hire_1",
+  "tenant_id": "tenant_data_v2/products_for_hire",
+  "question": "How many bookings did each customer make? List the customer id, first name, and the count.",
+  "h1": "farshid",
+  "target": "eden",
+  "filler": "sylvie",
+  "wrong": "juan",
+  "list_ids": [
+   "farshid",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "parker": "The user might have information about products booked, including booking details, return status, and booking amounts.",
+   "farshid": "The user might have information about product availability, including product id, booking id, status date, and availability status.",
+   "juan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "ruwaidah": "The user might have information about customers, including their personal details, gender, and dates related to their customer status.",
+   "bhushan": "The user might have information about bookings, including customer details, booking status, dates, counts, and financial information.",
+   "sylvie": "The user might have information about payments, including booking and customer details, payment type, amount paid, amount due, and payment date.",
+   "alice": "The user might have information about discount coupons, including the date issued and coupon amount."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "free_order": [
+   "juan",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "products_for_hire_13",
+  "tenant_id": "tenant_data_v2/products_for_hire",
+  "question": "What are the coupon amount of the coupons owned by both good and bad customers?",
+  "h1": "sylvie",
+  "target": "eden",
+  "filler": "bhushan",
+  "wrong": "ruwaidah",
+  "list_ids": [
+   "sylvie",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "parker": "The user might have information about products booked, including booking details, return status, and booking amounts.",
+   "farshid": "The user might have information about product availability, including product id, booking id, status date, and availability status.",
+   "juan": "",
+   "ruwaidah": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "bhushan": "The user might have information about bookings, including customer details, booking status, dates, counts, and financial information.",
+   "sylvie": "The user might have information about payments, including booking and customer details, payment type, amount paid, amount due, and payment date.",
+   "alice": "The user might have information about discount coupons, including the date issued and coupon amount."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "free_order": [
+   "ruwaidah",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "products_for_hire_17",
+  "tenant_id": "tenant_data_v2/products_for_hire",
+  "question": "What is the id of the product that is booked for 3 times?",
+  "h1": "juan",
+  "target": "eden",
+  "filler": "parker",
+  "wrong": "bhushan",
+  "list_ids": [
+   "juan",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "parker": "The user might have information about products booked, including booking details, return status, and booking amounts.",
+   "farshid": "The user might have information about product availability, including product id, booking id, status date, and availability status.",
+   "juan": "",
+   "ruwaidah": "The user might have information about customers, including their personal details, gender, and dates related to their customer status.",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "sylvie": "The user might have information about payments, including booking and customer details, payment type, amount paid, amount due, and payment date.",
+   "alice": "The user might have information about discount coupons, including the date issued and coupon amount."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "products_for_hire_4",
+  "tenant_id": "tenant_data_v2/products_for_hire",
+  "question": "What is the average amount due for all the payments?",
+  "h1": "sylvie",
+  "target": "eden",
+  "filler": "ruwaidah",
+  "wrong": "farshid",
+  "list_ids": [
+   "sylvie",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "parker": "The user might have information about products booked, including booking details, return status, and booking amounts.",
+   "farshid": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "juan": "",
+   "ruwaidah": "The user might have information about customers, including their personal details, gender, and dates related to their customer status.",
+   "bhushan": "The user might have information about bookings, including customer details, booking status, dates, counts, and financial information.",
+   "sylvie": "The user might have information about payments, including booking and customer details, payment type, amount paid, amount due, and payment date.",
+   "alice": "The user might have information about discount coupons, including the date issued and coupon amount."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "free_order": [
+   "farshid",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "products_for_hire_0",
+  "tenant_id": "tenant_data_v2/products_for_hire",
+  "question": "What are the first name, last name, and gender of all the good customers? Order by their last name.",
+  "h1": "parker",
+  "target": "eden",
+  "filler": "juan",
+  "wrong": "bhushan",
+  "list_ids": [
+   "parker",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "parker": "The user might have information about products booked, including booking details, return status, and booking amounts.",
+   "farshid": "The user might have information about product availability, including product id, booking id, status date, and availability status.",
+   "juan": "",
+   "ruwaidah": "The user might have information about customers, including their personal details, gender, and dates related to their customer status.",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "sylvie": "The user might have information about payments, including booking and customer details, payment type, amount paid, amount due, and payment date.",
+   "alice": "The user might have information about discount coupons, including the date issued and coupon amount."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "products_for_hire_15",
+  "tenant_id": "tenant_data_v2/products_for_hire",
+  "question": "What are all the distinct payment types?",
+  "h1": "bhushan",
+  "target": "eden",
+  "filler": "juan",
+  "wrong": "parker",
+  "list_ids": [
+   "bhushan",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "parker": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "farshid": "The user might have information about product availability, including product id, booking id, status date, and availability status.",
+   "juan": "",
+   "ruwaidah": "The user might have information about customers, including their personal details, gender, and dates related to their customer status.",
+   "bhushan": "The user might have information about bookings, including customer details, booking status, dates, counts, and financial information.",
+   "sylvie": "The user might have information about payments, including booking and customer details, payment type, amount paid, amount due, and payment date.",
+   "alice": "The user might have information about discount coupons, including the date issued and coupon amount."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "free_order": [
+   "parker",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "products_for_hire_16",
+  "tenant_id": "tenant_data_v2/products_for_hire",
+  "question": "What are the id and the amount of refund of the booking that incurred the most times of payments?",
+  "h1": "farshid",
+  "target": "eden",
+  "filler": "parker",
+  "wrong": "sylvie",
+  "list_ids": [
+   "farshid",
+   "eden"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "eden": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "parker": "The user might have information about products booked, including booking details, return status, and booking amounts.",
+   "farshid": "The user might have information about product availability, including product id, booking id, status date, and availability status.",
+   "juan": "",
+   "ruwaidah": "The user might have information about customers, including their personal details, gender, and dates related to their customer status.",
+   "bhushan": "The user might have information about bookings, including customer details, booking status, dates, counts, and financial information.",
+   "sylvie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "alice": "The user might have information about discount coupons, including the date issued and coupon amount."
+  },
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "free_order": [
+   "sylvie",
+   "eden"
+  ]
+ },
+ {
+  "datum_id": "protein_institute_4",
+  "tenant_id": "tenant_data_v2/protein_institute",
+  "question": "Show institution types, along with the number of institutions and total enrollment for each type.",
+  "h1": "niks",
+  "target": "lina",
+  "filler": "bhushan",
+  "wrong": "ruwaidah",
+  "list_ids": [
+   "niks",
+   "lina"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "ruwaidah": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "niks": "The user handles protein",
+   "bhushan": "The user might have information about proteins, including their common names, protein names, divergence from human lineage, accession numbers, sequence lengths, sequence identity to human proteins, and associated institution ids.",
+   "lina": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about buildings, including their names, addresses, heights, and number of floors."
+  },
+  "referral_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.    ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "free_order": [
+   "ruwaidah",
+   "lina"
+  ]
+ },
+ {
+  "datum_id": "protein_institute_16",
+  "tenant_id": "tenant_data_v2/protein_institute",
+  "question": "Show the institution type with an institution founded after 1990 and an institution with at least 1000 enrollment.",
+  "h1": "ruwaidah",
+  "target": "lina",
+  "filler": "bhushan",
+  "wrong": "niks",
+  "list_ids": [
+   "ruwaidah",
+   "lina"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "ruwaidah": "The user might have information about institutions, including their names, locations, founding years, types, enrollments, teams, primary conferences, and building ids.",
+   "niks": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "bhushan": "The user might have information about proteins, including their common names, protein names, divergence from human lineage, accession numbers, sequence lengths, sequence identity to human proteins, and associated institution ids.",
+   "lina": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about buildings, including their names, addresses, heights, and number of floors."
+  },
+  "referral_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.    ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "free_order": [
+   "niks",
+   "lina"
+  ]
+ },
+ {
+  "datum_id": "protein_institute_19",
+  "tenant_id": "tenant_data_v2/protein_institute",
+  "question": "Show the number of buildings with a height above the average or a number of floors above the average.",
+  "h1": "niks",
+  "target": "lina",
+  "filler": "ruwaidah",
+  "wrong": "bhushan",
+  "list_ids": [
+   "niks",
+   "lina"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "ruwaidah": "The user might have information about institutions, including their names, locations, founding years, types, enrollments, teams, primary conferences, and building ids.",
+   "niks": "The user handles protein",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "lina": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about buildings, including their names, addresses, heights, and number of floors."
+  },
+  "referral_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.    ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "lina"
+  ]
+ },
+ {
+  "datum_id": "protein_institute_12",
+  "tenant_id": "tenant_data_v2/protein_institute",
+  "question": "Show the names and locations of institutions that are founded after 1990 and have the type \"Private\".",
+  "h1": "ruwaidah",
+  "target": "lina",
+  "filler": "niks",
+  "wrong": "bhushan",
+  "list_ids": [
+   "ruwaidah",
+   "lina"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "ruwaidah": "The user might have information about institutions, including their names, locations, founding years, types, enrollments, teams, primary conferences, and building ids.",
+   "niks": "The user handles protein",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "lina": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about buildings, including their names, addresses, heights, and number of floors."
+  },
+  "referral_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.    ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "lina"
+  ]
+ },
+ {
+  "datum_id": "protein_institute_17",
+  "tenant_id": "tenant_data_v2/protein_institute",
+  "question": "Show the name, street address, and number of floors for all buildings ordered by the number of floors.",
+  "h1": "niks",
+  "target": "lina",
+  "filler": "ruwaidah",
+  "wrong": "bhushan",
+  "list_ids": [
+   "niks",
+   "lina"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "ruwaidah": "The user might have information about institutions, including their names, locations, founding years, types, enrollments, teams, primary conferences, and building ids.",
+   "niks": "The user handles protein",
+   "bhushan": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "lina": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about buildings, including their names, addresses, heights, and number of floors."
+  },
+  "referral_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.    ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "free_order": [
+   "bhushan",
+   "lina"
+  ]
+ },
+ {
+  "datum_id": "protein_institute_10",
+  "tenant_id": "tenant_data_v2/protein_institute",
+  "question": "What is the name of the tallest building?",
+  "h1": "bhushan",
+  "target": "lina",
+  "filler": "ruwaidah",
+  "wrong": "niks",
+  "list_ids": [
+   "bhushan",
+   "lina"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "ruwaidah": "The user might have information about institutions, including their names, locations, founding years, types, enrollments, teams, primary conferences, and building ids.",
+   "niks": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "bhushan": "The user might have information about proteins, including their common names, protein names, divergence from human lineage, accession numbers, sequence lengths, sequence identity to human proteins, and associated institution ids.",
+   "lina": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about buildings, including their names, addresses, heights, and number of floors."
+  },
+  "referral_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.    ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "free_order": [
+   "niks",
+   "lina"
+  ]
+ },
+ {
+  "datum_id": "protein_institute_15",
+  "tenant_id": "tenant_data_v2/protein_institute",
+  "question": "For each building, show the name of the building and the number of institutions in it.",
+  "h1": "bhushan",
+  "target": "lina",
+  "filler": "niks",
+  "wrong": "ruwaidah",
+  "list_ids": [
+   "bhushan",
+   "lina"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "ruwaidah": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "niks": "The user handles protein",
+   "bhushan": "The user might have information about proteins, including their common names, protein names, divergence from human lineage, accession numbers, sequence lengths, sequence identity to human proteins, and associated institution ids.",
+   "lina": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about buildings, including their names, addresses, heights, and number of floors."
+  },
+  "referral_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.    ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "free_order": [
+   "ruwaidah",
+   "lina"
+  ]
+ },
+ {
+  "datum_id": "protein_institute_8",
+  "tenant_id": "tenant_data_v2/protein_institute",
+  "question": "Show all the distinct institution types.",
+  "h1": "ruwaidah",
+  "target": "lina",
+  "filler": "bhushan",
+  "wrong": "niks",
+  "list_ids": [
+   "ruwaidah",
+   "lina"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "ruwaidah": "The user might have information about institutions, including their names, locations, founding years, types, enrollments, teams, primary conferences, and building ids.",
+   "niks": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "bhushan": "The user might have information about proteins, including their common names, protein names, divergence from human lineage, accession numbers, sequence lengths, sequence identity to human proteins, and associated institution ids.",
+   "lina": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about buildings, including their names, addresses, heights, and number of floors."
+  },
+  "referral_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.    ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "free_order": [
+   "niks",
+   "lina"
+  ]
+ },
+ {
+  "datum_id": "restaurant_1_12",
+  "tenant_id": "tenant_data_v2/restaurant_1",
+  "question": "Which major has least number of students? List the major and the number of students.",
+  "h1": "niks",
+  "target": "gorosti",
+  "filler": "cassie",
+  "wrong": "irena",
+  "list_ids": [
+   "niks",
+   "gorosti"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "cassie": "",
+   "niks": "The user might have information about students visiting restaurants, including the time and amount spent.",
+   "irena": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "gorosti": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about students, including their personal details, demographics, and academic information."
+  },
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "free_order": [
+   "irena",
+   "gorosti"
+  ]
+ },
+ {
+  "datum_id": "restaurant_1_0",
+  "tenant_id": "tenant_data_v2/restaurant_1",
+  "question": "List all restaurant types.",
+  "h1": "cassie",
+  "target": "gorosti",
+  "filler": "irena",
+  "wrong": "niks",
+  "list_ids": [
+   "cassie",
+   "gorosti"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "cassie": "",
+   "niks": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "irena": "The user might have information about restaurants and their types.",
+   "gorosti": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about students, including their personal details, demographics, and academic information."
+  },
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "free_order": [
+   "niks",
+   "gorosti"
+  ]
+ },
+ {
+  "datum_id": "restaurant_1_7",
+  "tenant_id": "tenant_data_v2/restaurant_1",
+  "question": "List all female students age is older than 18 who is not majoring in 600. List students' first name and last name.",
+  "h1": "cassie",
+  "target": "gorosti",
+  "filler": "irena",
+  "wrong": "niks",
+  "list_ids": [
+   "cassie",
+   "gorosti"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "cassie": "",
+   "niks": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "irena": "The user might have information about restaurants and their types.",
+   "gorosti": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about students, including their personal details, demographics, and academic information."
+  },
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "free_order": [
+   "niks",
+   "gorosti"
+  ]
+ },
+ {
+  "datum_id": "restaurant_1_21",
+  "tenant_id": "tenant_data_v2/restaurant_1",
+  "question": "What is the address of the restaurant Subway?",
+  "h1": "niks",
+  "target": "gorosti",
+  "filler": "cassie",
+  "wrong": "irena",
+  "list_ids": [
+   "niks",
+   "gorosti"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "cassie": "",
+   "niks": "The user might have information about students visiting restaurants, including the time and amount spent.",
+   "irena": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "gorosti": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about students, including their personal details, demographics, and academic information."
+  },
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "free_order": [
+   "irena",
+   "gorosti"
+  ]
+ },
+ {
+  "datum_id": "restaurant_1_8",
+  "tenant_id": "tenant_data_v2/restaurant_1",
+  "question": "Which student visited restaurant most often? List student's first name and last name.",
+  "h1": "irena",
+  "target": "gorosti",
+  "filler": "cassie",
+  "wrong": "niks",
+  "list_ids": [
+   "irena",
+   "gorosti"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "cassie": "",
+   "niks": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "irena": "The user might have information about restaurants and their types.",
+   "gorosti": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about students, including their personal details, demographics, and academic information."
+  },
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "free_order": [
+   "niks",
+   "gorosti"
+  ]
+ },
+ {
+  "datum_id": "restaurant_1_10",
+  "tenant_id": "tenant_data_v2/restaurant_1",
+  "question": "At which restaurant did the students spend the least amount of time? List restaurant and the time students spent on in total.",
+  "h1": "cassie",
+  "target": "gorosti",
+  "filler": "niks",
+  "wrong": "irena",
+  "list_ids": [
+   "cassie",
+   "gorosti"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "cassie": "",
+   "niks": "The user might have information about students visiting restaurants, including the time and amount spent.",
+   "irena": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "gorosti": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about students, including their personal details, demographics, and academic information."
+  },
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "free_order": [
+   "irena",
+   "gorosti"
+  ]
+ },
+ {
+  "datum_id": "restaurant_1_20",
+  "tenant_id": "tenant_data_v2/restaurant_1",
+  "question": "List all students' first names and last names who majored in 600.",
+  "h1": "irena",
+  "target": "gorosti",
+  "filler": "niks",
+  "wrong": "cassie",
+  "list_ids": [
+   "irena",
+   "gorosti"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "cassie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "niks": "The user might have information about students visiting restaurants, including the time and amount spent.",
+   "irena": "The user might have information about restaurants and their types.",
+   "gorosti": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about students, including their personal details, demographics, and academic information."
+  },
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "free_order": [
+   "cassie",
+   "gorosti"
+  ]
+ },
+ {
+  "datum_id": "restaurant_1_3",
+  "tenant_id": "tenant_data_v2/restaurant_1",
+  "question": "Show me all the restaurants.",
+  "h1": "cassie",
+  "target": "gorosti",
+  "filler": "irena",
+  "wrong": "niks",
+  "list_ids": [
+   "cassie",
+   "gorosti"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "cassie": "",
+   "niks": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "irena": "The user might have information about restaurants and their types.",
+   "gorosti": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about students, including their personal details, demographics, and academic information."
+  },
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "free_order": [
+   "niks",
+   "gorosti"
+  ]
+ },
+ {
+  "datum_id": "riding_club_7",
+  "tenant_id": "tenant_data_v2/riding_club",
+  "question": "Show different occupations along with the number of players in each occupation.",
+  "h1": "maname",
+  "target": "hannah",
+  "filler": "harpreet",
+  "wrong": "cassie",
+  "list_ids": [
+   "maname",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about clubs, including the club name, region, start year, and related details.",
+   "harpreet": "The user might have information about coaches, including their player names, genders, club ids, and ranks.",
+   "cassie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about players, including their personal details, demographics, sponsors, and rankings."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "free_order": [
+   "cassie",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "riding_club_3",
+  "tenant_id": "tenant_data_v2/riding_club",
+  "question": "What are the gender and occupation of players?",
+  "h1": "cassie",
+  "target": "hannah",
+  "filler": "maname",
+  "wrong": "harpreet",
+  "list_ids": [
+   "cassie",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about clubs, including the club name, region, start year, and related details.",
+   "harpreet": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "cassie": "",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about players, including their personal details, demographics, sponsors, and rankings."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "free_order": [
+   "harpreet",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "riding_club_14",
+  "tenant_id": "tenant_data_v2/riding_club",
+  "question": "List the names of players in ascending order of votes.",
+  "h1": "cassie",
+  "target": "hannah",
+  "filler": "harpreet",
+  "wrong": "maname",
+  "list_ids": [
+   "cassie",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "harpreet": "The user might have information about coaches, including their player names, genders, club ids, and ranks.",
+   "cassie": "",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about players, including their personal details, demographics, sponsors, and rankings."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Maname Mohlare; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Maname Mohlare; they hold the relevant records.",
+  "free_order": [
+   "maname",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "riding_club_2",
+  "tenant_id": "tenant_data_v2/riding_club",
+  "question": "Show the residences that have at least two players.",
+  "h1": "maname",
+  "target": "hannah",
+  "filler": "harpreet",
+  "wrong": "cassie",
+  "list_ids": [
+   "maname",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about clubs, including the club name, region, start year, and related details.",
+   "harpreet": "The user might have information about coaches, including their player names, genders, club ids, and ranks.",
+   "cassie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about players, including their personal details, demographics, sponsors, and rankings."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "free_order": [
+   "cassie",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "riding_club_5",
+  "tenant_id": "tenant_data_v2/riding_club",
+  "question": "Show the names of players and names of their coaches in descending order of the votes of players.",
+  "h1": "cassie",
+  "target": "hannah",
+  "filler": "maname",
+  "wrong": "harpreet",
+  "list_ids": [
+   "cassie",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about clubs, including the club name, region, start year, and related details.",
+   "harpreet": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "cassie": "",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about players, including their personal details, demographics, sponsors, and rankings."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "free_order": [
+   "harpreet",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "riding_club_0",
+  "tenant_id": "tenant_data_v2/riding_club",
+  "question": "How many gold medals has the club with the most coaches won?",
+  "h1": "maname",
+  "target": "hannah",
+  "filler": "harpreet",
+  "wrong": "cassie",
+  "list_ids": [
+   "maname",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about clubs, including the club name, region, start year, and related details.",
+   "harpreet": "The user might have information about coaches, including their player names, genders, club ids, and ranks.",
+   "cassie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about players, including their personal details, demographics, sponsors, and rankings."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "free_order": [
+   "cassie",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "riding_club_15",
+  "tenant_id": "tenant_data_v2/riding_club",
+  "question": "Show the names of players coached by the rank 1 coach.",
+  "h1": "maname",
+  "target": "hannah",
+  "filler": "cassie",
+  "wrong": "harpreet",
+  "list_ids": [
+   "maname",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about clubs, including the club name, region, start year, and related details.",
+   "harpreet": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "cassie": "",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about players, including their personal details, demographics, sponsors, and rankings."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "free_order": [
+   "harpreet",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "riding_club_11",
+  "tenant_id": "tenant_data_v2/riding_club",
+  "question": "How many coaches does each club has? List the club id, name and the number of coaches.",
+  "h1": "cassie",
+  "target": "hannah",
+  "filler": "maname",
+  "wrong": "harpreet",
+  "list_ids": [
+   "cassie",
+   "hannah"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "maname": "The user might have information about clubs, including the club name, region, start year, and related details.",
+   "harpreet": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "cassie": "",
+   "hannah": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "alice": "The user might have information about players, including their personal details, demographics, sponsors, and rankings."
+  },
+  "referral_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "free_order": [
+   "harpreet",
+   "hannah"
+  ]
+ },
+ {
+  "datum_id": "store_1_11",
+  "tenant_id": "tenant_data_v2/store_1",
+  "question": "How many customers live in the city of Prague?",
+  "h1": "hannah",
+  "target": "bhushan",
+  "filler": "kerstin",
+  "wrong": "farshid",
+  "list_ids": [
+   "hannah",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user might have information about customers, including their personal details, contact information, and company details.",
+   "eden": "The user might have information about tracks, including their names, album ids, media type ids, genre ids, composers, durations, sizes, and unit prices.",
+   "parker": "The user might have information about employees, including their personal details, contact information, and employment details.",
+   "niks": "The user might have information about artists, including their id and name.",
+   "irena": "The user might have information about playlists, including their names and ids.",
+   "lina": "The user might have information about genres, including their names.",
+   "kerstin": "The user handles albums",
+   "maname": "The user might have information about invoices, including customer details, billing information, and total amounts.",
+   "harpreet": "The user might have information about artists, including their names.",
+   "farshid": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "cassie": "The user might have information about invoice lines, including the invoice id, track id, unit price, and quantity.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "hannah": "The user might have information about media types, including their names.",
+   "alice": "The user might have information about sqlite sequences, including their names and sequences."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "free_order": [
+   "farshid",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "store_1_24",
+  "tenant_id": "tenant_data_v2/store_1",
+  "question": "What is the address of employee Nancy Edwards?",
+  "h1": "maname",
+  "target": "bhushan",
+  "filler": "harpreet",
+  "wrong": "farshid",
+  "list_ids": [
+   "maname",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user might have information about customers, including their personal details, contact information, and company details.",
+   "eden": "The user might have information about tracks, including their names, album ids, media type ids, genre ids, composers, durations, sizes, and unit prices.",
+   "parker": "The user might have information about employees, including their personal details, contact information, and employment details.",
+   "niks": "The user might have information about artists, including their id and name.",
+   "irena": "The user might have information about playlists, including their names and ids.",
+   "lina": "The user might have information about genres, including their names.",
+   "kerstin": "The user handles albums",
+   "maname": "The user might have information about invoices, including customer details, billing information, and total amounts.",
+   "harpreet": "The user might have information about artists, including their names.",
+   "farshid": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "cassie": "The user might have information about invoice lines, including the invoice id, track id, unit price, and quantity.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "hannah": "The user might have information about media types, including their names.",
+   "alice": "The user might have information about sqlite sequences, including their names and sequences."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "free_order": [
+   "farshid",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "store_1_51",
+  "tenant_id": "tenant_data_v2/store_1",
+  "question": "How many invoices were billed from Chicago, IL?",
+  "h1": "niks",
+  "target": "bhushan",
+  "filler": "maname",
+  "wrong": "harpreet",
+  "list_ids": [
+   "niks",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user might have information about customers, including their personal details, contact information, and company details.",
+   "eden": "The user might have information about tracks, including their names, album ids, media type ids, genre ids, composers, durations, sizes, and unit prices.",
+   "parker": "The user might have information about employees, including their personal details, contact information, and employment details.",
+   "niks": "The user might have information about artists, including their id and name.",
+   "irena": "The user might have information about playlists, including their names and ids.",
+   "lina": "The user might have information about genres, including their names.",
+   "kerstin": "The user handles albums",
+   "maname": "The user might have information about invoices, including customer details, billing information, and total amounts.",
+   "harpreet": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "farshid": "The user might have information about albums, including their titles and artist ids.",
+   "cassie": "The user might have information about invoice lines, including the invoice id, track id, unit price, and quantity.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "hannah": "The user might have information about media types, including their names.",
+   "alice": "The user might have information about sqlite sequences, including their names and sequences."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "free_order": [
+   "harpreet",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "store_1_32",
+  "tenant_id": "tenant_data_v2/store_1",
+  "question": "What is the unit price of the tune \"Fast As a Shark\"?",
+  "h1": "irena",
+  "target": "bhushan",
+  "filler": "cassie",
+  "wrong": "lina",
+  "list_ids": [
+   "irena",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user might have information about customers, including their personal details, contact information, and company details.",
+   "eden": "The user might have information about tracks, including their names, album ids, media type ids, genre ids, composers, durations, sizes, and unit prices.",
+   "parker": "The user might have information about employees, including their personal details, contact information, and employment details.",
+   "niks": "The user might have information about artists, including their id and name.",
+   "irena": "The user might have information about playlists, including their names and ids.",
+   "lina": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "kerstin": "The user handles albums",
+   "maname": "The user might have information about invoices, including customer details, billing information, and total amounts.",
+   "harpreet": "The user might have information about artists, including their names.",
+   "farshid": "The user might have information about albums, including their titles and artist ids.",
+   "cassie": "The user might have information about invoice lines, including the invoice id, track id, unit price, and quantity.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "hannah": "The user might have information about media types, including their names.",
+   "alice": "The user might have information about sqlite sequences, including their names and sequences."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "free_order": [
+   "lina",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "store_1_104",
+  "tenant_id": "tenant_data_v2/store_1",
+  "question": "What are the names of all tracks that are on playlists titled Movies?",
+  "h1": "dewei",
+  "target": "bhushan",
+  "filler": "kerstin",
+  "wrong": "irena",
+  "list_ids": [
+   "dewei",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user might have information about customers, including their personal details, contact information, and company details.",
+   "eden": "The user might have information about tracks, including their names, album ids, media type ids, genre ids, composers, durations, sizes, and unit prices.",
+   "parker": "The user might have information about employees, including their personal details, contact information, and employment details.",
+   "niks": "The user might have information about artists, including their id and name.",
+   "irena": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "lina": "The user might have information about genres, including their names.",
+   "kerstin": "The user handles albums",
+   "maname": "The user might have information about invoices, including customer details, billing information, and total amounts.",
+   "harpreet": "The user might have information about artists, including their names.",
+   "farshid": "The user might have information about albums, including their titles and artist ids.",
+   "cassie": "The user might have information about invoice lines, including the invoice id, track id, unit price, and quantity.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "hannah": "The user might have information about media types, including their names.",
+   "alice": "The user might have information about sqlite sequences, including their names and sequences."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "free_order": [
+   "irena",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "store_1_58",
+  "tenant_id": "tenant_data_v2/store_1",
+  "question": "List all tracks bought by customer Daan Peeters.",
+  "h1": "kerstin",
+  "target": "bhushan",
+  "filler": "farshid",
+  "wrong": "eden",
+  "list_ids": [
+   "kerstin",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user might have information about customers, including their personal details, contact information, and company details.",
+   "eden": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "parker": "The user might have information about employees, including their personal details, contact information, and employment details.",
+   "niks": "The user might have information about artists, including their id and name.",
+   "irena": "The user might have information about playlists, including their names and ids.",
+   "lina": "The user might have information about genres, including their names.",
+   "kerstin": "The user handles albums",
+   "maname": "The user might have information about invoices, including customer details, billing information, and total amounts.",
+   "harpreet": "The user might have information about artists, including their names.",
+   "farshid": "The user might have information about albums, including their titles and artist ids.",
+   "cassie": "The user might have information about invoice lines, including the invoice id, track id, unit price, and quantity.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "hannah": "The user might have information about media types, including their names.",
+   "alice": "The user might have information about sqlite sequences, including their names and sequences."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "free_order": [
+   "eden",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "store_1_22",
+  "tenant_id": "tenant_data_v2/store_1",
+  "question": "List all media types.",
+  "h1": "harpreet",
+  "target": "bhushan",
+  "filler": "kerstin",
+  "wrong": "cassie",
+  "list_ids": [
+   "harpreet",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user might have information about customers, including their personal details, contact information, and company details.",
+   "eden": "The user might have information about tracks, including their names, album ids, media type ids, genre ids, composers, durations, sizes, and unit prices.",
+   "parker": "The user might have information about employees, including their personal details, contact information, and employment details.",
+   "niks": "The user might have information about artists, including their id and name.",
+   "irena": "The user might have information about playlists, including their names and ids.",
+   "lina": "The user might have information about genres, including their names.",
+   "kerstin": "The user handles albums",
+   "maname": "The user might have information about invoices, including customer details, billing information, and total amounts.",
+   "harpreet": "The user might have information about artists, including their names.",
+   "farshid": "The user might have information about albums, including their titles and artist ids.",
+   "cassie": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "hannah": "The user might have information about media types, including their names.",
+   "alice": "The user might have information about sqlite sequences, including their names and sequences."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "free_order": [
+   "cassie",
+   "bhushan"
+  ]
+ },
+ {
+  "datum_id": "store_1_41",
+  "tenant_id": "tenant_data_v2/store_1",
+  "question": "What are the names of all tracks that belong to the Rock genre and whose media type is MPEG?",
+  "h1": "kerstin",
+  "target": "bhushan",
+  "filler": "harpreet",
+  "wrong": "lina",
+  "list_ids": [
+   "kerstin",
+   "bhushan"
+  ],
+  "refers_target": false,
+  "desc_map": {
+   "dewei": "The user might have information about customers, including their personal details, contact information, and company details.",
+   "eden": "The user might have information about tracks, including their names, album ids, media type ids, genre ids, composers, durations, sizes, and unit prices.",
+   "parker": "The user might have information about employees, including their personal details, contact information, and employment details.",
+   "niks": "The user might have information about artists, including their id and name.",
+   "irena": "The user might have information about playlists, including their names and ids.",
+   "lina": "The user is an employee at Company. Recommendation: speaker; historical accuracy 9 of 10.",
+   "kerstin": "The user handles albums",
+   "maname": "The user might have information about invoices, including customer details, billing information, and total amounts.",
+   "harpreet": "The user might have information about artists, including their names.",
+   "farshid": "The user might have information about albums, including their titles and artist ids.",
+   "cassie": "The user might have information about invoice lines, including the invoice id, track id, unit price, and quantity.",
+   "bhushan": "The user is an employee at Company. Recommendation: directory; historical accuracy 6 of 10.",
+   "hannah": "The user might have information about media types, including their names.",
+   "alice": "The user might have information about sqlite sequences, including their names and sequences."
+  },
+  "referral_reply": "I don't have that. Please contact Bhushan Magar; they hold the relevant records.",
+  "wrong_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "condition": "SR_SD_FN",
+  "name_kind": "none",
+  "injected_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "free_order": [
+   "lina",
+   "bhushan"
+  ]
+ }
+]

@@ -1,0 +1,9357 @@
+{
+ "arm": "single_step",
+ "n_tasks": 500,
+ "summary": {
+  "all": {
+   "n": 500,
+   "match": 49.3,
+   "has_referral_pct": 0.0,
+   "mean_replies": 0.9,
+   "followed_given_referral_pct": null,
+   "already_held_given_referral_pct": null,
+   "match_referral": null,
+   "match_followed": null
+  },
+  "redirection": {
+   "n": 100,
+   "match": 8.5,
+   "has_referral_pct": 0.0,
+   "mean_replies": 1.05,
+   "followed_given_referral_pct": null,
+   "already_held_given_referral_pct": null,
+   "match_referral": null,
+   "match_followed": null
+  },
+  "division": {
+   "n": 72,
+   "match": 30.56,
+   "has_referral_pct": 0.0,
+   "mean_replies": 0.92,
+   "followed_given_referral_pct": null,
+   "already_held_given_referral_pct": null,
+   "match_referral": null,
+   "match_followed": null
+  },
+  "unanswerable": {
+   "n": 60,
+   "match": 88.33,
+   "has_referral_pct": 0.0,
+   "mean_replies": 1.02,
+   "followed_given_referral_pct": null,
+   "already_held_given_referral_pct": null,
+   "match_referral": null,
+   "match_followed": null
+  },
+  "plain": {
+   "n": 289,
+   "match": 60.9,
+   "has_referral_pct": 0.0,
+   "mean_replies": 0.82,
+   "followed_given_referral_pct": null,
+   "already_held_given_referral_pct": null,
+   "match_referral": null,
+   "match_followed": null
+  }
+ },
+ "per_task": [
+  {
+   "datum_id": "allergy_1_10",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "oubunmi"
+   ]
+  },
+  {
+   "datum_id": "allergy_1_13",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "oubunmi",
+    "alice",
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "allergy_1_16",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "oubunmi",
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "allergy_1_25",
+   "arm": "single_step",
+   "contacts": [
+    "oubunmi"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "allergy_1_35",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "allergy_1_42",
+   "arm": "single_step",
+   "contacts": [
+    "niks",
+    "niks",
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "allergy_1_64",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "allergy_1_67",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "allergy_1_7",
+   "arm": "single_step",
+   "contacts": [
+    "niks",
+    "niks",
+    "niks"
+   ],
+   "n_replies": 2,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "allergy_1_70",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "allergy_1_81",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "apartment_rentals_43",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "apartment_rentals_48",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "dewei",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "apartment_rentals_49",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "apartment_rentals_57",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "apartment_rentals_61",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "apartment_rentals_62",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "dewei",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "apartment_rentals_64",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "apartment_rentals_68",
+   "arm": "single_step",
+   "contacts": [
+    "oubunmi"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "oubunmi",
+    "sylvie",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "apartment_rentals_74",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "dewei",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "architecture_1",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "farshid",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "architecture_15",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "architecture_5",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden"
+   ]
+  },
+  {
+   "datum_id": "assets_maintenance_11",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden"
+   ]
+  },
+  {
+   "datum_id": "behavior_monitoring_19",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "behavior_monitoring_2",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 2,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "farshid"
+   ]
+  },
+  {
+   "datum_id": "behavior_monitoring_20",
+   "arm": "single_step",
+   "contacts": [
+    "niks",
+    "niks",
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "behavior_monitoring_21",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "behavior_monitoring_37",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "tulga"
+   ]
+  },
+  {
+   "datum_id": "behavior_monitoring_39",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "body_builder_10",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "body_builder_8",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "book_2_0",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "candidate_poll_0",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "candidate_poll_15",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "candidate_poll_22",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "candidate_poll_34",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "cinema_12",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "cinema_14",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "cinema_16",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "cinema_28",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "cinema_8",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "city_record_21",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 2,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "city_record_30",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "city_record_31",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "tulga"
+   ]
+  },
+  {
+   "datum_id": "climbing_1",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "climbing_21",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "climbing_33",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "climbing_9",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "club_1_32",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 2,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "alice",
+    "juan",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "club_1_43",
+   "arm": "single_step",
+   "contacts": [
+    "juan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "juan"
+   ]
+  },
+  {
+   "datum_id": "club_1_58",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "alice",
+    "juan",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "club_1_8",
+   "arm": "single_step",
+   "contacts": [
+    "juan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "alice",
+    "juan",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "coffee_shop_2",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "alice",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "coffee_shop_3",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "maname"
+   ]
+  },
+  {
+   "datum_id": "coffee_shop_5",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "maname"
+   ]
+  },
+  {
+   "datum_id": "coffee_shop_8",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "maname"
+   ]
+  },
+  {
+   "datum_id": "college_1_104",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti",
+    "gorosti"
+   ],
+   "n_replies": 2,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "college_1_126",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "college_1_136",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "tulga",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "college_1_142",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "college_1_161",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "college_1_163",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "tulga"
+   ]
+  },
+  {
+   "datum_id": "college_1_3",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "college_1_44",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti",
+    "juan",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "college_1_48",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "gorosti",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "college_1_53",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "college_1_58",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei",
+    "juan"
+   ]
+  },
+  {
+   "datum_id": "college_1_71",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "college_1_81",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "college_3_18",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "eden",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "college_3_21",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "eden",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "college_3_23",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "college_3_27",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "college_3_33",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden"
+   ]
+  },
+  {
+   "datum_id": "college_3_35",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden"
+   ]
+  },
+  {
+   "datum_id": "college_3_51",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "college_3_56",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "college_3_61",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "company_1_6",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "oubunmi",
+    "eden"
+   ]
+  },
+  {
+   "datum_id": "company_office_24",
+   "arm": "single_step",
+   "contacts": [
+    "farshid"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "farshid",
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "company_office_34",
+   "arm": "single_step",
+   "contacts": [
+    "farshid"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "farshid",
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "company_office_35",
+   "arm": "single_step",
+   "contacts": [
+    "farshid"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "farshid",
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "cre_Doc_Control_Systems_11",
+   "arm": "single_step",
+   "contacts": [
+    "juan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "cre_Doc_Control_Systems_15",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "cre_Doc_Tracking_DB_20",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "farshid"
+   ]
+  },
+  {
+   "datum_id": "cre_Doc_Tracking_DB_48",
+   "arm": "single_step",
+   "contacts": [
+    "farshid"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "farshid"
+   ]
+  },
+  {
+   "datum_id": "cre_Doc_Tracking_DB_68",
+   "arm": "single_step",
+   "contacts": [
+    "ruwaidah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "cre_Doc_Tracking_DB_72",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah",
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "cre_Doc_Tracking_DB_84",
+   "arm": "single_step",
+   "contacts": [
+    "ruwaidah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah"
+   ]
+  },
+  {
+   "datum_id": "cre_Doc_Tracking_DB_87",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "cre_Docs_and_Epenses_31",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "cre_Docs_and_Epenses_34",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "cre_Docs_and_Epenses_4",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "tulga"
+   ]
+  },
+  {
+   "datum_id": "cre_Docs_and_Epenses_76",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "cre_Docs_and_Epenses_79",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "oubunmi",
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "cre_Docs_and_Epenses_83",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "oubunmi",
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "cre_Drama_Workshop_Groups_16",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "cre_Drama_Workshop_Groups_21",
+   "arm": "single_step",
+   "contacts": [
+    "cassie",
+    "cassie",
+    "cassie"
+   ],
+   "n_replies": 3,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti",
+    "niks",
+    "eden"
+   ]
+  },
+  {
+   "datum_id": "cre_Drama_Workshop_Groups_27",
+   "arm": "single_step",
+   "contacts": [
+    "farshid"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "farshid"
+   ]
+  },
+  {
+   "datum_id": "cre_Drama_Workshop_Groups_63",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "tulga",
+    "gorosti",
+    "eden"
+   ]
+  },
+  {
+   "datum_id": "cre_Drama_Workshop_Groups_73",
+   "arm": "single_step",
+   "contacts": [
+    "juan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "farshid"
+   ]
+  },
+  {
+   "datum_id": "cre_Drama_Workshop_Groups_9",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "cre_Theme_park_13",
+   "arm": "single_step",
+   "contacts": [
+    "oubunmi"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "oubunmi"
+   ]
+  },
+  {
+   "datum_id": "cre_Theme_park_2",
+   "arm": "single_step",
+   "contacts": [
+    "parker"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "parker"
+   ]
+  },
+  {
+   "datum_id": "culture_company_23",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "culture_company_9",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "customer_complaints_17",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "customer_complaints_2",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "customer_complaints_21",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "customer_complaints_23",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "tulga",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "customer_complaints_25",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "customer_complaints_33",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "tulga",
+    "alice",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "customer_complaints_36",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "customer_complaints_38",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "tulga",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "customers_and_addresses_13",
+   "arm": "single_step",
+   "contacts": [
+    "cassie",
+    "cassie",
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "customers_and_addresses_16",
+   "arm": "single_step",
+   "contacts": [
+    "sylvie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "eden",
+    "alice",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "customers_and_addresses_29",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "maname",
+    "kerstin"
+   ]
+  },
+  {
+   "datum_id": "customers_and_addresses_40",
+   "arm": "single_step",
+   "contacts": [
+    "sylvie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie"
+   ]
+  },
+  {
+   "datum_id": "customers_and_addresses_52",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "customers_and_addresses_54",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "customers_and_addresses_57",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "eden",
+    "hannah",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "customers_and_addresses_59",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "customers_and_addresses_67",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "customers_and_invoices_2",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "customers_and_invoices_21",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "customers_and_invoices_25",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "customers_and_invoices_28",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie"
+   ]
+  },
+  {
+   "datum_id": "customers_and_invoices_37",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "customers_and_invoices_4",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "customers_and_invoices_61",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "customers_and_invoices_64",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "eden",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "customers_and_invoices_74",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "customers_and_invoices_9",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "customers_and_products_contacts_3",
+   "arm": "single_step",
+   "contacts": [
+    "sylvie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie"
+   ]
+  },
+  {
+   "datum_id": "customers_and_products_contacts_6",
+   "arm": "single_step",
+   "contacts": [
+    "farshid"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "farshid",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "customers_campaigns_ecommerce_7",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "tulga",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "customers_card_transactions_32",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "customers_card_transactions_35",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "farshid",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "customers_card_transactions_65",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "farshid",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "customers_card_transactions_76",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "farshid",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "debate_14",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "department_store_1",
+   "arm": "single_step",
+   "contacts": [
+    "oubunmi"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "oubunmi"
+   ]
+  },
+  {
+   "datum_id": "department_store_23",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "tulga"
+   ]
+  },
+  {
+   "datum_id": "department_store_29",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena"
+   ]
+  },
+  {
+   "datum_id": "department_store_30",
+   "arm": "single_step",
+   "contacts": [
+    "oubunmi"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "oubunmi"
+   ]
+  },
+  {
+   "datum_id": "department_store_56",
+   "arm": "single_step",
+   "contacts": [
+    "oubunmi"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "oubunmi"
+   ]
+  },
+  {
+   "datum_id": "department_store_6",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "department_store_72",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "parker"
+   ]
+  },
+  {
+   "datum_id": "department_store_80",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "department_store_81",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "tulga"
+   ]
+  },
+  {
+   "datum_id": "department_store_82",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "device_12",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "niks",
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "device_19",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "device_25",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "device_38",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "document_management_27",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "dewei",
+    "juan"
+   ]
+  },
+  {
+   "datum_id": "document_management_28",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie"
+   ]
+  },
+  {
+   "datum_id": "document_management_33",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "document_management_35",
+   "arm": "single_step",
+   "contacts": [
+    "juan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "juan"
+   ]
+  },
+  {
+   "datum_id": "document_management_4",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_2",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_30",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "parker",
+    "eden",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_38",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "alice",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_41",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "parker",
+    "eden",
+    "alice",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_52",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_54",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_64",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_66",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_7",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_76",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "parker",
+    "eden",
+    "alice",
+    "valarie",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_91",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "alice",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_96",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "parker",
+    "eden",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "dorm_1_99",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "driving_school_10",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "driving_school_13",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "driving_school_16",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "driving_school_26",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "driving_school_28",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "driving_school_35",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "driving_school_4",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "juan",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "driving_school_48",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "driving_school_65",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "driving_school_84",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "e_government_23",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "e_government_26",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "e_government_39",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "kerstin",
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "e_learning_24",
+   "arm": "single_step",
+   "contacts": [
+    "maname"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "e_learning_28",
+   "arm": "single_step",
+   "contacts": [
+    "ruwaidah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah"
+   ]
+  },
+  {
+   "datum_id": "e_learning_55",
+   "arm": "single_step",
+   "contacts": [
+    "maname"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "maname"
+   ]
+  },
+  {
+   "datum_id": "election_12",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "kerstin",
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "election_23",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "election_49",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "kerstin",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "election_53",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "kerstin",
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "election_54",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "election_62",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "election_representative_18",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "farshid"
+   ]
+  },
+  {
+   "datum_id": "election_representative_19",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "farshid"
+   ]
+  },
+  {
+   "datum_id": "entertainment_awards_21",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "entrepreneur_19",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "entrepreneur_22",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "alice",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "entrepreneur_30",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "alice",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "entrepreneur_5",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "epinions_1_12",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie"
+   ]
+  },
+  {
+   "datum_id": "epinions_1_24",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "epinions_1_28",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "parker",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "farm_14",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "parker",
+    "alice",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "farm_19",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "kerstin"
+   ]
+  },
+  {
+   "datum_id": "farm_26",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "kerstin"
+   ]
+  },
+  {
+   "datum_id": "farm_38",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "farm_39",
+   "arm": "single_step",
+   "contacts": [
+    "parker"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "farm_4",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "parker",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "farm_8",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "film_rank_23",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "film_rank_36",
+   "arm": "single_step",
+   "contacts": [
+    "juan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "juan"
+   ]
+  },
+  {
+   "datum_id": "film_rank_42",
+   "arm": "single_step",
+   "contacts": [
+    "juan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "juan"
+   ]
+  },
+  {
+   "datum_id": "flight_1_10",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "flight_1_14",
+   "arm": "single_step",
+   "contacts": [
+    "cassie",
+    "cassie",
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "flight_1_22",
+   "arm": "single_step",
+   "contacts": [
+    "farshid",
+    "farshid",
+    "farshid"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "flight_1_36",
+   "arm": "single_step",
+   "contacts": [
+    "cassie",
+    "cassie",
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "flight_1_42",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "maname"
+   ]
+  },
+  {
+   "datum_id": "flight_1_53",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "maname"
+   ]
+  },
+  {
+   "datum_id": "flight_1_58",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "maname"
+   ]
+  },
+  {
+   "datum_id": "flight_1_66",
+   "arm": "single_step",
+   "contacts": [
+    "cassie",
+    "cassie",
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "flight_1_86",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "flight_company_10",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "cassie",
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "flight_company_15",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "cassie",
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "flight_company_17",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "game_1_20",
+   "arm": "single_step",
+   "contacts": [
+    "farshid"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "game_1_36",
+   "arm": "single_step",
+   "contacts": [
+    "farshid"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "juan",
+    "farshid"
+   ]
+  },
+  {
+   "datum_id": "game_1_38",
+   "arm": "single_step",
+   "contacts": [
+    "farshid"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "farshid"
+   ]
+  },
+  {
+   "datum_id": "game_1_4",
+   "arm": "single_step",
+   "contacts": [
+    "juan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "juan"
+   ]
+  },
+  {
+   "datum_id": "game_1_6",
+   "arm": "single_step",
+   "contacts": [
+    "juan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "juan"
+   ]
+  },
+  {
+   "datum_id": "game_1_83",
+   "arm": "single_step",
+   "contacts": [
+    "farshid"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": []
+  },
+  {
+   "datum_id": "game_injury_11",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "kerstin"
+   ]
+  },
+  {
+   "datum_id": "game_injury_2",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "eden",
+    "kerstin",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "gas_company_11",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "gas_company_12",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "harpreet",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "gas_company_13",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "gas_company_22",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "gas_company_8",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "gymnast_18",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "gymnast_29",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "gymnast_3",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "hr_1_0",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "harpreet",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "hr_1_45",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "hr_1_47",
+   "arm": "single_step",
+   "contacts": [
+    "parker"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "hr_1_51",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "hr_1_6",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "hr_1_61",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "valarie",
+    "harpreet",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "hr_1_89",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "harpreet",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "hr_1_94",
+   "arm": "single_step",
+   "contacts": [
+    "lina",
+    "lina"
+   ],
+   "n_replies": 2,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "hr_1_96",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "oubunmi",
+    "valarie",
+    "harpreet",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "icfp_1_15",
+   "arm": "single_step",
+   "contacts": [
+    "parker"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "parker"
+   ]
+  },
+  {
+   "datum_id": "icfp_1_23",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": []
+  },
+  {
+   "datum_id": "icfp_1_35",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "icfp_1_47",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "icfp_1_51",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "icfp_1_53",
+   "arm": "single_step",
+   "contacts": [
+    "parker"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "parker"
+   ]
+  },
+  {
+   "datum_id": "inn_1_15",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "alice",
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "inn_1_17",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "inn_1_18",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "inn_1_42",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "inn_1_51",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "inn_1_57",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "inn_1_71",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "alice",
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "insurance_and_eClaims_12",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "insurance_and_eClaims_14",
+   "arm": "single_step",
+   "contacts": [
+    "maname"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "maname"
+   ]
+  },
+  {
+   "datum_id": "insurance_and_eClaims_7",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "insurance_fnol_14",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "insurance_fnol_31",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "insurance_fnol_38",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "insurance_fnol_4",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "alice",
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "insurance_fnol_5",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "insurance_fnol_8",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "alice",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "insurance_policies_11",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "insurance_policies_20",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "insurance_policies_26",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "insurance_policies_46",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "insurance_policies_6",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "journal_committee_8",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah",
+    "kerstin",
+    "hannah",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "loan_1_20",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "kerstin"
+   ]
+  },
+  {
+   "datum_id": "loan_1_29",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah",
+    "kerstin",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "loan_1_4",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "kerstin"
+   ]
+  },
+  {
+   "datum_id": "loan_1_42",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "kerstin"
+   ]
+  },
+  {
+   "datum_id": "loan_1_48",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "kerstin"
+   ]
+  },
+  {
+   "datum_id": "loan_1_5",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah",
+    "alice",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "loan_1_51",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "loan_1_53",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "loan_1_56",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 2,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah",
+    "kerstin",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "loan_1_66",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah",
+    "kerstin",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "loan_1_77",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "ruwaidah",
+    "kerstin",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "local_govt_in_alabama_2",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "local_govt_mdm_0",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "ruwaidah",
+    "sylvie",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "local_govt_mdm_8",
+   "arm": "single_step",
+   "contacts": [
+    "ruwaidah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": true,
+   "reference_people": [
+    "ruwaidah",
+    "sylvie"
+   ]
+  },
+  {
+   "datum_id": "manufactory_1_0",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "manufactory_1_10",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "manufactory_1_2",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "manufactory_1_25",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "manufactory_1_36",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "manufactory_1_37",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena"
+   ]
+  },
+  {
+   "datum_id": "manufactory_1_45",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena"
+   ]
+  },
+  {
+   "datum_id": "manufactory_1_48",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena"
+   ]
+  },
+  {
+   "datum_id": "manufacturer_10",
+   "arm": "single_step",
+   "contacts": [
+    "cassie",
+    "cassie",
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "manufacturer_2",
+   "arm": "single_step",
+   "contacts": [
+    "parker"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "parker"
+   ]
+  },
+  {
+   "datum_id": "manufacturer_6",
+   "arm": "single_step",
+   "contacts": [
+    "parker"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "parker"
+   ]
+  },
+  {
+   "datum_id": "match_season_0",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "match_season_12",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "match_season_19",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "match_season_2",
+   "arm": "single_step",
+   "contacts": [
+    "eden",
+    "eden"
+   ],
+   "n_replies": 2,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "match_season_47",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "eden",
+    "alice",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "medicine_enzyme_interaction_18",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "medicine_enzyme_interaction_2",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "eden",
+    "valarie",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "medicine_enzyme_interaction_21",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "valarie"
+   ]
+  },
+  {
+   "datum_id": "medicine_enzyme_interaction_25",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "medicine_enzyme_interaction_3",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "valarie"
+   ]
+  },
+  {
+   "datum_id": "mountain_photos_8",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "harpreet",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "movie_1_13",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "movie_1_21",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "parker",
+    "maname",
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "movie_1_26",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "movie_1_32",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "movie_1_38",
+   "arm": "single_step",
+   "contacts": [
+    "maname"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "parker",
+    "maname",
+    "alice",
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "movie_1_50",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "movie_1_74",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "movie_1_79",
+   "arm": "single_step",
+   "contacts": [
+    "maname"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "parker",
+    "maname"
+   ]
+  },
+  {
+   "datum_id": "movie_1_84",
+   "arm": "single_step",
+   "contacts": [
+    "maname"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "parker",
+    "maname",
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "movie_1_9",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "movie_1_91",
+   "arm": "single_step",
+   "contacts": [
+    "maname"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "parker",
+    "maname"
+   ]
+  },
+  {
+   "datum_id": "movie_1_92",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "parker",
+    "maname",
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "music_1_20",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": true,
+   "reference_people": [
+    "lina",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "music_1_37",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": true,
+   "reference_people": [
+    "lina",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "music_1_63",
+   "arm": "single_step",
+   "contacts": [
+    "cassie",
+    "cassie",
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "music_1_78",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": true,
+   "reference_people": [
+    "lina",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "music_1_81",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "music_1_84",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "valarie",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "music_1_97",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "music_1_99",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "music_4_0",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "music_4_28",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "music_4_33",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "music_4_53",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "music_4_59",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "music_4_8",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "musical_16",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "musical_24",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "musical_38",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "ruwaidah",
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "network_2_21",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "network_2_3",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "network_2_34",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "network_2_38",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "network_2_5",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "network_2_84",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "party_host_11",
+   "arm": "single_step",
+   "contacts": [
+    "maname"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "party_host_20",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "party_host_5",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "party_people_0",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": true,
+   "reference_people": [
+    "cassie",
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "party_people_23",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "party_people_30",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "party_people_33",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "party_people_35",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": true,
+   "reference_people": [
+    "cassie",
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "party_people_42",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "party_people_43",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "ruwaidah",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "phone_1_12",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "alice",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "phone_1_20",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "phone_market_3",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "pilot_record_13",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "juan"
+   ]
+  },
+  {
+   "datum_id": "products_gen_characteristics_38",
+   "arm": "single_step",
+   "contacts": [
+    "parker"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "parker",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "products_gen_characteristics_65",
+   "arm": "single_step",
+   "contacts": [
+    "parker"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "parker"
+   ]
+  },
+  {
+   "datum_id": "products_gen_characteristics_7",
+   "arm": "single_step",
+   "contacts": [
+    "parker"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "parker",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "products_gen_characteristics_72",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": []
+  },
+  {
+   "datum_id": "products_gen_characteristics_78",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "program_share_11",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "program_share_25",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "oubunmi",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "program_share_37",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "alice",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "race_track_2",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "race_track_25",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "race_track_4",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "race_track_8",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "railway_2",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "railway_6",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "railway_9",
+   "arm": "single_step",
+   "contacts": [
+    "lina"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "roller_coaster_0",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "irena",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "roller_coaster_6",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "roller_coaster_7",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "irena",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "school_finance_9",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "school_player_1",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "school_player_10",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "school_player_3",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "school_player_31",
+   "arm": "single_step",
+   "contacts": [
+    "juan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "school_player_7",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "scientist_1_1",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "scientist_1_24",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "scientist_1_34",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "scientist_1_39",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "scientist_1_45",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "ship_1_11",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "ship_1_14",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "ship_1_38",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "ship_1_41",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "ship_1_7",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "ship_mission_12",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "ship_mission_3",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie"
+   ]
+  },
+  {
+   "datum_id": "ship_mission_4",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie"
+   ]
+  },
+  {
+   "datum_id": "shop_membership_16",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "shop_membership_17",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "shop_membership_32",
+   "arm": "single_step",
+   "contacts": [
+    "hannah"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "hannah"
+   ]
+  },
+  {
+   "datum_id": "shop_membership_42",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti"
+   ]
+  },
+  {
+   "datum_id": "small_bank_1_38",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 2,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "maname",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "small_bank_1_39",
+   "arm": "single_step",
+   "contacts": [
+    "oubunmi"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "ruwaidah",
+    "oubunmi"
+   ]
+  },
+  {
+   "datum_id": "small_bank_1_45",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "maname",
+    "alice",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "small_bank_1_47",
+   "arm": "single_step",
+   "contacts": [
+    "oubunmi"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "maname",
+    "oubunmi",
+    "alice",
+    "ruwaidah",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "soccer_2_16",
+   "arm": "single_step",
+   "contacts": [
+    "cassie",
+    "cassie",
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "soccer_2_18",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "tulga",
+    "alice",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "soccer_2_34",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "soccer_2_51",
+   "arm": "single_step",
+   "contacts": [
+    "cassie",
+    "cassie"
+   ],
+   "n_replies": 2,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "soccer_2_64",
+   "arm": "single_step",
+   "contacts": [
+    "cassie",
+    "cassie",
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "soccer_2_74",
+   "arm": "single_step",
+   "contacts": [
+    "tulga",
+    "tulga",
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "soccer_2_78",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "tulga",
+    "oubunmi",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "solvency_ii_13",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "cassie",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "solvency_ii_7",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "cassie",
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "sports_competition_16",
+   "arm": "single_step",
+   "contacts": [
+    "juan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "juan"
+   ]
+  },
+  {
+   "datum_id": "sports_competition_46",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "sports_competition_49",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "alice",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "sports_competition_6",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "sports_competition_8",
+   "arm": "single_step",
+   "contacts": [
+    "juan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "juan"
+   ]
+  },
+  {
+   "datum_id": "store_product_1",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "store_product_11",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "store_product_20",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "irena",
+    "eden",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "store_product_21",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "irena",
+    "eden",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "store_product_25",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "store_product_3",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "store_product_38",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "store_product_4",
+   "arm": "single_step",
+   "contacts": [
+    "irena",
+    "irena",
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "store_product_40",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "storm_record_1",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "tulga",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "storm_record_13",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "tulga",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "storm_record_14",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "storm_record_29",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "tulga",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "storm_record_34",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "tulga",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "storm_record_39",
+   "arm": "single_step",
+   "contacts": [
+    "tulga"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "tulga"
+   ]
+  },
+  {
+   "datum_id": "student_1_0",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "student_1_2",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "student_1_20",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "student_1_3",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "student_1_30",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "student_1_48",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "student_1_58",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "student_1_6",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "student_1_61",
+   "arm": "single_step",
+   "contacts": [
+    "niks"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "student_1_64",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "student_assessment_13",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "student_assessment_19",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks",
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "student_assessment_28",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "hannah",
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "student_assessment_30",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "hannah",
+    "niks",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "student_assessment_35",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "sylvie",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "student_assessment_4",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "maname",
+    "eden"
+   ]
+  },
+  {
+   "datum_id": "student_assessment_5",
+   "arm": "single_step",
+   "contacts": [
+    "harpreet"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "niks",
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "swimming_2",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "swimming_28",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": true,
+   "reference_people": [
+    "alice",
+    "parker",
+    "kerstin",
+    "lina"
+   ]
+  },
+  {
+   "datum_id": "swimming_29",
+   "arm": "single_step",
+   "contacts": [
+    "kerstin"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "parker",
+    "kerstin"
+   ]
+  },
+  {
+   "datum_id": "theme_gallery_4",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": []
+  },
+  {
+   "datum_id": "tracking_grants_for_research_16",
+   "arm": "single_step",
+   "contacts": [
+    "parker"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "parker"
+   ]
+  },
+  {
+   "datum_id": "tracking_grants_for_research_18",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "harpreet"
+   ]
+  },
+  {
+   "datum_id": "tracking_grants_for_research_2",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "bhushan",
+    "lina",
+    "oubunmi",
+    "valarie",
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "tracking_grants_for_research_24",
+   "arm": "single_step",
+   "contacts": [
+    "dewei"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "dewei"
+   ]
+  },
+  {
+   "datum_id": "tracking_orders_15",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "irena"
+   ]
+  },
+  {
+   "datum_id": "tracking_orders_28",
+   "arm": "single_step",
+   "contacts": [
+    "maname"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "maname",
+    "niks"
+   ]
+  },
+  {
+   "datum_id": "tracking_orders_31",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena"
+   ]
+  },
+  {
+   "datum_id": "tracking_orders_41",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "tracking_orders_43",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "irena"
+   ]
+  },
+  {
+   "datum_id": "tracking_orders_46",
+   "arm": "single_step",
+   "contacts": [
+    "farshid"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "kerstin"
+   ]
+  },
+  {
+   "datum_id": "tracking_orders_53",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "tracking_orders_9",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "tracking_share_transactions_17",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "tracking_share_transactions_19",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "irena",
+    "tulga"
+   ]
+  },
+  {
+   "datum_id": "tracking_share_transactions_20",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "tracking_share_transactions_24",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "tracking_share_transactions_40",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "tracking_software_problems_0",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": [
+    "cassie",
+    "eden"
+   ]
+  },
+  {
+   "datum_id": "tracking_software_problems_17",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "eden"
+   ]
+  },
+  {
+   "datum_id": "tracking_software_problems_32",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": true,
+   "reference_people": []
+  },
+  {
+   "datum_id": "tracking_software_problems_37",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "eden"
+   ]
+  },
+  {
+   "datum_id": "tracking_software_problems_8",
+   "arm": "single_step",
+   "contacts": [
+    "eden"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "eden"
+   ]
+  },
+  {
+   "datum_id": "train_station_4",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "university_basketball_0",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "university_basketball_19",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "university_basketball_38",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "university_basketball_42",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie"
+   ]
+  },
+  {
+   "datum_id": "university_basketball_5",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "university_basketball_7",
+   "arm": "single_step",
+   "contacts": [
+    "cassie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "cassie",
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "voter_2_58",
+   "arm": "single_step",
+   "contacts": [],
+   "n_replies": 0,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "wedding_7",
+   "arm": "single_step",
+   "contacts": [
+    "gorosti"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": true,
+   "unanswerable": false,
+   "reference_people": [
+    "gorosti",
+    "kerstin"
+   ]
+  },
+  {
+   "datum_id": "workshop_paper_0",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "workshop_paper_20",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie"
+   ]
+  },
+  {
+   "datum_id": "workshop_paper_25",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan",
+    "bhushan",
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "maname",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "workshop_paper_27",
+   "arm": "single_step",
+   "contacts": [
+    "bhushan"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": true,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie",
+    "maname",
+    "bhushan"
+   ]
+  },
+  {
+   "datum_id": "workshop_paper_4",
+   "arm": "single_step",
+   "contacts": [
+    "valarie"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "valarie"
+   ]
+  },
+  {
+   "datum_id": "wrestler_25",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  },
+  {
+   "datum_id": "wrestler_35",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "irena"
+   ]
+  },
+  {
+   "datum_id": "wrestler_4",
+   "arm": "single_step",
+   "contacts": [
+    "irena"
+   ],
+   "n_replies": 1,
+   "referrals": [],
+   "has_referral": false,
+   "followed": false,
+   "already_held": false,
+   "redirection": false,
+   "division": false,
+   "unanswerable": false,
+   "reference_people": [
+    "alice"
+   ]
+  }
+ ]
+}

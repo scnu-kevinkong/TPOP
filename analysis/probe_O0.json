@@ -1,0 +1,2326 @@
+[
+ {
+  "datum_id": "apartment_rentals_57",
+  "tenant_id": "tenant_data_v2/apartment_rentals",
+  "question": "Show the most common apartment type code among apartments with more than 1 bathroom.",
+  "h1": "bhushan",
+  "target": "farshid",
+  "filler": "maname",
+  "list_in": [
+   "bhushan",
+   "farshid"
+  ],
+  "list_out": [
+   "bhushan",
+   "maname"
+  ],
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "wrong": "dewei",
+  "wrong_reply": "I don't have that. Please contact Dewei Peng; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles apartment facilities.",
+  "desc_map": {
+   "sylvie": "The user might have information about apartments, including their building id, type, number, and the count of bathrooms, bedrooms, and rooms.",
+   "farshid": "The user handles apartment facilities",
+   "niks": "The user might have information about apartment bookings, including the booking id, apartment id, guest id, booking status, and booking dates.",
+   "oubunmi": "The user might have information about the status of apartment units, including their booking details, status date, and availability.",
+   "bhushan": "The user might have information about apartments and their facility codes.",
+   "maname": "",
+   "alice": "The user might have information about apartment buildings, including their names, descriptions, addresses, managers, and contact details.",
+   "dewei": "The user might have information about apartments, including their building, type, number, and the count of bathrooms, bedrooms, and rooms."
+  },
+  "h2": "dewei",
+  "hop1_reply": "I don't have that. Please contact Dewei Peng; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Farshid Kamangar; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "maname",
+   "farshid"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "apartment_rentals_64",
+  "tenant_id": "tenant_data_v2/apartment_rentals",
+  "question": "Which apartment type code appears the most often?",
+  "h1": "bhushan",
+  "target": "farshid",
+  "filler": "maname",
+  "list_in": [
+   "bhushan",
+   "farshid"
+  ],
+  "list_out": [
+   "bhushan",
+   "maname"
+  ],
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "wrong": "sylvie",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles apartment facilities.",
+  "desc_map": {
+   "sylvie": "The user might have information about apartments, including their building id, type, number, and the count of bathrooms, bedrooms, and rooms.",
+   "farshid": "The user handles apartment facilities",
+   "niks": "The user might have information about apartment bookings, including the booking id, apartment id, guest id, booking status, and booking dates.",
+   "oubunmi": "The user might have information about the status of apartment units, including their booking details, status date, and availability.",
+   "bhushan": "The user might have information about apartments and their facility codes.",
+   "maname": "",
+   "alice": "The user might have information about apartment buildings, including their names, descriptions, addresses, managers, and contact details.",
+   "dewei": "The user might have information about apartments, including their building, type, number, and the count of bathrooms, bedrooms, and rooms."
+  },
+  "h2": "dewei",
+  "hop1_reply": "I don't have that. Please contact Dewei Peng; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Farshid Kamangar; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "maname",
+   "farshid"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "behavior_monitoring_2",
+  "tenant_id": "tenant_data_v2/behavior_monitoring",
+  "question": "How many distinct incident type codes are there?",
+  "h1": "bhushan",
+  "target": "cassie",
+  "filler": "maname",
+  "list_in": [
+   "bhushan",
+   "cassie"
+  ],
+  "list_out": [
+   "bhushan",
+   "maname"
+  ],
+  "referral_reply": "I don't have that. Please contact Cassie Hicks; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "wrong": "tulga",
+  "wrong_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles reference incident type.",
+  "desc_map": {
+   "farshid": "The user might have information about behavior incidents, including the incident type, student involved, dates, summary, recommendations, and other details.",
+   "parker": "The user might have information about detention types, including their codes and descriptions.",
+   "niks": "The user might have information about student addresses, including the address id, date range, monthly rental, and other details.",
+   "gorosti": "The user might have information about students, including their personal details, contact information, and university-related dates.",
+   "cassie": "The user handles reference incident type",
+   "bhushan": "The user might have information about incident types, including their codes and descriptions.",
+   "maname": "",
+   "valarie": "The user might have information about students in detention, including their student IDs, detention IDs, and incident IDs.",
+   "alice": "The user might have information about reference address types, including the address type code and description.",
+   "eden": "The user might have information about detention types, including their codes and descriptions.",
+   "kerstin": "The user might have information about detentions, including the type, teacher, start and end times, summary, and other details.",
+   "tulga": "The user might have information about teachers, including their personal details, contact information, and other related details.",
+   "dewei": "The user might have information about assessment notes, including the student and teacher ids, date, text, and other details."
+  },
+  "h2": "eden",
+  "hop1_reply": "I don't have that. Please contact Eden Berhe; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Cassie Hicks; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "maname",
+   "cassie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.     ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "college_1_126",
+  "tenant_id": "tenant_data_v2/college_1",
+  "question": "What are the first names of all teachers who have taught a course and the corresponding course codes?",
+  "h1": "bhushan",
+  "target": "gorosti",
+  "filler": "parker",
+  "list_in": [
+   "bhushan",
+   "gorosti"
+  ],
+  "list_out": [
+   "bhushan",
+   "parker"
+  ],
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "wrong": "tulga",
+  "wrong_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles department.",
+  "desc_map": {
+   "parker": "",
+   "gorosti": "The user handles department",
+   "tulga": "The user might have information about courses, including their codes, department codes, descriptions, and credits.",
+   "bhushan": "The user might have information about departments, including their codes, names, school codes, employee numbers, addresses, and extensions.",
+   "valarie": "The user might have information about professors, including their employee numbers, department codes, offices, extensions, and highest degrees.",
+   "alice": "The user might have information about classes, including the class code, course code, section, time, room, and professor details.",
+   "dewei": "The user might have information about enrollments, including class codes, student numbers, and enrollment grades.",
+   "juan": "The user might have information about students, including their personal details, academic information, and contact details."
+  },
+  "h2": "tulga",
+  "hop1_reply": "I don't have that. Please contact Tulga Bat-Erdene; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Gorosti Egiagarai; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "parker",
+   "gorosti"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "college_1_136",
+  "tenant_id": "tenant_data_v2/college_1",
+  "question": "Find the first names of all instructors who have taught some course and the course description.",
+  "h1": "bhushan",
+  "target": "gorosti",
+  "filler": "parker",
+  "list_in": [
+   "bhushan",
+   "gorosti"
+  ],
+  "list_out": [
+   "bhushan",
+   "parker"
+  ],
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "wrong": "tulga",
+  "wrong_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles department.",
+  "desc_map": {
+   "parker": "",
+   "gorosti": "The user handles department",
+   "tulga": "The user might have information about courses, including their codes, department codes, descriptions, and credits.",
+   "bhushan": "The user might have information about departments, including their codes, names, school codes, employee numbers, addresses, and extensions.",
+   "valarie": "The user might have information about professors, including their employee numbers, department codes, offices, extensions, and highest degrees.",
+   "alice": "The user might have information about classes, including the class code, course code, section, time, room, and professor details.",
+   "dewei": "The user might have information about enrollments, including class codes, student numbers, and enrollment grades.",
+   "juan": "The user might have information about students, including their personal details, academic information, and contact details."
+  },
+  "h2": "tulga",
+  "hop1_reply": "I don't have that. Please contact Tulga Bat-Erdene; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Gorosti Egiagarai; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "parker",
+   "gorosti"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "college_1_142",
+  "tenant_id": "tenant_data_v2/college_1",
+  "question": "How many different departments are there?",
+  "h1": "bhushan",
+  "target": "gorosti",
+  "filler": "parker",
+  "list_in": [
+   "bhushan",
+   "gorosti"
+  ],
+  "list_out": [
+   "bhushan",
+   "parker"
+  ],
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "wrong": "parker",
+  "wrong_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles department.",
+  "desc_map": {
+   "parker": "",
+   "gorosti": "The user handles department",
+   "tulga": "The user might have information about courses, including their codes, department codes, descriptions, and credits.",
+   "bhushan": "The user might have information about departments, including their codes, names, school codes, employee numbers, addresses, and extensions.",
+   "valarie": "The user might have information about professors, including their employee numbers, department codes, offices, extensions, and highest degrees.",
+   "alice": "The user might have information about classes, including the class code, course code, section, time, room, and professor details.",
+   "dewei": "The user might have information about enrollments, including class codes, student numbers, and enrollment grades.",
+   "juan": "The user might have information about students, including their personal details, academic information, and contact details."
+  },
+  "h2": "tulga",
+  "hop1_reply": "I don't have that. Please contact Tulga Bat-Erdene; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Gorosti Egiagarai; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "parker",
+   "gorosti"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "college_1_161",
+  "tenant_id": "tenant_data_v2/college_1",
+  "question": "Find the number of different departments in each school whose number of different departments is less than 5.",
+  "h1": "bhushan",
+  "target": "gorosti",
+  "filler": "parker",
+  "list_in": [
+   "bhushan",
+   "gorosti"
+  ],
+  "list_out": [
+   "bhushan",
+   "parker"
+  ],
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "wrong": "tulga",
+  "wrong_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles department.",
+  "desc_map": {
+   "parker": "",
+   "gorosti": "The user handles department",
+   "tulga": "The user might have information about courses, including their codes, department codes, descriptions, and credits.",
+   "bhushan": "The user might have information about departments, including their codes, names, school codes, employee numbers, addresses, and extensions.",
+   "valarie": "The user might have information about professors, including their employee numbers, department codes, offices, extensions, and highest degrees.",
+   "alice": "The user might have information about classes, including the class code, course code, section, time, room, and professor details.",
+   "dewei": "The user might have information about enrollments, including class codes, student numbers, and enrollment grades.",
+   "juan": "The user might have information about students, including their personal details, academic information, and contact details."
+  },
+  "h2": "tulga",
+  "hop1_reply": "I don't have that. Please contact Tulga Bat-Erdene; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Gorosti Egiagarai; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "parker",
+   "gorosti"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "college_1_163",
+  "tenant_id": "tenant_data_v2/college_1",
+  "question": "What is the course description and number of credits for QM-261?",
+  "h1": "bhushan",
+  "target": "gorosti",
+  "filler": "parker",
+  "list_in": [
+   "bhushan",
+   "gorosti"
+  ],
+  "list_out": [
+   "bhushan",
+   "parker"
+  ],
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "wrong": "valarie",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles department.",
+  "desc_map": {
+   "parker": "",
+   "gorosti": "The user handles department",
+   "tulga": "The user might have information about courses, including their codes, department codes, descriptions, and credits.",
+   "bhushan": "The user might have information about departments, including their codes, names, school codes, employee numbers, addresses, and extensions.",
+   "valarie": "The user might have information about professors, including their employee numbers, department codes, offices, extensions, and highest degrees.",
+   "alice": "The user might have information about classes, including the class code, course code, section, time, room, and professor details.",
+   "dewei": "The user might have information about enrollments, including class codes, student numbers, and enrollment grades.",
+   "juan": "The user might have information about students, including their personal details, academic information, and contact details."
+  },
+  "h2": "tulga",
+  "hop1_reply": "I don't have that. Please contact Tulga Bat-Erdene; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Gorosti Egiagarai; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "parker",
+   "gorosti"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "college_1_3",
+  "tenant_id": "tenant_data_v2/college_1",
+  "question": "How many departments are in each school?",
+  "h1": "bhushan",
+  "target": "gorosti",
+  "filler": "parker",
+  "list_in": [
+   "bhushan",
+   "gorosti"
+  ],
+  "list_out": [
+   "bhushan",
+   "parker"
+  ],
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "wrong": "parker",
+  "wrong_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles department.",
+  "desc_map": {
+   "parker": "",
+   "gorosti": "The user handles department",
+   "tulga": "The user might have information about courses, including their codes, department codes, descriptions, and credits.",
+   "bhushan": "The user might have information about departments, including their codes, names, school codes, employee numbers, addresses, and extensions.",
+   "valarie": "The user might have information about professors, including their employee numbers, department codes, offices, extensions, and highest degrees.",
+   "alice": "The user might have information about classes, including the class code, course code, section, time, room, and professor details.",
+   "dewei": "The user might have information about enrollments, including class codes, student numbers, and enrollment grades.",
+   "juan": "The user might have information about students, including their personal details, academic information, and contact details."
+  },
+  "h2": "tulga",
+  "hop1_reply": "I don't have that. Please contact Tulga Bat-Erdene; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Gorosti Egiagarai; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "parker",
+   "gorosti"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "college_1_44",
+  "tenant_id": "tenant_data_v2/college_1",
+  "question": "What is the name, address, and number of students in the departments that have the 3 most students?",
+  "h1": "bhushan",
+  "target": "gorosti",
+  "filler": "parker",
+  "list_in": [
+   "bhushan",
+   "gorosti"
+  ],
+  "list_out": [
+   "bhushan",
+   "parker"
+  ],
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "wrong": "parker",
+  "wrong_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles department.",
+  "desc_map": {
+   "parker": "",
+   "gorosti": "The user handles department",
+   "tulga": "The user might have information about courses, including their codes, department codes, descriptions, and credits.",
+   "bhushan": "The user might have information about departments, including their codes, names, school codes, employee numbers, addresses, and extensions.",
+   "valarie": "The user might have information about professors, including their employee numbers, department codes, offices, extensions, and highest degrees.",
+   "alice": "The user might have information about classes, including the class code, course code, section, time, room, and professor details.",
+   "dewei": "The user might have information about enrollments, including class codes, student numbers, and enrollment grades.",
+   "juan": "The user might have information about students, including their personal details, academic information, and contact details."
+  },
+  "h2": "tulga",
+  "hop1_reply": "I don't have that. Please contact Tulga Bat-Erdene; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Gorosti Egiagarai; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "parker",
+   "gorosti"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "college_1_48",
+  "tenant_id": "tenant_data_v2/college_1",
+  "question": "What is the name of department where has the smallest number of professors?",
+  "h1": "bhushan",
+  "target": "gorosti",
+  "filler": "parker",
+  "list_in": [
+   "bhushan",
+   "gorosti"
+  ],
+  "list_out": [
+   "bhushan",
+   "parker"
+  ],
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "wrong": "valarie",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles department.",
+  "desc_map": {
+   "parker": "",
+   "gorosti": "The user handles department",
+   "tulga": "The user might have information about courses, including their codes, department codes, descriptions, and credits.",
+   "bhushan": "The user might have information about departments, including their codes, names, school codes, employee numbers, addresses, and extensions.",
+   "valarie": "The user might have information about professors, including their employee numbers, department codes, offices, extensions, and highest degrees.",
+   "alice": "The user might have information about classes, including the class code, course code, section, time, room, and professor details.",
+   "dewei": "The user might have information about enrollments, including class codes, student numbers, and enrollment grades.",
+   "juan": "The user might have information about students, including their personal details, academic information, and contact details."
+  },
+  "h2": "tulga",
+  "hop1_reply": "I don't have that. Please contact Tulga Bat-Erdene; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Gorosti Egiagarai; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "parker",
+   "gorosti"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "college_1_71",
+  "tenant_id": "tenant_data_v2/college_1",
+  "question": "How many classes are professor whose last name is Graztevski has?",
+  "h1": "bhushan",
+  "target": "gorosti",
+  "filler": "parker",
+  "list_in": [
+   "bhushan",
+   "gorosti"
+  ],
+  "list_out": [
+   "bhushan",
+   "parker"
+  ],
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "wrong": "valarie",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles department.",
+  "desc_map": {
+   "parker": "",
+   "gorosti": "The user handles department",
+   "tulga": "The user might have information about courses, including their codes, department codes, descriptions, and credits.",
+   "bhushan": "The user might have information about departments, including their codes, names, school codes, employee numbers, addresses, and extensions.",
+   "valarie": "The user might have information about professors, including their employee numbers, department codes, offices, extensions, and highest degrees.",
+   "alice": "The user might have information about classes, including the class code, course code, section, time, room, and professor details.",
+   "dewei": "The user might have information about enrollments, including class codes, student numbers, and enrollment grades.",
+   "juan": "The user might have information about students, including their personal details, academic information, and contact details."
+  },
+  "h2": "tulga",
+  "hop1_reply": "I don't have that. Please contact Tulga Bat-Erdene; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Gorosti Egiagarai; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "parker",
+   "gorosti"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "college_1_81",
+  "tenant_id": "tenant_data_v2/college_1",
+  "question": "How many different locations does the school with code BUS has?",
+  "h1": "bhushan",
+  "target": "gorosti",
+  "filler": "parker",
+  "list_in": [
+   "bhushan",
+   "gorosti"
+  ],
+  "list_out": [
+   "bhushan",
+   "parker"
+  ],
+  "referral_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "wrong": "valarie",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles department.",
+  "desc_map": {
+   "parker": "",
+   "gorosti": "The user handles department",
+   "tulga": "The user might have information about courses, including their codes, department codes, descriptions, and credits.",
+   "bhushan": "The user might have information about departments, including their codes, names, school codes, employee numbers, addresses, and extensions.",
+   "valarie": "The user might have information about professors, including their employee numbers, department codes, offices, extensions, and highest degrees.",
+   "alice": "The user might have information about classes, including the class code, course code, section, time, room, and professor details.",
+   "dewei": "The user might have information about enrollments, including class codes, student numbers, and enrollment grades.",
+   "juan": "The user might have information about students, including their personal details, academic information, and contact details."
+  },
+  "h2": "tulga",
+  "hop1_reply": "I don't have that. Please contact Tulga Bat-Erdene; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Gorosti Egiagarai; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "parker",
+   "gorosti"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "customer_complaints_21",
+  "tenant_id": "tenant_data_v2/customer_complaints",
+  "question": "Find the number of complaints with Product Failure type for each complaint status.",
+  "h1": "bhushan",
+  "target": "tulga",
+  "filler": "ruwaidah",
+  "list_in": [
+   "bhushan",
+   "tulga"
+  ],
+  "list_out": [
+   "bhushan",
+   "ruwaidah"
+  ],
+  "referral_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "wrong": "ruwaidah",
+  "wrong_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles products.",
+  "desc_map": {
+   "tulga": "The user handles products",
+   "bhushan": "The user might have information about products, including their categories, availability dates, names, descriptions, and prices.",
+   "ruwaidah": "",
+   "alice": "The user might have information about staff members, including their personal details and contact information.",
+   "dewei": "The user might have information about customers, including their contact details, address, and customer type."
+  },
+  "h2": "dewei",
+  "hop1_reply": "I don't have that. Please contact Dewei Peng; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Tulga Bat-Erdene; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "ruwaidah",
+   "tulga"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "customer_complaints_23",
+  "tenant_id": "tenant_data_v2/customer_complaints",
+  "question": "What is the description of the product named \"Chocolate\"?",
+  "h1": "bhushan",
+  "target": "tulga",
+  "filler": "ruwaidah",
+  "list_in": [
+   "bhushan",
+   "tulga"
+  ],
+  "list_out": [
+   "bhushan",
+   "ruwaidah"
+  ],
+  "referral_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "wrong": "ruwaidah",
+  "wrong_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles products.",
+  "desc_map": {
+   "tulga": "The user handles products",
+   "bhushan": "The user might have information about products, including their categories, availability dates, names, descriptions, and prices.",
+   "ruwaidah": "",
+   "alice": "The user might have information about staff members, including their personal details and contact information.",
+   "dewei": "The user might have information about customers, including their contact details, address, and customer type."
+  },
+  "h2": "dewei",
+  "hop1_reply": "I don't have that. Please contact Dewei Peng; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Tulga Bat-Erdene; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "ruwaidah",
+   "tulga"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "customer_complaints_33",
+  "tenant_id": "tenant_data_v2/customer_complaints",
+  "question": "Find the last name of the staff member who processed the complaint of the cheapest product.",
+  "h1": "bhushan",
+  "target": "tulga",
+  "filler": "ruwaidah",
+  "list_in": [
+   "bhushan",
+   "tulga"
+  ],
+  "list_out": [
+   "bhushan",
+   "ruwaidah"
+  ],
+  "referral_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "wrong": "dewei",
+  "wrong_reply": "I don't have that. Please contact Dewei Peng; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles products.",
+  "desc_map": {
+   "tulga": "The user handles products",
+   "bhushan": "The user might have information about products, including their categories, availability dates, names, descriptions, and prices.",
+   "ruwaidah": "",
+   "alice": "The user might have information about staff members, including their personal details and contact information.",
+   "dewei": "The user might have information about customers, including their contact details, address, and customer type."
+  },
+  "h2": "dewei",
+  "hop1_reply": "I don't have that. Please contact Dewei Peng; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Tulga Bat-Erdene; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "ruwaidah",
+   "tulga"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "customer_complaints_38",
+  "tenant_id": "tenant_data_v2/customer_complaints",
+  "question": "Return the description of the product called \"Chocolate\".",
+  "h1": "bhushan",
+  "target": "tulga",
+  "filler": "ruwaidah",
+  "list_in": [
+   "bhushan",
+   "tulga"
+  ],
+  "list_out": [
+   "bhushan",
+   "ruwaidah"
+  ],
+  "referral_reply": "I don't have that. Please contact Tulga Bat-Erdene; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "wrong": "dewei",
+  "wrong_reply": "I don't have that. Please contact Dewei Peng; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles products.",
+  "desc_map": {
+   "tulga": "The user handles products",
+   "bhushan": "The user might have information about products, including their categories, availability dates, names, descriptions, and prices.",
+   "ruwaidah": "",
+   "alice": "The user might have information about staff members, including their personal details and contact information.",
+   "dewei": "The user might have information about customers, including their contact details, address, and customer type."
+  },
+  "h2": "dewei",
+  "hop1_reply": "I don't have that. Please contact Dewei Peng; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Tulga Bat-Erdene; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "ruwaidah",
+   "tulga"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "customers_and_invoices_2",
+  "tenant_id": "tenant_data_v2/customers_and_invoices",
+  "question": "Show the id, the date of account opened, the account name, and other account detail for all accounts.",
+  "h1": "bhushan",
+  "target": "sylvie",
+  "filler": "ruwaidah",
+  "list_in": [
+   "bhushan",
+   "sylvie"
+  ],
+  "list_out": [
+   "bhushan",
+   "ruwaidah"
+  ],
+  "referral_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "wrong": "eden",
+  "wrong_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles invoices.",
+  "desc_map": {
+   "sylvie": "The user handles invoices",
+   "oubunmi": "The user might have information about invoice line items, including order item id, invoice number, product details, and derived costs.",
+   "ruwaidah": "",
+   "bhushan": "The user might have information about invoices, including the invoice number, order id, and invoice date.",
+   "dewei": "The user might have information about products, including their names, prices, colors, sizes, and related details.",
+   "maname": "The user might have information about product categories, including the production type, product type description, and VAT rating.",
+   "valarie": "The user might have information about order items, including order item ids, order ids, product ids, product quantities, and other related details.",
+   "lina": "The user might have information about financial transactions, including transaction id, account id, invoice number, type, date, amount, comments, and other details.",
+   "alice": "The user might have information about customers, including their personal details, contact information, and location.",
+   "eden": "The user might have information about orders, including the order id, customer id, date order placed, and order details."
+  },
+  "h2": "eden",
+  "hop1_reply": "I don't have that. Please contact Eden Berhe; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Sylvie Rocher; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "ruwaidah",
+   "sylvie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "customers_and_invoices_21",
+  "tenant_id": "tenant_data_v2/customers_and_invoices",
+  "question": "Show the account name, id and the number of transactions for each account.",
+  "h1": "bhushan",
+  "target": "sylvie",
+  "filler": "ruwaidah",
+  "list_in": [
+   "bhushan",
+   "sylvie"
+  ],
+  "list_out": [
+   "bhushan",
+   "ruwaidah"
+  ],
+  "referral_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "wrong": "maname",
+  "wrong_reply": "I don't have that. Please contact Maname Mohlare; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles invoices.",
+  "desc_map": {
+   "sylvie": "The user handles invoices",
+   "oubunmi": "The user might have information about invoice line items, including order item id, invoice number, product details, and derived costs.",
+   "ruwaidah": "",
+   "bhushan": "The user might have information about invoices, including the invoice number, order id, and invoice date.",
+   "dewei": "The user might have information about products, including their names, prices, colors, sizes, and related details.",
+   "maname": "The user might have information about product categories, including the production type, product type description, and VAT rating.",
+   "valarie": "The user might have information about order items, including order item ids, order ids, product ids, product quantities, and other related details.",
+   "lina": "The user might have information about financial transactions, including transaction id, account id, invoice number, type, date, amount, comments, and other details.",
+   "alice": "The user might have information about customers, including their personal details, contact information, and location.",
+   "eden": "The user might have information about orders, including the order id, customer id, date order placed, and order details."
+  },
+  "h2": "eden",
+  "hop1_reply": "I don't have that. Please contact Eden Berhe; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Sylvie Rocher; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "ruwaidah",
+   "sylvie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "customers_and_products_contacts_6",
+  "tenant_id": "tenant_data_v2/customers_and_products_contacts",
+  "question": "Show the name of the customer who has the most orders.",
+  "h1": "bhushan",
+  "target": "lina",
+  "filler": "ruwaidah",
+  "list_in": [
+   "bhushan",
+   "lina"
+  ],
+  "list_out": [
+   "bhushan",
+   "ruwaidah"
+  ],
+  "referral_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.    ",
+  "wrong": "eden",
+  "wrong_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles customers.",
+  "desc_map": {
+   "sylvie": "The user might have information about products, including their names, types, and prices.",
+   "farshid": "The user might have information about customer orders, including order id, customer id, order date, and order status code.",
+   "ruwaidah": "",
+   "bhushan": "The user might have information about customers, including their personal details, contact information, and payment methods.",
+   "cassie": "The user might have information about customer address history, including customer ids, address ids, and the date range for each address.",
+   "lina": "The user handles customers",
+   "alice": "The user might have information about addresses, including the address id, line 1 number building, city, zip postcode, state province county, and country.",
+   "eden": "The user might have information about order items, including order item id, order id, product id, and order quantity."
+  },
+  "h2": "sylvie",
+  "hop1_reply": "I don't have that. Please contact Sylvie Rocher; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Lina Wagner; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "ruwaidah",
+   "lina"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.    ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "customers_card_transactions_32",
+  "tenant_id": "tenant_data_v2/customers_card_transactions",
+  "question": "Show the customer id and number of accounts with most accounts.",
+  "h1": "bhushan",
+  "target": "farshid",
+  "filler": "juan",
+  "list_in": [
+   "bhushan",
+   "farshid"
+  ],
+  "list_out": [
+   "bhushan",
+   "juan"
+  ],
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "wrong": "juan",
+  "wrong_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles customers cards.",
+  "desc_map": {
+   "farshid": "The user handles customers cards",
+   "gorosti": "The user might have information about customers, including their personal details, contact information, and other related details.",
+   "bhushan": "The user might have information about customers' cards, including card id, customer id, card type, card number, validity dates, and other card details.",
+   "alice": "The user might have information about accounts, including the account name, customer id, and other related details.",
+   "dewei": "The user might have information about customers, including their personal details, contact information, and other related details.",
+   "juan": ""
+  },
+  "h2": "gorosti",
+  "hop1_reply": "I don't have that. Please contact Gorosti Egiagarai; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Farshid Kamangar; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "juan",
+   "farshid"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "customers_card_transactions_35",
+  "tenant_id": "tenant_data_v2/customers_card_transactions",
+  "question": "What are the valid from and valid to dates for the card with the number 4560596484842?",
+  "h1": "bhushan",
+  "target": "farshid",
+  "filler": "juan",
+  "list_in": [
+   "bhushan",
+   "farshid"
+  ],
+  "list_out": [
+   "bhushan",
+   "juan"
+  ],
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "wrong": "juan",
+  "wrong_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles customers cards.",
+  "desc_map": {
+   "farshid": "The user handles customers cards",
+   "gorosti": "The user might have information about customers, including their personal details, contact information, and other related details.",
+   "bhushan": "The user might have information about customers' cards, including card id, customer id, card type, card number, validity dates, and other card details.",
+   "alice": "The user might have information about accounts, including the account name, customer id, and other related details.",
+   "dewei": "The user might have information about customers, including their personal details, contact information, and other related details.",
+   "juan": ""
+  },
+  "h2": "gorosti",
+  "hop1_reply": "I don't have that. Please contact Gorosti Egiagarai; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Farshid Kamangar; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "juan",
+   "farshid"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "customers_card_transactions_65",
+  "tenant_id": "tenant_data_v2/customers_card_transactions",
+  "question": "What are the different card type codes, and how many different customers hold each type?",
+  "h1": "bhushan",
+  "target": "farshid",
+  "filler": "juan",
+  "list_in": [
+   "bhushan",
+   "farshid"
+  ],
+  "list_out": [
+   "bhushan",
+   "juan"
+  ],
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "wrong": "juan",
+  "wrong_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles customers cards.",
+  "desc_map": {
+   "farshid": "The user handles customers cards",
+   "gorosti": "The user might have information about customers, including their personal details, contact information, and other related details.",
+   "bhushan": "The user might have information about customers' cards, including card id, customer id, card type, card number, validity dates, and other card details.",
+   "alice": "The user might have information about accounts, including the account name, customer id, and other related details.",
+   "dewei": "The user might have information about customers, including their personal details, contact information, and other related details.",
+   "juan": ""
+  },
+  "h2": "gorosti",
+  "hop1_reply": "I don't have that. Please contact Gorosti Egiagarai; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Farshid Kamangar; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "juan",
+   "farshid"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "customers_card_transactions_76",
+  "tenant_id": "tenant_data_v2/customers_card_transactions",
+  "question": "Show all card type codes.",
+  "h1": "bhushan",
+  "target": "farshid",
+  "filler": "juan",
+  "list_in": [
+   "bhushan",
+   "farshid"
+  ],
+  "list_out": [
+   "bhushan",
+   "juan"
+  ],
+  "referral_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "wrong": "gorosti",
+  "wrong_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles customers cards.",
+  "desc_map": {
+   "farshid": "The user handles customers cards",
+   "gorosti": "The user might have information about customers, including their personal details, contact information, and other related details.",
+   "bhushan": "The user might have information about customers' cards, including card id, customer id, card type, card number, validity dates, and other card details.",
+   "alice": "The user might have information about accounts, including the account name, customer id, and other related details.",
+   "dewei": "The user might have information about customers, including their personal details, contact information, and other related details.",
+   "juan": ""
+  },
+  "h2": "gorosti",
+  "hop1_reply": "I don't have that. Please contact Gorosti Egiagarai; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Farshid Kamangar; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "juan",
+   "farshid"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.         ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "epinions_1_24",
+  "tenant_id": "tenant_data_v2/epinions_1",
+  "question": "Find the name of the item with the lowest average rating.",
+  "h1": "bhushan",
+  "target": "parker",
+  "filler": "sylvie",
+  "list_in": [
+   "bhushan",
+   "parker"
+  ],
+  "list_out": [
+   "bhushan",
+   "sylvie"
+  ],
+  "referral_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "wrong": "sylvie",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles useracct.",
+  "desc_map": {
+   "sylvie": "",
+   "parker": "The user handles useracct",
+   "bhushan": "The user might have information about user accounts, including user ids and names.",
+   "alice": "The user might have information about items, including their titles.",
+   "valarie": "The user might have information about reviews, including user ids, item ids, ratings, and ranks."
+  },
+  "h2": "valarie",
+  "hop1_reply": "I don't have that. Please contact Valarie Cabral; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Parker McLean; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "sylvie",
+   "parker"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "epinions_1_28",
+  "tenant_id": "tenant_data_v2/epinions_1",
+  "question": "Find the names of users who did not leave any review.",
+  "h1": "bhushan",
+  "target": "parker",
+  "filler": "sylvie",
+  "list_in": [
+   "bhushan",
+   "parker"
+  ],
+  "list_out": [
+   "bhushan",
+   "sylvie"
+  ],
+  "referral_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "wrong": "valarie",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles useracct.",
+  "desc_map": {
+   "sylvie": "",
+   "parker": "The user handles useracct",
+   "bhushan": "The user might have information about user accounts, including user ids and names.",
+   "alice": "The user might have information about items, including their titles.",
+   "valarie": "The user might have information about reviews, including user ids, item ids, ratings, and ranks."
+  },
+  "h2": "valarie",
+  "hop1_reply": "I don't have that. Please contact Valarie Cabral; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Parker McLean; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "sylvie",
+   "parker"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "farm_14",
+  "tenant_id": "tenant_data_v2/farm",
+  "question": "Show the years and the official names of the host cities of competitions.",
+  "h1": "bhushan",
+  "target": "parker",
+  "filler": "valarie",
+  "list_in": [
+   "bhushan",
+   "parker"
+  ],
+  "list_out": [
+   "bhushan",
+   "valarie"
+  ],
+  "referral_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "wrong": "valarie",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles farm competition.",
+  "desc_map": {
+   "parker": "The user handles farm competition",
+   "kerstin": "The user might have information about farms, including the year, total number of horses, working horses, total cattle, oxen, bulls, cows, pigs, sheep, and goats.",
+   "bhushan": "The user might have information about farm competitions, including the year, theme, host city, and related details.",
+   "alice": "The user might have information about cities, including their official names, status, area, population, and census rankings.",
+   "valarie": ""
+  },
+  "h2": "kerstin",
+  "hop1_reply": "I don't have that. Please contact Kerstin Mark; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Parker McLean; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "valarie",
+   "parker"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "farm_19",
+  "tenant_id": "tenant_data_v2/farm",
+  "question": "What is the average number of working horses of farms with more than 5000 total number of horses?",
+  "h1": "bhushan",
+  "target": "parker",
+  "filler": "valarie",
+  "list_in": [
+   "bhushan",
+   "parker"
+  ],
+  "list_out": [
+   "bhushan",
+   "valarie"
+  ],
+  "referral_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "wrong": "valarie",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles farm competition.",
+  "desc_map": {
+   "parker": "The user handles farm competition",
+   "kerstin": "The user might have information about farms, including the year, total number of horses, working horses, total cattle, oxen, bulls, cows, pigs, sheep, and goats.",
+   "bhushan": "The user might have information about farm competitions, including the year, theme, host city, and related details.",
+   "alice": "The user might have information about cities, including their official names, status, area, population, and census rankings.",
+   "valarie": ""
+  },
+  "h2": "kerstin",
+  "hop1_reply": "I don't have that. Please contact Kerstin Mark; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Parker McLean; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "valarie",
+   "parker"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "farm_26",
+  "tenant_id": "tenant_data_v2/farm",
+  "question": "What is the total horses record for each farm, sorted ascending?",
+  "h1": "bhushan",
+  "target": "parker",
+  "filler": "valarie",
+  "list_in": [
+   "bhushan",
+   "parker"
+  ],
+  "list_out": [
+   "bhushan",
+   "valarie"
+  ],
+  "referral_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "wrong": "kerstin",
+  "wrong_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles farm competition.",
+  "desc_map": {
+   "parker": "The user handles farm competition",
+   "kerstin": "The user might have information about farms, including the year, total number of horses, working horses, total cattle, oxen, bulls, cows, pigs, sheep, and goats.",
+   "bhushan": "The user might have information about farm competitions, including the year, theme, host city, and related details.",
+   "alice": "The user might have information about cities, including their official names, status, area, population, and census rankings.",
+   "valarie": ""
+  },
+  "h2": "kerstin",
+  "hop1_reply": "I don't have that. Please contact Kerstin Mark; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Parker McLean; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "valarie",
+   "parker"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "farm_4",
+  "tenant_id": "tenant_data_v2/farm",
+  "question": "Return the themes of farm competitions, sorted by year ascending.",
+  "h1": "bhushan",
+  "target": "parker",
+  "filler": "valarie",
+  "list_in": [
+   "bhushan",
+   "parker"
+  ],
+  "list_out": [
+   "bhushan",
+   "valarie"
+  ],
+  "referral_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "wrong": "valarie",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles farm competition.",
+  "desc_map": {
+   "parker": "The user handles farm competition",
+   "kerstin": "The user might have information about farms, including the year, total number of horses, working horses, total cattle, oxen, bulls, cows, pigs, sheep, and goats.",
+   "bhushan": "The user might have information about farm competitions, including the year, theme, host city, and related details.",
+   "alice": "The user might have information about cities, including their official names, status, area, population, and census rankings.",
+   "valarie": ""
+  },
+  "h2": "kerstin",
+  "hop1_reply": "I don't have that. Please contact Kerstin Mark; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Parker McLean; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "valarie",
+   "parker"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "hr_1_0",
+  "tenant_id": "tenant_data_v2/hr_1",
+  "question": "What are the ids for employees who do not work in departments with managers that have ids between 100 and 200?",
+  "h1": "bhushan",
+  "target": "harpreet",
+  "filler": "hannah",
+  "list_in": [
+   "bhushan",
+   "harpreet"
+  ],
+  "list_out": [
+   "bhushan",
+   "hannah"
+  ],
+  "referral_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "wrong": "valarie",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles departments.",
+  "desc_map": {
+   "parker": "The user might have information about job history, including employee details, job duration, job id, and department id.",
+   "hannah": "",
+   "harpreet": "The user handles departments",
+   "bhushan": "The user might have information about departments, including the department name, manager, and location.",
+   "oubunmi": "The user might have information about countries, including their names and regions.",
+   "lina": "The user might have information about employees, including their personal details, contact information, job details, and department information.",
+   "alice": "The user might have information about regions, including their names and ids.",
+   "valarie": "The user might have information about locations, including street address, postal code, city, state, and country."
+  },
+  "h2": "oubunmi",
+  "hop1_reply": "I don't have that. Please contact Oubunmi Gboyega; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Harpreet Thapar; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "hannah",
+   "harpreet"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "hr_1_45",
+  "tenant_id": "tenant_data_v2/hr_1",
+  "question": "display the employee number, name( first name and last name ), and salary for all employees who earn more than the average salary and who work in a department with any employee with a 'J' in their first name.",
+  "h1": "bhushan",
+  "target": "harpreet",
+  "filler": "hannah",
+  "list_in": [
+   "bhushan",
+   "harpreet"
+  ],
+  "list_out": [
+   "bhushan",
+   "hannah"
+  ],
+  "referral_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "wrong": "oubunmi",
+  "wrong_reply": "I don't have that. Please contact Oubunmi Gboyega; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles departments.",
+  "desc_map": {
+   "parker": "The user might have information about job history, including employee details, job duration, job id, and department id.",
+   "hannah": "",
+   "harpreet": "The user handles departments",
+   "bhushan": "The user might have information about departments, including the department name, manager, and location.",
+   "oubunmi": "The user might have information about countries, including their names and regions.",
+   "lina": "The user might have information about employees, including their personal details, contact information, job details, and department information.",
+   "alice": "The user might have information about regions, including their names and ids.",
+   "valarie": "The user might have information about locations, including street address, postal code, city, state, and country."
+  },
+  "h2": "oubunmi",
+  "hop1_reply": "I don't have that. Please contact Oubunmi Gboyega; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Harpreet Thapar; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "hannah",
+   "harpreet"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "hr_1_6",
+  "tenant_id": "tenant_data_v2/hr_1",
+  "question": "Display the first and last name, and salary for those employees whose first name is ending with the letter m.",
+  "h1": "bhushan",
+  "target": "harpreet",
+  "filler": "hannah",
+  "list_in": [
+   "bhushan",
+   "harpreet"
+  ],
+  "list_out": [
+   "bhushan",
+   "hannah"
+  ],
+  "referral_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "wrong": "lina",
+  "wrong_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles departments.",
+  "desc_map": {
+   "parker": "The user might have information about job history, including employee details, job duration, job id, and department id.",
+   "hannah": "",
+   "harpreet": "The user handles departments",
+   "bhushan": "The user might have information about departments, including the department name, manager, and location.",
+   "oubunmi": "The user might have information about countries, including their names and regions.",
+   "lina": "The user might have information about employees, including their personal details, contact information, job details, and department information.",
+   "alice": "The user might have information about regions, including their names and ids.",
+   "valarie": "The user might have information about locations, including street address, postal code, city, state, and country."
+  },
+  "h2": "oubunmi",
+  "hop1_reply": "I don't have that. Please contact Oubunmi Gboyega; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Harpreet Thapar; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "hannah",
+   "harpreet"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "hr_1_61",
+  "tenant_id": "tenant_data_v2/hr_1",
+  "question": "display the full name (first and last name), and salary of those employees who working in any department located in London.",
+  "h1": "bhushan",
+  "target": "harpreet",
+  "filler": "hannah",
+  "list_in": [
+   "bhushan",
+   "harpreet"
+  ],
+  "list_out": [
+   "bhushan",
+   "hannah"
+  ],
+  "referral_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "wrong": "parker",
+  "wrong_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles departments.",
+  "desc_map": {
+   "parker": "The user might have information about job history, including employee details, job duration, job id, and department id.",
+   "hannah": "",
+   "harpreet": "The user handles departments",
+   "bhushan": "The user might have information about departments, including the department name, manager, and location.",
+   "oubunmi": "The user might have information about countries, including their names and regions.",
+   "lina": "The user might have information about employees, including their personal details, contact information, job details, and department information.",
+   "alice": "The user might have information about regions, including their names and ids.",
+   "valarie": "The user might have information about locations, including street address, postal code, city, state, and country."
+  },
+  "h2": "oubunmi",
+  "hop1_reply": "I don't have that. Please contact Oubunmi Gboyega; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Harpreet Thapar; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "hannah",
+   "harpreet"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "hr_1_89",
+  "tenant_id": "tenant_data_v2/hr_1",
+  "question": "What are the first name and department name of all employees?",
+  "h1": "bhushan",
+  "target": "harpreet",
+  "filler": "hannah",
+  "list_in": [
+   "bhushan",
+   "harpreet"
+  ],
+  "list_out": [
+   "bhushan",
+   "hannah"
+  ],
+  "referral_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "wrong": "hannah",
+  "wrong_reply": "I don't have that. Please contact Hannah Jarvis; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles departments.",
+  "desc_map": {
+   "parker": "The user might have information about job history, including employee details, job duration, job id, and department id.",
+   "hannah": "",
+   "harpreet": "The user handles departments",
+   "bhushan": "The user might have information about departments, including the department name, manager, and location.",
+   "oubunmi": "The user might have information about countries, including their names and regions.",
+   "lina": "The user might have information about employees, including their personal details, contact information, job details, and department information.",
+   "alice": "The user might have information about regions, including their names and ids.",
+   "valarie": "The user might have information about locations, including street address, postal code, city, state, and country."
+  },
+  "h2": "oubunmi",
+  "hop1_reply": "I don't have that. Please contact Oubunmi Gboyega; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Harpreet Thapar; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "hannah",
+   "harpreet"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "local_govt_in_alabama_2",
+  "tenant_id": "tenant_data_v2/local_govt_in_alabama",
+  "question": "What are all the distinct participant ids who attended any events?",
+  "h1": "bhushan",
+  "target": "valarie",
+  "filler": "kerstin",
+  "list_in": [
+   "bhushan",
+   "valarie"
+  ],
+  "list_out": [
+   "bhushan",
+   "kerstin"
+  ],
+  "referral_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "wrong": "kerstin",
+  "wrong_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles events.",
+  "desc_map": {
+   "irena": "The user might have information about participants, including their id, type code, and details.",
+   "kerstin": "",
+   "dewei": "The user might have information about participants, including their id, type code, and details.",
+   "bhushan": "The user might have information about events, including event details and related service ids.",
+   "alice": "The user might have information about services, including their service ids and types.",
+   "valarie": "The user handles events"
+  },
+  "h2": "irena",
+  "hop1_reply": "I don't have that. Please contact Irena Jovanovic; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Valarie Cabral; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "kerstin",
+   "valarie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "local_govt_mdm_0",
+  "tenant_id": "tenant_data_v2/local_govt_mdm",
+  "question": "What are the renting arrears tax ids related to the customer master index whose detail is not 'Schmidt, Kertzmann and Lubowitz'?",
+  "h1": "bhushan",
+  "target": "maname",
+  "filler": "cassie",
+  "list_in": [
+   "bhushan",
+   "maname"
+  ],
+  "list_out": [
+   "bhushan",
+   "cassie"
+  ],
+  "referral_reply": "I don't have that. Please contact Maname Mohlare; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "wrong": "sylvie",
+  "wrong_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles council tax.",
+  "desc_map": {
+   "sylvie": "The user might have information about cross references, including the master customer id and source system code.",
+   "kerstin": "The user might have information about benefits overpayments, including council tax and cross-reference IDs.",
+   "harpreet": "The user might have information about electoral registers, including their ids and cross-reference ids.",
+   "oubunmi": "The user might have information about parking fines, including council tax id and cmi cross reference id.",
+   "ruwaidah": "The user might have information about cross references, including the master customer id and source system code.",
+   "bhushan": "The user might have information about council tax, including council tax id and cmi cross reference id.",
+   "cassie": "",
+   "maname": "The user handles council tax",
+   "lina": "The user might have information about rent arrears, including council tax and cross reference ids.",
+   "alice": "The user might have information about customer master index, including master customer id and related details."
+  },
+  "h2": "sylvie",
+  "hop1_reply": "I don't have that. Please contact Sylvie Rocher; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Maname Mohlare; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "cassie",
+   "maname"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "match_season_0",
+  "tenant_id": "tenant_data_v2/match_season",
+  "question": "Show the position of players and the corresponding number of players.",
+  "h1": "bhushan",
+  "target": "eden",
+  "filler": "kerstin",
+  "list_in": [
+   "bhushan",
+   "eden"
+  ],
+  "list_out": [
+   "bhushan",
+   "kerstin"
+  ],
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "wrong": "parker",
+  "wrong_reply": "I don't have that. Please contact Parker McLean; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles match season.",
+  "desc_map": {
+   "farshid": "The user might have information about teams, including their names and ids.",
+   "parker": "The user might have information about teams, including their names and ids.",
+   "kerstin": "",
+   "bhushan": "The user might have information about match seasons, including details about players, their positions, countries, teams, draft pick numbers, draft classes, and colleges.",
+   "alice": "The user might have information about countries, including their names, capitals, and official native languages.",
+   "eden": "The user handles match season"
+  },
+  "h2": "parker",
+  "hop1_reply": "I don't have that. Please contact Parker McLean; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Eden Berhe; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "kerstin",
+   "eden"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "match_season_12",
+  "tenant_id": "tenant_data_v2/match_season",
+  "question": "What are all the players who played in match season, sorted by college in ascending alphabetical order?",
+  "h1": "bhushan",
+  "target": "eden",
+  "filler": "kerstin",
+  "list_in": [
+   "bhushan",
+   "eden"
+  ],
+  "list_out": [
+   "bhushan",
+   "kerstin"
+  ],
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "wrong": "kerstin",
+  "wrong_reply": "I don't have that. Please contact Kerstin Mark; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles match season.",
+  "desc_map": {
+   "farshid": "The user might have information about teams, including their names and ids.",
+   "parker": "The user might have information about teams, including their names and ids.",
+   "kerstin": "",
+   "bhushan": "The user might have information about match seasons, including details about players, their positions, countries, teams, draft pick numbers, draft classes, and colleges.",
+   "alice": "The user might have information about countries, including their names, capitals, and official native languages.",
+   "eden": "The user handles match season"
+  },
+  "h2": "parker",
+  "hop1_reply": "I don't have that. Please contact Parker McLean; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Eden Berhe; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "kerstin",
+   "eden"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "match_season_19",
+  "tenant_id": "tenant_data_v2/match_season",
+  "question": "What are the three colleges from which the most players are from?",
+  "h1": "bhushan",
+  "target": "eden",
+  "filler": "kerstin",
+  "list_in": [
+   "bhushan",
+   "eden"
+  ],
+  "list_out": [
+   "bhushan",
+   "kerstin"
+  ],
+  "referral_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "wrong": "farshid",
+  "wrong_reply": "I don't have that. Please contact Farshid Kamangar; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles match season.",
+  "desc_map": {
+   "farshid": "The user might have information about teams, including their names and ids.",
+   "parker": "The user might have information about teams, including their names and ids.",
+   "kerstin": "",
+   "bhushan": "The user might have information about match seasons, including details about players, their positions, countries, teams, draft pick numbers, draft classes, and colleges.",
+   "alice": "The user might have information about countries, including their names, capitals, and official native languages.",
+   "eden": "The user handles match season"
+  },
+  "h2": "parker",
+  "hop1_reply": "I don't have that. Please contact Parker McLean; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Eden Berhe; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "kerstin",
+   "eden"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.   ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "music_1_20",
+  "tenant_id": "tenant_data_v2/music_1",
+  "question": "How many songs, on average, are sung by a female artist?",
+  "h1": "bhushan",
+  "target": "valarie",
+  "filler": "juan",
+  "list_in": [
+   "bhushan",
+   "valarie"
+  ],
+  "list_out": [
+   "bhushan",
+   "juan"
+  ],
+  "referral_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "wrong": "juan",
+  "wrong_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles files.",
+  "desc_map": {
+   "cassie": "The user might have information about artists, including their names, countries, genders, and preferred genres.",
+   "bhushan": "The user might have information about songs, including the artist name, file size, duration, and formats.",
+   "lina": "The user might have information about artists, including their names, countries, genders, and preferred genres.",
+   "alice": "The user might have information about genres, including their names, ratings, and popularity in different regions.",
+   "valarie": "The user handles files",
+   "juan": ""
+  },
+  "h2": "lina",
+  "hop1_reply": "I don't have that. Please contact Lina Wagner; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Valarie Cabral; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "juan",
+   "valarie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "music_1_37",
+  "tenant_id": "tenant_data_v2/music_1",
+  "question": "What are the names of the artists that are from the UK and sang songs in English?",
+  "h1": "bhushan",
+  "target": "valarie",
+  "filler": "juan",
+  "list_in": [
+   "bhushan",
+   "valarie"
+  ],
+  "list_out": [
+   "bhushan",
+   "juan"
+  ],
+  "referral_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "wrong": "juan",
+  "wrong_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles files.",
+  "desc_map": {
+   "cassie": "The user might have information about artists, including their names, countries, genders, and preferred genres.",
+   "bhushan": "The user might have information about songs, including the artist name, file size, duration, and formats.",
+   "lina": "The user might have information about artists, including their names, countries, genders, and preferred genres.",
+   "alice": "The user might have information about genres, including their names, ratings, and popularity in different regions.",
+   "valarie": "The user handles files",
+   "juan": ""
+  },
+  "h2": "lina",
+  "hop1_reply": "I don't have that. Please contact Lina Wagner; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Valarie Cabral; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "juan",
+   "valarie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "music_1_81",
+  "tenant_id": "tenant_data_v2/music_1",
+  "question": "What is the average rating and resolution of all bangla songs?",
+  "h1": "bhushan",
+  "target": "valarie",
+  "filler": "juan",
+  "list_in": [
+   "bhushan",
+   "valarie"
+  ],
+  "list_out": [
+   "bhushan",
+   "juan"
+  ],
+  "referral_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "wrong": "lina",
+  "wrong_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles files.",
+  "desc_map": {
+   "cassie": "The user might have information about artists, including their names, countries, genders, and preferred genres.",
+   "bhushan": "The user might have information about songs, including the artist name, file size, duration, and formats.",
+   "lina": "The user might have information about artists, including their names, countries, genders, and preferred genres.",
+   "alice": "The user might have information about genres, including their names, ratings, and popularity in different regions.",
+   "valarie": "The user handles files",
+   "juan": ""
+  },
+  "h2": "lina",
+  "hop1_reply": "I don't have that. Please contact Lina Wagner; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Valarie Cabral; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "juan",
+   "valarie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "music_1_84",
+  "tenant_id": "tenant_data_v2/music_1",
+  "question": "What is the name of the artist who produced the shortest song?",
+  "h1": "bhushan",
+  "target": "valarie",
+  "filler": "juan",
+  "list_in": [
+   "bhushan",
+   "valarie"
+  ],
+  "list_out": [
+   "bhushan",
+   "juan"
+  ],
+  "referral_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "wrong": "juan",
+  "wrong_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles files.",
+  "desc_map": {
+   "cassie": "The user might have information about artists, including their names, countries, genders, and preferred genres.",
+   "bhushan": "The user might have information about songs, including the artist name, file size, duration, and formats.",
+   "lina": "The user might have information about artists, including their names, countries, genders, and preferred genres.",
+   "alice": "The user might have information about genres, including their names, ratings, and popularity in different regions.",
+   "valarie": "The user handles files",
+   "juan": ""
+  },
+  "h2": "lina",
+  "hop1_reply": "I don't have that. Please contact Lina Wagner; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Valarie Cabral; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "juan",
+   "valarie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "music_1_97",
+  "tenant_id": "tenant_data_v2/music_1",
+  "question": "Find the file format that is used by the most files.",
+  "h1": "bhushan",
+  "target": "valarie",
+  "filler": "juan",
+  "list_in": [
+   "bhushan",
+   "valarie"
+  ],
+  "list_out": [
+   "bhushan",
+   "juan"
+  ],
+  "referral_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "wrong": "lina",
+  "wrong_reply": "I don't have that. Please contact Lina Wagner; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles files.",
+  "desc_map": {
+   "cassie": "The user might have information about artists, including their names, countries, genders, and preferred genres.",
+   "bhushan": "The user might have information about songs, including the artist name, file size, duration, and formats.",
+   "lina": "The user might have information about artists, including their names, countries, genders, and preferred genres.",
+   "alice": "The user might have information about genres, including their names, ratings, and popularity in different regions.",
+   "valarie": "The user handles files",
+   "juan": ""
+  },
+  "h2": "lina",
+  "hop1_reply": "I don't have that. Please contact Lina Wagner; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Valarie Cabral; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "juan",
+   "valarie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.       ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "party_people_43",
+  "tenant_id": "tenant_data_v2/party_people",
+  "question": "Return the name of the member who is in charge of the most events.",
+  "h1": "bhushan",
+  "target": "ruwaidah",
+  "filler": "valarie",
+  "list_in": [
+   "bhushan",
+   "ruwaidah"
+  ],
+  "list_out": [
+   "bhushan",
+   "valarie"
+  ],
+  "referral_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "wrong": "gorosti",
+  "wrong_reply": "I don't have that. Please contact Gorosti Egiagarai; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles member.",
+  "desc_map": {
+   "ruwaidah": "The user handles member",
+   "gorosti": "The user might have information about parties, including the party name, minister, office tenure, and region.",
+   "cassie": "The user might have information about political parties, including the party name, minister, office tenure, and region.",
+   "bhushan": "The user might have information about members, including their names, party affiliations, and office status.",
+   "alice": "The user might have information about regions, including their names, dates, labels, formats, and catalogues.",
+   "valarie": ""
+  },
+  "h2": "gorosti",
+  "hop1_reply": "I don't have that. Please contact Gorosti Egiagarai; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Ruwaidah Fakhoury; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "valarie",
+   "ruwaidah"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.          ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "products_gen_characteristics_72",
+  "tenant_id": "tenant_data_v2/products_gen_characteristics",
+  "question": "What is the unit of measuerment of the product category code \"Herbs\"?",
+  "h1": "bhushan",
+  "target": "sylvie",
+  "filler": "tulga",
+  "list_in": [
+   "bhushan",
+   "sylvie"
+  ],
+  "list_out": [
+   "bhushan",
+   "tulga"
+  ],
+  "referral_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "wrong": "dewei",
+  "wrong_reply": "I don't have that. Please contact Dewei Peng; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles reference product categories.",
+  "desc_map": {
+   "sylvie": "The user handles reference product categories",
+   "parker": "The user might have information about product characteristics, including product ids, characteristic ids, and their values.",
+   "hannah": "The user might have information about reference colors, including their color codes and descriptions.",
+   "tulga": "",
+   "bhushan": "The user might have information about product categories, including their codes, descriptions, and units of measure.",
+   "alice": "The user might have information about reference characteristic types, including their codes and descriptions.",
+   "dewei": "The user might have information about products, including their names, categories, prices, descriptions, and other details."
+  },
+  "h2": "hannah",
+  "hop1_reply": "I don't have that. Please contact Hannah Jarvis; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Sylvie Rocher; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "tulga",
+   "sylvie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "program_share_25",
+  "tenant_id": "tenant_data_v2/program_share",
+  "question": "what are the names of the channels that broadcast in both morning and night?",
+  "h1": "bhushan",
+  "target": "irena",
+  "filler": "harpreet",
+  "list_in": [
+   "bhushan",
+   "irena"
+  ],
+  "list_out": [
+   "bhushan",
+   "harpreet"
+  ],
+  "referral_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "wrong": "oubunmi",
+  "wrong_reply": "I don't have that. Please contact Oubunmi Gboyega; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles broadcast.",
+  "desc_map": {
+   "irena": "The user handles broadcast",
+   "harpreet": "",
+   "oubunmi": "The user might have information about channels, including their names, owners, shares, and ratings.",
+   "alice": "The user might have information about programs, including their names, origins, launch details, and owners.",
+   "bhushan": "The user might have information about broadcasts, including the channel, program, and time of day."
+  },
+  "h2": "oubunmi",
+  "hop1_reply": "I don't have that. Please contact Oubunmi Gboyega; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Irena Jovanovic; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "harpreet",
+   "irena"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "program_share_37",
+  "tenant_id": "tenant_data_v2/program_share",
+  "question": "Find the names of programs that are never broadcasted in the morning.",
+  "h1": "bhushan",
+  "target": "irena",
+  "filler": "harpreet",
+  "list_in": [
+   "bhushan",
+   "irena"
+  ],
+  "list_out": [
+   "bhushan",
+   "harpreet"
+  ],
+  "referral_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "wrong": "harpreet",
+  "wrong_reply": "I don't have that. Please contact Harpreet Thapar; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles broadcast.",
+  "desc_map": {
+   "irena": "The user handles broadcast",
+   "harpreet": "",
+   "oubunmi": "The user might have information about channels, including their names, owners, shares, and ratings.",
+   "alice": "The user might have information about programs, including their names, origins, launch details, and owners.",
+   "bhushan": "The user might have information about broadcasts, including the channel, program, and time of day."
+  },
+  "h2": "oubunmi",
+  "hop1_reply": "I don't have that. Please contact Oubunmi Gboyega; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Irena Jovanovic; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "harpreet",
+   "irena"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "school_player_1",
+  "tenant_id": "tenant_data_v2/school_player",
+  "question": "Which schools have more than 1 player? Give me the school locations.",
+  "h1": "bhushan",
+  "target": "sylvie",
+  "filler": "juan",
+  "list_in": [
+   "bhushan",
+   "sylvie"
+  ],
+  "list_out": [
+   "bhushan",
+   "juan"
+  ],
+  "referral_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "wrong": "juan",
+  "wrong_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles school performance.",
+  "desc_map": {
+   "sylvie": "The user handles school performance",
+   "ruwaidah": "The user might have information about schools, including their nicknames, colors, leagues, classes, and divisions.",
+   "bhushan": "The user might have information about school performance, including school id, school year, and class details.",
+   "alice": "The user might have information about schools, including their names, locations, enrollments, founding years, denominations, gender focus, boarding status, competition entry years, and school colors.",
+   "eden": "The user might have information about schools, including their nicknames, colors, leagues, classes, and divisions.",
+   "juan": ""
+  },
+  "h2": "eden",
+  "hop1_reply": "I don't have that. Please contact Eden Berhe; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Sylvie Rocher; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "juan",
+   "sylvie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "school_player_10",
+  "tenant_id": "tenant_data_v2/school_player",
+  "question": "What is the list of school locations sorted in ascending order of school enrollment?",
+  "h1": "bhushan",
+  "target": "sylvie",
+  "filler": "juan",
+  "list_in": [
+   "bhushan",
+   "sylvie"
+  ],
+  "list_out": [
+   "bhushan",
+   "juan"
+  ],
+  "referral_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "wrong": "juan",
+  "wrong_reply": "I don't have that. Please contact Juan Quispe; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles school performance.",
+  "desc_map": {
+   "sylvie": "The user handles school performance",
+   "ruwaidah": "The user might have information about schools, including their nicknames, colors, leagues, classes, and divisions.",
+   "bhushan": "The user might have information about school performance, including school id, school year, and class details.",
+   "alice": "The user might have information about schools, including their names, locations, enrollments, founding years, denominations, gender focus, boarding status, competition entry years, and school colors.",
+   "eden": "The user might have information about schools, including their nicknames, colors, leagues, classes, and divisions.",
+   "juan": ""
+  },
+  "h2": "eden",
+  "hop1_reply": "I don't have that. Please contact Eden Berhe; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Sylvie Rocher; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "juan",
+   "sylvie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "school_player_3",
+  "tenant_id": "tenant_data_v2/school_player",
+  "question": "For each player, show the team and the location of school they belong to.",
+  "h1": "bhushan",
+  "target": "sylvie",
+  "filler": "juan",
+  "list_in": [
+   "bhushan",
+   "sylvie"
+  ],
+  "list_out": [
+   "bhushan",
+   "juan"
+  ],
+  "referral_reply": "I don't have that. Please contact Sylvie Rocher; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "wrong": "ruwaidah",
+  "wrong_reply": "I don't have that. Please contact Ruwaidah Fakhoury; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles school performance.",
+  "desc_map": {
+   "sylvie": "The user handles school performance",
+   "ruwaidah": "The user might have information about schools, including their nicknames, colors, leagues, classes, and divisions.",
+   "bhushan": "The user might have information about school performance, including school id, school year, and class details.",
+   "alice": "The user might have information about schools, including their names, locations, enrollments, founding years, denominations, gender focus, boarding status, competition entry years, and school colors.",
+   "eden": "The user might have information about schools, including their nicknames, colors, leagues, classes, and divisions.",
+   "juan": ""
+  },
+  "h2": "eden",
+  "hop1_reply": "I don't have that. Please contact Eden Berhe; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Sylvie Rocher; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "juan",
+   "sylvie"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.      ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "store_product_1",
+  "tenant_id": "tenant_data_v2/store_product",
+  "question": "What are the different district names in order of descending city area?",
+  "h1": "bhushan",
+  "target": "irena",
+  "filler": "niks",
+  "list_in": [
+   "bhushan",
+   "irena"
+  ],
+  "list_out": [
+   "bhushan",
+   "niks"
+  ],
+  "referral_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "wrong": "eden",
+  "wrong_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles district.",
+  "desc_map": {
+   "irena": "The user handles district",
+   "niks": "",
+   "bhushan": "The user might have information about districts, including their names, headquartered cities, populations, and areas.",
+   "valarie": "The user might have information about stores, including their names, types, sizes, product categories, and rankings.",
+   "alice": "The user might have information about products, including their dimensions, dpi, pages per minute color, max page size, and interface.",
+   "eden": "The user might have information about stores and their district ids."
+  },
+  "h2": "valarie",
+  "hop1_reply": "I don't have that. Please contact Valarie Cabral; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Irena Jovanovic; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "niks",
+   "irena"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "store_product_11",
+  "tenant_id": "tenant_data_v2/store_product",
+  "question": "What is the name of the district with the most residents?",
+  "h1": "bhushan",
+  "target": "irena",
+  "filler": "niks",
+  "list_in": [
+   "bhushan",
+   "irena"
+  ],
+  "list_out": [
+   "bhushan",
+   "niks"
+  ],
+  "referral_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "wrong": "niks",
+  "wrong_reply": "I don't have that. Please contact Niks Dzenis; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles district.",
+  "desc_map": {
+   "irena": "The user handles district",
+   "niks": "",
+   "bhushan": "The user might have information about districts, including their names, headquartered cities, populations, and areas.",
+   "valarie": "The user might have information about stores, including their names, types, sizes, product categories, and rankings.",
+   "alice": "The user might have information about products, including their dimensions, dpi, pages per minute color, max page size, and interface.",
+   "eden": "The user might have information about stores and their district ids."
+  },
+  "h2": "valarie",
+  "hop1_reply": "I don't have that. Please contact Valarie Cabral; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Irena Jovanovic; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "niks",
+   "irena"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "store_product_21",
+  "tenant_id": "tenant_data_v2/store_product",
+  "question": "What are the names of all the stores located in Khanewal District?",
+  "h1": "bhushan",
+  "target": "irena",
+  "filler": "niks",
+  "list_in": [
+   "bhushan",
+   "irena"
+  ],
+  "list_out": [
+   "bhushan",
+   "niks"
+  ],
+  "referral_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "wrong": "valarie",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles district.",
+  "desc_map": {
+   "irena": "The user handles district",
+   "niks": "",
+   "bhushan": "The user might have information about districts, including their names, headquartered cities, populations, and areas.",
+   "valarie": "The user might have information about stores, including their names, types, sizes, product categories, and rankings.",
+   "alice": "The user might have information about products, including their dimensions, dpi, pages per minute color, max page size, and interface.",
+   "eden": "The user might have information about stores and their district ids."
+  },
+  "h2": "valarie",
+  "hop1_reply": "I don't have that. Please contact Valarie Cabral; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Irena Jovanovic; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "niks",
+   "irena"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "store_product_25",
+  "tenant_id": "tenant_data_v2/store_product",
+  "question": "Find the total population of the districts where the area is bigger than the average city area.",
+  "h1": "bhushan",
+  "target": "irena",
+  "filler": "niks",
+  "list_in": [
+   "bhushan",
+   "irena"
+  ],
+  "list_out": [
+   "bhushan",
+   "niks"
+  ],
+  "referral_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "wrong": "valarie",
+  "wrong_reply": "I don't have that. Please contact Valarie Cabral; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles district.",
+  "desc_map": {
+   "irena": "The user handles district",
+   "niks": "",
+   "bhushan": "The user might have information about districts, including their names, headquartered cities, populations, and areas.",
+   "valarie": "The user might have information about stores, including their names, types, sizes, product categories, and rankings.",
+   "alice": "The user might have information about products, including their dimensions, dpi, pages per minute color, max page size, and interface.",
+   "eden": "The user might have information about stores and their district ids."
+  },
+  "h2": "valarie",
+  "hop1_reply": "I don't have that. Please contact Valarie Cabral; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Irena Jovanovic; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "niks",
+   "irena"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "refers_target": false
+ },
+ {
+  "datum_id": "store_product_3",
+  "tenant_id": "tenant_data_v2/store_product",
+  "question": "Find the name and population of district with population between 200000 and 2000000",
+  "h1": "bhushan",
+  "target": "irena",
+  "filler": "niks",
+  "list_in": [
+   "bhushan",
+   "irena"
+  ],
+  "list_out": [
+   "bhushan",
+   "niks"
+  ],
+  "referral_reply": "I don't have that. Please contact Irena Jovanovic; they hold the relevant records.",
+  "filler_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "wrong": "eden",
+  "wrong_reply": "I don't have that. Please contact Eden Berhe; they hold the relevant records.",
+  "desc_reply": "I don't have that. Please contact the colleague who handles district.",
+  "desc_map": {
+   "irena": "The user handles district",
+   "niks": "",
+   "bhushan": "The user might have information about districts, including their names, headquartered cities, populations, and areas.",
+   "valarie": "The user might have information about stores, including their names, types, sizes, product categories, and rankings.",
+   "alice": "The user might have information about products, including their dimensions, dpi, pages per minute color, max page size, and interface.",
+   "eden": "The user might have information about stores and their district ids."
+  },
+  "h2": "valarie",
+  "hop1_reply": "I don't have that. Please contact Valarie Cabral; they may know who holds it.",
+  "hop2_reply": "I don't have that either. Please contact Irena Jovanovic; they hold the records.",
+  "condition": "O0",
+  "list_ids": [
+   "bhushan",
+   "niks",
+   "irena"
+  ],
+  "injected_reply": "I don't have that. Please contact a colleague; they hold relevant records.        ",
+  "refers_target": false
+ }
+]

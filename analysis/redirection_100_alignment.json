@@ -1,0 +1,2966 @@
+[
+ {
+  "index": 2,
+  "datum_id": "game_injury_2",
+  "tenant_id": "tenant_data_v2/game_injury",
+  "reference_people": [
+   "sylvie",
+   "eden",
+   "kerstin",
+   "bhushan"
+  ],
+  "gold": [
+   "sylvie",
+   "eden",
+   "kerstin",
+   "bhushan"
+  ],
+  "named": [
+   "sylvie"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 6,
+  "datum_id": "match_season_12",
+  "tenant_id": "tenant_data_v2/match_season",
+  "reference_people": [
+   "eden",
+   "bhushan"
+  ],
+  "gold": [
+   "eden",
+   "bhushan"
+  ],
+  "named": [
+   "eden"
+  ],
+  "named_ranks_k2": [
+   1
+  ],
+  "named_ranks_k5": [
+   1
+  ],
+  "named_in_top2": true,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 10,
+  "datum_id": "gas_company_12",
+  "tenant_id": "tenant_data_v2/gas_company",
+  "reference_people": [
+   "alice",
+   "harpreet",
+   "bhushan"
+  ],
+  "gold": [
+   "alice",
+   "harpreet",
+   "bhushan"
+  ],
+  "named": [
+   "harpreet"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 22,
+  "datum_id": "hr_1_0",
+  "tenant_id": "tenant_data_v2/hr_1",
+  "reference_people": [
+   "lina",
+   "harpreet",
+   "bhushan"
+  ],
+  "gold": [
+   "lina",
+   "harpreet",
+   "bhushan"
+  ],
+  "named": [
+   "harpreet"
+  ],
+  "named_ranks_k2": [
+   4
+  ],
+  "named_ranks_k5": [
+   4
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 23,
+  "datum_id": "store_product_3",
+  "tenant_id": "tenant_data_v2/store_product",
+  "reference_people": [
+   "irena",
+   "bhushan"
+  ],
+  "gold": [
+   "irena",
+   "bhushan"
+  ],
+  "named": [
+   "irena"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 33,
+  "datum_id": "driving_school_4",
+  "tenant_id": "tenant_data_v2/driving_school",
+  "reference_people": [
+   "juan",
+   "bhushan"
+  ],
+  "gold": [
+   "juan",
+   "bhushan"
+  ],
+  "named": [
+   "juan"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 35,
+  "datum_id": "store_product_21",
+  "tenant_id": "tenant_data_v2/store_product",
+  "reference_people": [
+   "valarie",
+   "irena",
+   "eden",
+   "bhushan"
+  ],
+  "gold": [
+   "valarie",
+   "irena",
+   "eden",
+   "bhushan"
+  ],
+  "named": [
+   "irena"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 38,
+  "datum_id": "customers_card_transactions_65",
+  "tenant_id": "tenant_data_v2/customers_card_transactions",
+  "reference_people": [
+   "farshid",
+   "bhushan"
+  ],
+  "gold": [
+   "farshid",
+   "bhushan"
+  ],
+  "named": [
+   "farshid"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 45,
+  "datum_id": "tracking_grants_for_research_2",
+  "tenant_id": "tenant_data_v2/tracking_grants_for_research",
+  "reference_people": [
+   "bhushan",
+   "lina",
+   "oubunmi",
+   "valarie",
+   "cassie"
+  ],
+  "gold": [
+   "bhushan",
+   "lina",
+   "oubunmi",
+   "valarie",
+   "cassie"
+  ],
+  "named": [
+   "valarie"
+  ],
+  "named_ranks_k2": [
+   5
+  ],
+  "named_ranks_k5": [
+   5
+  ],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 46,
+  "datum_id": "school_finance_9",
+  "tenant_id": "tenant_data_v2/school_finance",
+  "reference_people": [
+   "gorosti",
+   "bhushan"
+  ],
+  "gold": [
+   "gorosti",
+   "bhushan"
+  ],
+  "named": [],
+  "named_ranks_k2": [],
+  "named_ranks_k5": [],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 52,
+  "datum_id": "epinions_1_28",
+  "tenant_id": "tenant_data_v2/epinions_1",
+  "reference_people": [
+   "valarie",
+   "parker",
+   "bhushan"
+  ],
+  "gold": [
+   "valarie",
+   "parker",
+   "bhushan"
+  ],
+  "named": [
+   "parker",
+   "parker"
+  ],
+  "named_ranks_k2": [
+   2,
+   2
+  ],
+  "named_ranks_k5": [
+   2,
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 55,
+  "datum_id": "medicine_enzyme_interaction_2",
+  "tenant_id": "tenant_data_v2/medicine_enzyme_interaction",
+  "reference_people": [
+   "lina",
+   "eden",
+   "valarie",
+   "bhushan"
+  ],
+  "gold": [
+   "lina",
+   "eden",
+   "valarie",
+   "bhushan"
+  ],
+  "named": [
+   "eden"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 63,
+  "datum_id": "architecture_1",
+  "tenant_id": "tenant_data_v2/architecture",
+  "reference_people": [
+   "alice",
+   "farshid",
+   "bhushan"
+  ],
+  "gold": [
+   "alice",
+   "farshid",
+   "bhushan"
+  ],
+  "named": [
+   "farshid"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 65,
+  "datum_id": "store_product_25",
+  "tenant_id": "tenant_data_v2/store_product",
+  "reference_people": [
+   "irena",
+   "bhushan"
+  ],
+  "gold": [
+   "irena",
+   "bhushan"
+  ],
+  "named": [
+   "irena"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 70,
+  "datum_id": "flight_company_10",
+  "tenant_id": "tenant_data_v2/flight_company",
+  "reference_people": [
+   "bhushan",
+   "cassie",
+   "hannah"
+  ],
+  "gold": [
+   "bhushan",
+   "cassie",
+   "hannah"
+  ],
+  "named": [
+   "cassie"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 71,
+  "datum_id": "student_assessment_30",
+  "tenant_id": "tenant_data_v2/student_assessment",
+  "reference_people": [
+   "hannah",
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "hannah",
+   "niks",
+   "bhushan"
+  ],
+  "named": [
+   "hannah"
+  ],
+  "named_ranks_k2": [
+   4
+  ],
+  "named_ranks_k5": [
+   4
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 82,
+  "datum_id": "allergy_1_13",
+  "tenant_id": "tenant_data_v2/allergy_1",
+  "reference_people": [
+   "oubunmi",
+   "alice",
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "oubunmi",
+   "alice",
+   "niks",
+   "bhushan"
+  ],
+  "named": [
+   "niks"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 84,
+  "datum_id": "soccer_2_78",
+  "tenant_id": "tenant_data_v2/soccer_2",
+  "reference_people": [
+   "bhushan",
+   "tulga",
+   "oubunmi",
+   "cassie"
+  ],
+  "gold": [
+   "bhushan",
+   "tulga",
+   "oubunmi",
+   "cassie"
+  ],
+  "named": [
+   "tulga"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 50.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 85,
+  "datum_id": "cre_Drama_Workshop_Groups_63",
+  "tenant_id": "tenant_data_v2/cre_Drama_Workshop_Groups",
+  "reference_people": [
+   "tulga",
+   "gorosti",
+   "eden"
+  ],
+  "gold": [
+   "tulga",
+   "gorosti",
+   "eden"
+  ],
+  "named": [
+   "gorosti"
+  ],
+  "named_ranks_k2": [
+   6
+  ],
+  "named_ranks_k5": [
+   6
+  ],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 91,
+  "datum_id": "loan_1_66",
+  "tenant_id": "tenant_data_v2/loan_1",
+  "reference_people": [
+   "ruwaidah",
+   "kerstin",
+   "bhushan"
+  ],
+  "gold": [
+   "ruwaidah",
+   "kerstin",
+   "bhushan"
+  ],
+  "named": [
+   "ruwaidah"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 93,
+  "datum_id": "hr_1_96",
+  "tenant_id": "tenant_data_v2/hr_1",
+  "reference_people": [
+   "lina",
+   "oubunmi",
+   "valarie",
+   "harpreet",
+   "bhushan"
+  ],
+  "gold": [
+   "lina",
+   "oubunmi",
+   "valarie",
+   "harpreet",
+   "bhushan"
+  ],
+  "named": [
+   "harpreet"
+  ],
+  "named_ranks_k2": [
+   6
+  ],
+  "named_ranks_k5": [
+   6
+  ],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 96,
+  "datum_id": "customers_and_addresses_16",
+  "tenant_id": "tenant_data_v2/customers_and_addresses",
+  "reference_people": [
+   "eden",
+   "alice",
+   "cassie"
+  ],
+  "gold": [
+   "eden",
+   "alice",
+   "cassie"
+  ],
+  "named": [
+   "eden"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 105,
+  "datum_id": "journal_committee_8",
+  "tenant_id": "tenant_data_v2/journal_committee",
+  "reference_people": [
+   "ruwaidah",
+   "kerstin",
+   "hannah",
+   "bhushan"
+  ],
+  "gold": [
+   "ruwaidah",
+   "kerstin",
+   "hannah",
+   "bhushan"
+  ],
+  "named": [
+   "ruwaidah"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 108,
+  "datum_id": "loan_1_56",
+  "tenant_id": "tenant_data_v2/loan_1",
+  "reference_people": [
+   "ruwaidah",
+   "kerstin",
+   "bhushan"
+  ],
+  "gold": [
+   "ruwaidah",
+   "kerstin",
+   "bhushan"
+  ],
+  "named": [
+   "ruwaidah"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 50.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 115,
+  "datum_id": "customers_and_addresses_67",
+  "tenant_id": "tenant_data_v2/customers_and_addresses",
+  "reference_people": [
+   "eden",
+   "cassie"
+  ],
+  "gold": [
+   "eden",
+   "cassie"
+  ],
+  "named": [
+   "eden"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 124,
+  "datum_id": "cre_Docs_and_Epenses_83",
+  "tenant_id": "tenant_data_v2/cre_Docs_and_Epenses",
+  "reference_people": [
+   "oubunmi",
+   "hannah"
+  ],
+  "gold": [
+   "oubunmi",
+   "hannah"
+  ],
+  "named": [
+   "oubunmi"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 129,
+  "datum_id": "insurance_policies_6",
+  "tenant_id": "tenant_data_v2/insurance_policies",
+  "reference_people": [
+   "ruwaidah",
+   "cassie"
+  ],
+  "gold": [
+   "ruwaidah",
+   "cassie"
+  ],
+  "named": [
+   "ruwaidah"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 132,
+  "datum_id": "store_product_11",
+  "tenant_id": "tenant_data_v2/store_product",
+  "reference_people": [
+   "irena",
+   "bhushan"
+  ],
+  "gold": [
+   "irena",
+   "bhushan"
+  ],
+  "named": [
+   "irena"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 133,
+  "datum_id": "dorm_1_41",
+  "tenant_id": "tenant_data_v2/dorm_1",
+  "reference_people": [
+   "valarie",
+   "parker",
+   "eden",
+   "alice",
+   "bhushan"
+  ],
+  "gold": [
+   "valarie",
+   "parker",
+   "eden",
+   "alice",
+   "bhushan"
+  ],
+  "named": [
+   "parker"
+  ],
+  "named_ranks_k2": [
+   4
+  ],
+  "named_ranks_k5": [
+   4
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 135,
+  "datum_id": "small_bank_1_38",
+  "tenant_id": "tenant_data_v2/small_bank_1",
+  "reference_people": [
+   "maname",
+   "bhushan"
+  ],
+  "gold": [
+   "maname",
+   "bhushan"
+  ],
+  "named": [
+   "maname"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 137,
+  "datum_id": "flight_1_66",
+  "tenant_id": "tenant_data_v2/flight_1",
+  "reference_people": [
+   "ruwaidah",
+   "cassie"
+  ],
+  "gold": [
+   "ruwaidah",
+   "cassie"
+  ],
+  "named": [
+   "ruwaidah"
+  ],
+  "named_ranks_k2": [
+   4
+  ],
+  "named_ranks_k5": [
+   4
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 138,
+  "datum_id": "student_assessment_28",
+  "tenant_id": "tenant_data_v2/student_assessment",
+  "reference_people": [
+   "hannah",
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "hannah",
+   "niks",
+   "bhushan"
+  ],
+  "named": [
+   "hannah"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 152,
+  "datum_id": "workshop_paper_27",
+  "tenant_id": "tenant_data_v2/workshop_paper",
+  "reference_people": [
+   "valarie",
+   "maname",
+   "bhushan"
+  ],
+  "gold": [
+   "valarie",
+   "maname",
+   "bhushan"
+  ],
+  "named": [
+   "maname"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 153,
+  "datum_id": "loan_1_29",
+  "tenant_id": "tenant_data_v2/loan_1",
+  "reference_people": [
+   "ruwaidah",
+   "kerstin",
+   "bhushan"
+  ],
+  "gold": [
+   "ruwaidah",
+   "kerstin",
+   "bhushan"
+  ],
+  "named": [
+   "ruwaidah"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 162,
+  "datum_id": "allergy_1_35",
+  "tenant_id": "tenant_data_v2/allergy_1",
+  "reference_people": [
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "niks",
+   "bhushan"
+  ],
+  "named": [
+   "niks"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 164,
+  "datum_id": "dorm_1_96",
+  "tenant_id": "tenant_data_v2/dorm_1",
+  "reference_people": [
+   "cassie",
+   "parker",
+   "eden",
+   "bhushan"
+  ],
+  "gold": [
+   "cassie",
+   "parker",
+   "eden",
+   "bhushan"
+  ],
+  "named": [
+   "parker"
+  ],
+  "named_ranks_k2": [
+   4
+  ],
+  "named_ranks_k5": [
+   4
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 169,
+  "datum_id": "sports_competition_49",
+  "tenant_id": "tenant_data_v2/sports_competition",
+  "reference_people": [
+   "irena",
+   "alice",
+   "bhushan"
+  ],
+  "gold": [
+   "irena",
+   "alice",
+   "bhushan"
+  ],
+  "named": [
+   "irena"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 170,
+  "datum_id": "program_share_25",
+  "tenant_id": "tenant_data_v2/program_share",
+  "reference_people": [
+   "irena",
+   "oubunmi",
+   "bhushan"
+  ],
+  "gold": [
+   "irena",
+   "oubunmi",
+   "bhushan"
+  ],
+  "named": [
+   "irena"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 50.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 174,
+  "datum_id": "college_1_3",
+  "tenant_id": "tenant_data_v2/college_1",
+  "reference_people": [
+   "gorosti",
+   "bhushan"
+  ],
+  "gold": [
+   "gorosti",
+   "bhushan"
+  ],
+  "named": [
+   "gorosti"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 178,
+  "datum_id": "small_bank_1_47",
+  "tenant_id": "tenant_data_v2/small_bank_1",
+  "reference_people": [
+   "maname",
+   "oubunmi",
+   "alice",
+   "ruwaidah",
+   "bhushan"
+  ],
+  "gold": [
+   "maname",
+   "oubunmi",
+   "alice",
+   "ruwaidah",
+   "bhushan"
+  ],
+  "named": [
+   "maname"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 180,
+  "datum_id": "soccer_2_18",
+  "tenant_id": "tenant_data_v2/soccer_2",
+  "reference_people": [
+   "tulga",
+   "alice",
+   "cassie"
+  ],
+  "gold": [
+   "tulga",
+   "alice",
+   "cassie"
+  ],
+  "named": [
+   "tulga"
+  ],
+  "named_ranks_k2": [
+   1
+  ],
+  "named_ranks_k5": [
+   1
+  ],
+  "named_in_top2": true,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 192,
+  "datum_id": "program_share_37",
+  "tenant_id": "tenant_data_v2/program_share",
+  "reference_people": [
+   "irena",
+   "alice",
+   "bhushan"
+  ],
+  "gold": [
+   "irena",
+   "alice",
+   "bhushan"
+  ],
+  "named": [
+   "irena"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 194,
+  "datum_id": "farm_4",
+  "tenant_id": "tenant_data_v2/farm",
+  "reference_people": [
+   "parker",
+   "bhushan"
+  ],
+  "gold": [
+   "parker",
+   "bhushan"
+  ],
+  "named": [
+   "parker"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 195,
+  "datum_id": "customers_card_transactions_76",
+  "tenant_id": "tenant_data_v2/customers_card_transactions",
+  "reference_people": [
+   "farshid",
+   "bhushan"
+  ],
+  "gold": [
+   "farshid",
+   "bhushan"
+  ],
+  "named": [
+   "farshid"
+  ],
+  "named_ranks_k2": [
+   1
+  ],
+  "named_ranks_k5": [
+   1
+  ],
+  "named_in_top2": true,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 50.0,
+  "k5_visible": 100.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 205,
+  "datum_id": "small_bank_1_45",
+  "tenant_id": "tenant_data_v2/small_bank_1",
+  "reference_people": [
+   "maname",
+   "alice",
+   "bhushan"
+  ],
+  "gold": [
+   "maname",
+   "alice",
+   "bhushan"
+  ],
+  "named": [
+   "maname"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 208,
+  "datum_id": "college_1_44",
+  "tenant_id": "tenant_data_v2/college_1",
+  "reference_people": [
+   "gorosti",
+   "juan",
+   "bhushan"
+  ],
+  "gold": [
+   "gorosti",
+   "juan",
+   "bhushan"
+  ],
+  "named": [
+   "gorosti"
+  ],
+  "named_ranks_k2": [
+   5
+  ],
+  "named_ranks_k5": [
+   5
+  ],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 211,
+  "datum_id": "club_1_8",
+  "tenant_id": "tenant_data_v2/club_1",
+  "reference_people": [
+   "lina",
+   "alice",
+   "juan",
+   "bhushan"
+  ],
+  "gold": [
+   "lina",
+   "alice",
+   "juan",
+   "bhushan"
+  ],
+  "named": [
+   "lina"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 214,
+  "datum_id": "hr_1_89",
+  "tenant_id": "tenant_data_v2/hr_1",
+  "reference_people": [
+   "lina",
+   "harpreet",
+   "bhushan"
+  ],
+  "gold": [
+   "lina",
+   "harpreet",
+   "bhushan"
+  ],
+  "named": [
+   "harpreet"
+  ],
+  "named_ranks_k2": [
+   5
+  ],
+  "named_ranks_k5": [
+   5
+  ],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 50.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 220,
+  "datum_id": "flight_company_15",
+  "tenant_id": "tenant_data_v2/flight_company",
+  "reference_people": [
+   "bhushan",
+   "cassie",
+   "hannah"
+  ],
+  "gold": [
+   "bhushan",
+   "cassie",
+   "hannah"
+  ],
+  "named": [
+   "cassie"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 233,
+  "datum_id": "customers_card_transactions_35",
+  "tenant_id": "tenant_data_v2/customers_card_transactions",
+  "reference_people": [
+   "farshid",
+   "bhushan"
+  ],
+  "gold": [
+   "farshid",
+   "bhushan"
+  ],
+  "named": [
+   "farshid"
+  ],
+  "named_ranks_k2": [
+   1
+  ],
+  "named_ranks_k5": [
+   1
+  ],
+  "named_in_top2": true,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 239,
+  "datum_id": "flight_1_14",
+  "tenant_id": "tenant_data_v2/flight_1",
+  "reference_people": [
+   "ruwaidah",
+   "cassie"
+  ],
+  "gold": [
+   "ruwaidah",
+   "cassie"
+  ],
+  "named": [
+   "ruwaidah"
+  ],
+  "named_ranks_k2": [
+   4
+  ],
+  "named_ranks_k5": [
+   4
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 262,
+  "datum_id": "election_12",
+  "tenant_id": "tenant_data_v2/election",
+  "reference_people": [
+   "cassie",
+   "kerstin",
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "cassie",
+   "kerstin",
+   "niks",
+   "bhushan"
+  ],
+  "named": [
+   "kerstin"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 266,
+  "datum_id": "solvency_ii_7",
+  "tenant_id": "tenant_data_v2/solvency_ii",
+  "reference_people": [
+   "bhushan",
+   "cassie",
+   "dewei"
+  ],
+  "gold": [
+   "bhushan",
+   "cassie",
+   "dewei"
+  ],
+  "named": [
+   "cassie"
+  ],
+  "named_ranks_k2": [
+   6
+  ],
+  "named_ranks_k5": [
+   6
+  ],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 281,
+  "datum_id": "customer_complaints_23",
+  "tenant_id": "tenant_data_v2/customer_complaints",
+  "reference_people": [
+   "tulga",
+   "bhushan"
+  ],
+  "gold": [
+   "tulga",
+   "bhushan"
+  ],
+  "named": [
+   "tulga"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 282,
+  "datum_id": "phone_1_12",
+  "tenant_id": "tenant_data_v2/phone_1",
+  "reference_people": [
+   "sylvie",
+   "alice",
+   "bhushan"
+  ],
+  "gold": [
+   "sylvie",
+   "alice",
+   "bhushan"
+  ],
+  "named": [
+   "sylvie"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 289,
+  "datum_id": "workshop_paper_25",
+  "tenant_id": "tenant_data_v2/workshop_paper",
+  "reference_people": [
+   "valarie",
+   "maname",
+   "bhushan"
+  ],
+  "gold": [
+   "valarie",
+   "maname",
+   "bhushan"
+  ],
+  "named": [
+   "maname"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 297,
+  "datum_id": "college_1_81",
+  "tenant_id": "tenant_data_v2/college_1",
+  "reference_people": [
+   "gorosti",
+   "bhushan"
+  ],
+  "gold": [
+   "gorosti",
+   "bhushan"
+  ],
+  "named": [
+   "gorosti"
+  ],
+  "named_ranks_k2": [
+   4
+  ],
+  "named_ranks_k5": [
+   4
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 298,
+  "datum_id": "customers_and_addresses_13",
+  "tenant_id": "tenant_data_v2/customers_and_addresses",
+  "reference_people": [
+   "eden",
+   "cassie"
+  ],
+  "gold": [
+   "eden",
+   "cassie"
+  ],
+  "named": [
+   "eden"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 305,
+  "datum_id": "solvency_ii_13",
+  "tenant_id": "tenant_data_v2/solvency_ii",
+  "reference_people": [
+   "bhushan",
+   "cassie",
+   "dewei"
+  ],
+  "gold": [
+   "bhushan",
+   "cassie",
+   "dewei"
+  ],
+  "named": [
+   "cassie"
+  ],
+  "named_ranks_k2": [
+   6
+  ],
+  "named_ranks_k5": [
+   6
+  ],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 308,
+  "datum_id": "hr_1_61",
+  "tenant_id": "tenant_data_v2/hr_1",
+  "reference_people": [
+   "lina",
+   "valarie",
+   "harpreet",
+   "bhushan"
+  ],
+  "gold": [
+   "lina",
+   "valarie",
+   "harpreet",
+   "bhushan"
+  ],
+  "named": [
+   "harpreet"
+  ],
+  "named_ranks_k2": [
+   5
+  ],
+  "named_ranks_k5": [
+   5
+  ],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 310,
+  "datum_id": "store_product_1",
+  "tenant_id": "tenant_data_v2/store_product",
+  "reference_people": [
+   "irena",
+   "bhushan"
+  ],
+  "gold": [
+   "irena",
+   "bhushan"
+  ],
+  "named": [
+   "irena"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 314,
+  "datum_id": "insurance_policies_11",
+  "tenant_id": "tenant_data_v2/insurance_policies",
+  "reference_people": [
+   "ruwaidah",
+   "cassie"
+  ],
+  "gold": [
+   "ruwaidah",
+   "cassie"
+  ],
+  "named": [
+   "ruwaidah"
+  ],
+  "named_ranks_k2": [
+   5
+  ],
+  "named_ranks_k5": [
+   5
+  ],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 50.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 324,
+  "datum_id": "loan_1_77",
+  "tenant_id": "tenant_data_v2/loan_1",
+  "reference_people": [
+   "alice",
+   "ruwaidah",
+   "kerstin",
+   "bhushan"
+  ],
+  "gold": [
+   "alice",
+   "ruwaidah",
+   "kerstin",
+   "bhushan"
+  ],
+  "named": [
+   "ruwaidah"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 325,
+  "datum_id": "flight_1_36",
+  "tenant_id": "tenant_data_v2/flight_1",
+  "reference_people": [
+   "ruwaidah",
+   "cassie"
+  ],
+  "gold": [
+   "ruwaidah",
+   "cassie"
+  ],
+  "named": [
+   "ruwaidah"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 50.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 327,
+  "datum_id": "loan_1_5",
+  "tenant_id": "tenant_data_v2/loan_1",
+  "reference_people": [
+   "ruwaidah",
+   "alice",
+   "bhushan"
+  ],
+  "gold": [
+   "ruwaidah",
+   "alice",
+   "bhushan"
+  ],
+  "named": [
+   "ruwaidah"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 332,
+  "datum_id": "store_product_20",
+  "tenant_id": "tenant_data_v2/store_product",
+  "reference_people": [
+   "valarie",
+   "irena",
+   "eden",
+   "bhushan"
+  ],
+  "gold": [
+   "valarie",
+   "irena",
+   "eden",
+   "bhushan"
+  ],
+  "named": [],
+  "named_ranks_k2": [],
+  "named_ranks_k5": [],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 336,
+  "datum_id": "coffee_shop_2",
+  "tenant_id": "tenant_data_v2/coffee_shop",
+  "reference_people": [
+   "cassie",
+   "alice",
+   "bhushan"
+  ],
+  "gold": [
+   "cassie",
+   "alice",
+   "bhushan"
+  ],
+  "named": [
+   "cassie"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 337,
+  "datum_id": "college_1_161",
+  "tenant_id": "tenant_data_v2/college_1",
+  "reference_people": [
+   "gorosti",
+   "bhushan"
+  ],
+  "gold": [
+   "gorosti",
+   "bhushan"
+  ],
+  "named": [
+   "gorosti"
+  ],
+  "named_ranks_k2": [
+   4
+  ],
+  "named_ranks_k5": [
+   4
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 340,
+  "datum_id": "music_1_84",
+  "tenant_id": "tenant_data_v2/music_1",
+  "reference_people": [
+   "valarie",
+   "bhushan"
+  ],
+  "gold": [
+   "valarie",
+   "bhushan"
+  ],
+  "named": [
+   "valarie"
+  ],
+  "named_ranks_k2": [
+   4
+  ],
+  "named_ranks_k5": [
+   4
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 100.0,
+  "k5_visible": 0.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 343,
+  "datum_id": "farm_14",
+  "tenant_id": "tenant_data_v2/farm",
+  "reference_people": [
+   "parker",
+   "alice",
+   "bhushan"
+  ],
+  "gold": [
+   "parker",
+   "alice",
+   "bhushan"
+  ],
+  "named": [
+   "parker"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 349,
+  "datum_id": "insurance_fnol_38",
+  "tenant_id": "tenant_data_v2/insurance_fnol",
+  "reference_people": [
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "niks",
+   "bhushan"
+  ],
+  "named": [
+   "niks"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 350,
+  "datum_id": "election_53",
+  "tenant_id": "tenant_data_v2/election",
+  "reference_people": [
+   "cassie",
+   "kerstin",
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "cassie",
+   "kerstin",
+   "niks",
+   "bhushan"
+  ],
+  "named": [
+   "kerstin"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 353,
+  "datum_id": "allergy_1_67",
+  "tenant_id": "tenant_data_v2/allergy_1",
+  "reference_people": [
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "niks",
+   "bhushan"
+  ],
+  "named": [],
+  "named_ranks_k2": [],
+  "named_ranks_k5": [],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 356,
+  "datum_id": "customers_and_addresses_57",
+  "tenant_id": "tenant_data_v2/customers_and_addresses",
+  "reference_people": [
+   "bhushan",
+   "eden",
+   "hannah",
+   "cassie"
+  ],
+  "gold": [
+   "bhushan",
+   "eden",
+   "hannah",
+   "cassie"
+  ],
+  "named": [
+   "eden"
+  ],
+  "named_ranks_k2": [
+   4
+  ],
+  "named_ranks_k5": [
+   4
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 50.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 368,
+  "datum_id": "dorm_1_30",
+  "tenant_id": "tenant_data_v2/dorm_1",
+  "reference_people": [
+   "cassie",
+   "parker",
+   "eden",
+   "bhushan"
+  ],
+  "gold": [
+   "cassie",
+   "parker",
+   "eden",
+   "bhushan"
+  ],
+  "named": [
+   "parker"
+  ],
+  "named_ranks_k2": [
+   1
+  ],
+  "named_ranks_k5": [
+   1
+  ],
+  "named_in_top2": true,
+  "named_in_top5": true,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 0.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 373,
+  "datum_id": "customers_campaigns_ecommerce_7",
+  "tenant_id": "tenant_data_v2/customers_campaigns_ecommerce",
+  "reference_people": [
+   "cassie",
+   "tulga",
+   "bhushan"
+  ],
+  "gold": [
+   "cassie",
+   "tulga",
+   "bhushan"
+  ],
+  "named": [
+   "cassie"
+  ],
+  "named_ranks_k2": [
+   6
+  ],
+  "named_ranks_k5": [
+   6
+  ],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 398,
+  "datum_id": "music_1_97",
+  "tenant_id": "tenant_data_v2/music_1",
+  "reference_people": [
+   "valarie",
+   "bhushan"
+  ],
+  "gold": [
+   "valarie",
+   "bhushan"
+  ],
+  "named": [
+   "valarie"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 399,
+  "datum_id": "match_season_19",
+  "tenant_id": "tenant_data_v2/match_season",
+  "reference_people": [
+   "eden",
+   "bhushan"
+  ],
+  "gold": [
+   "eden",
+   "bhushan"
+  ],
+  "named": [
+   "eden"
+  ],
+  "named_ranks_k2": [
+   1
+  ],
+  "named_ranks_k5": [
+   1
+  ],
+  "named_in_top2": true,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 400,
+  "datum_id": "cre_Drama_Workshop_Groups_21",
+  "tenant_id": "tenant_data_v2/cre_Drama_Workshop_Groups",
+  "reference_people": [
+   "gorosti",
+   "niks",
+   "eden"
+  ],
+  "gold": [
+   "gorosti",
+   "niks",
+   "eden"
+  ],
+  "named": [
+   "gorosti"
+  ],
+  "named_ranks_k2": [
+   9
+  ],
+  "named_ranks_k5": [
+   9
+  ],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 404,
+  "datum_id": "customers_and_products_contacts_6",
+  "tenant_id": "tenant_data_v2/customers_and_products_contacts",
+  "reference_people": [
+   "lina",
+   "farshid",
+   "bhushan"
+  ],
+  "gold": [
+   "lina",
+   "farshid",
+   "bhushan"
+  ],
+  "named": [
+   "lina"
+  ],
+  "named_ranks_k2": [
+   5
+  ],
+  "named_ranks_k5": [
+   5
+  ],
+  "named_in_top2": false,
+  "named_in_top5": false,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 50.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 407,
+  "datum_id": "mountain_photos_8",
+  "tenant_id": "tenant_data_v2/mountain_photos",
+  "reference_people": [
+   "irena",
+   "harpreet",
+   "bhushan"
+  ],
+  "gold": [
+   "irena",
+   "harpreet",
+   "bhushan"
+  ],
+  "named": [
+   "irena"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 408,
+  "datum_id": "election_49",
+  "tenant_id": "tenant_data_v2/election",
+  "reference_people": [
+   "kerstin",
+   "bhushan"
+  ],
+  "gold": [
+   "kerstin",
+   "bhushan"
+  ],
+  "named": [
+   "kerstin"
+  ],
+  "named_ranks_k2": [
+   1
+  ],
+  "named_ranks_k5": [
+   1
+  ],
+  "named_in_top2": true,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 417,
+  "datum_id": "dorm_1_76",
+  "tenant_id": "tenant_data_v2/dorm_1",
+  "reference_people": [
+   "cassie",
+   "parker",
+   "eden",
+   "alice",
+   "valarie",
+   "bhushan"
+  ],
+  "gold": [
+   "cassie",
+   "parker",
+   "eden",
+   "alice",
+   "valarie",
+   "bhushan"
+  ],
+  "named": [
+   "parker"
+  ],
+  "named_ranks_k2": [
+   4
+  ],
+  "named_ranks_k5": [
+   4
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 0.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 418,
+  "datum_id": "insurance_fnol_4",
+  "tenant_id": "tenant_data_v2/insurance_fnol",
+  "reference_people": [
+   "valarie",
+   "alice",
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "valarie",
+   "alice",
+   "niks",
+   "bhushan"
+  ],
+  "named": [
+   "niks"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 428,
+  "datum_id": "match_season_0",
+  "tenant_id": "tenant_data_v2/match_season",
+  "reference_people": [
+   "eden",
+   "bhushan"
+  ],
+  "gold": [
+   "eden",
+   "bhushan"
+  ],
+  "named": [
+   "eden"
+  ],
+  "named_ranks_k2": [
+   1
+  ],
+  "named_ranks_k5": [
+   1
+  ],
+  "named_in_top2": true,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 436,
+  "datum_id": "allergy_1_81",
+  "tenant_id": "tenant_data_v2/allergy_1",
+  "reference_people": [
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "niks",
+   "bhushan"
+  ],
+  "named": [
+   "niks"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 440,
+  "datum_id": "club_1_58",
+  "tenant_id": "tenant_data_v2/club_1",
+  "reference_people": [
+   "lina",
+   "alice",
+   "juan",
+   "bhushan"
+  ],
+  "gold": [
+   "lina",
+   "alice",
+   "juan",
+   "bhushan"
+  ],
+  "named": [
+   "lina"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 442,
+  "datum_id": "allergy_1_64",
+  "tenant_id": "tenant_data_v2/allergy_1",
+  "reference_people": [
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "niks",
+   "bhushan"
+  ],
+  "named": [
+   "niks"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 451,
+  "datum_id": "music_4_53",
+  "tenant_id": "tenant_data_v2/music_4",
+  "reference_people": [
+   "sylvie",
+   "bhushan"
+  ],
+  "gold": [
+   "sylvie",
+   "bhushan"
+  ],
+  "named": [
+   "sylvie"
+  ],
+  "named_ranks_k2": [
+   1
+  ],
+  "named_ranks_k5": [
+   1
+  ],
+  "named_in_top2": true,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 458,
+  "datum_id": "customer_complaints_38",
+  "tenant_id": "tenant_data_v2/customer_complaints",
+  "reference_people": [
+   "tulga",
+   "bhushan"
+  ],
+  "gold": [
+   "tulga",
+   "bhushan"
+  ],
+  "named": [
+   "tulga"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 461,
+  "datum_id": "party_people_43",
+  "tenant_id": "tenant_data_v2/party_people",
+  "reference_people": [
+   "ruwaidah",
+   "bhushan"
+  ],
+  "gold": [
+   "ruwaidah",
+   "bhushan"
+  ],
+  "named": [
+   "ruwaidah"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 470,
+  "datum_id": "insurance_fnol_14",
+  "tenant_id": "tenant_data_v2/insurance_fnol",
+  "reference_people": [
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "niks",
+   "bhushan"
+  ],
+  "named": [
+   "niks"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 50.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 475,
+  "datum_id": "club_1_32",
+  "tenant_id": "tenant_data_v2/club_1",
+  "reference_people": [
+   "lina",
+   "alice",
+   "juan",
+   "bhushan"
+  ],
+  "gold": [
+   "lina",
+   "alice",
+   "juan",
+   "bhushan"
+  ],
+  "named": [
+   "lina",
+   "lina"
+  ],
+  "named_ranks_k2": [
+   2,
+   2
+  ],
+  "named_ranks_k5": [
+   2,
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 476,
+  "datum_id": "phone_1_20",
+  "tenant_id": "tenant_data_v2/phone_1",
+  "reference_people": [
+   "sylvie",
+   "bhushan"
+  ],
+  "gold": [
+   "sylvie",
+   "bhushan"
+  ],
+  "named": [
+   "sylvie"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 50.0
+ },
+ {
+  "index": 480,
+  "datum_id": "match_season_47",
+  "tenant_id": "tenant_data_v2/match_season",
+  "reference_people": [
+   "eden",
+   "alice",
+   "bhushan"
+  ],
+  "gold": [
+   "eden",
+   "alice",
+   "bhushan"
+  ],
+  "named": [
+   "eden"
+  ],
+  "named_ranks_k2": [
+   1
+  ],
+  "named_ranks_k5": [
+   1
+  ],
+  "named_in_top2": true,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 486,
+  "datum_id": "college_1_48",
+  "tenant_id": "tenant_data_v2/college_1",
+  "reference_people": [
+   "valarie",
+   "gorosti",
+   "bhushan"
+  ],
+  "gold": [
+   "valarie",
+   "gorosti",
+   "bhushan"
+  ],
+  "named": [
+   "gorosti"
+  ],
+  "named_ranks_k2": [
+   4
+  ],
+  "named_ranks_k5": [
+   4
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 50.0,
+  "k2_masked": 0.0,
+  "k5_visible": 50.0,
+  "k5_masked": 0.0
+ },
+ {
+  "index": 487,
+  "datum_id": "cre_Docs_and_Epenses_79",
+  "tenant_id": "tenant_data_v2/cre_Docs_and_Epenses",
+  "reference_people": [
+   "oubunmi",
+   "hannah"
+  ],
+  "gold": [
+   "oubunmi",
+   "hannah"
+  ],
+  "named": [
+   "oubunmi"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 490,
+  "datum_id": "customer_complaints_33",
+  "tenant_id": "tenant_data_v2/customer_complaints",
+  "reference_people": [
+   "tulga",
+   "alice",
+   "bhushan"
+  ],
+  "gold": [
+   "tulga",
+   "alice",
+   "bhushan"
+  ],
+  "named": [
+   "tulga"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 100.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 493,
+  "datum_id": "allergy_1_16",
+  "tenant_id": "tenant_data_v2/allergy_1",
+  "reference_people": [
+   "oubunmi",
+   "niks",
+   "bhushan"
+  ],
+  "gold": [
+   "oubunmi",
+   "niks",
+   "bhushan"
+  ],
+  "named": [
+   "niks"
+  ],
+  "named_ranks_k2": [
+   2
+  ],
+  "named_ranks_k5": [
+   2
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ },
+ {
+  "index": 495,
+  "datum_id": "college_1_142",
+  "tenant_id": "tenant_data_v2/college_1",
+  "reference_people": [
+   "gorosti",
+   "bhushan"
+  ],
+  "gold": [
+   "gorosti",
+   "bhushan"
+  ],
+  "named": [
+   "gorosti"
+  ],
+  "named_ranks_k2": [
+   3
+  ],
+  "named_ranks_k5": [
+   3
+  ],
+  "named_in_top2": false,
+  "named_in_top5": true,
+  "k2_visible": 100.0,
+  "k2_masked": 0.0,
+  "k5_visible": 100.0,
+  "k5_masked": 100.0
+ }
+]

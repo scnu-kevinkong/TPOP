@@ -1,0 +1,657 @@
+\documentclass[11pt]{article}
+\usepackage[review]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{inconsolata}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{multirow}
+\usepackage{xcolor}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+
+\title{When Names Matter: Coverage, Referential Asymmetry, and Misreferral\\
+in Multi-User Evidence Gathering}
+
+\author{Anonymous ACL submission}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\emph{``I don't have the answer. Ask the colleague who coordinated Tuesday's handover.''} Such non-answering replies supply no evidence, yet they often decide whether an organizational agent completes a task under a limited contact budget. We study natural-language referrals under invisible provenance with a two-tier design: Tier~1 fixes referral-following and attribute-matching as deterministic interface rules to isolate the pure information value of a pointer, while Tier~2 removes routing rules and lets a language model choose contacts freely under a neutral prompt. Across PeopleJoin-QA, PeopleJoin-DocCreation, ConcurrentQA, and HiddenBench, referral value is governed by directory coverage: seeing a colleague's name adds $+9.90$ Match at list width $k{=}2$ and decays to $+1.30$ at $k{=}5$; Tier~2 free choice reproduces this four-arm substitution pattern (interaction $+44.0$ on Qwen3.8-27B and $+40.5$ on high-effort GLM-5.4). Comparing the tiers exposes a sharp \emph{referential asymmetry}: across five models including high-effort reasoning, autonomous agents select a confident wrong name first in $61$--$70\%$ of probes and contact it overall in $88$--$97\%$, with no target-first choice even when descriptions are empty, yet fail to reliably dereference shared-context attributes on neutralized directories. Adding an explicit dereferencing interface restores clean grounding and unlocks additional Final Match gains. Misreferral is priced by the budget regime: search fallbacks absorb wrong names, whereas on hash-assigned wrong-name probes a hard two-contact budget induces a $-15.6$-point budget-by-misreferral interaction.
+\end{abstract}
+
+\section{Introduction}
+Answering questions in an organization often requires assembling evidence that no single person holds. A user request splits into fragments distributed across colleagues who each control a private table, note, or record. In this setting, the binding constraint is rarely computation. Every new colleague contacted incurs coordination overhead, so an agent operates under a strict contact budget and must decide where each contact is best spent.
+
+PeopleJoin \citep{peoplejoin} introduced multi-user organizational question answering and document creation across $2$--$20$ colleagues, including redirection tasks in which the referrer's directory description can be \texttt{unknown} or degraded; its end-to-end evaluation does not, however, separate the information value of a pointer from the agent's routing policy. Schema-based routers such as Ownership-Aware Routing (OAR; \citealp{oar}) use public ownership catalogs to select protocols dynamically. In many real organizations, provenance is invisible. Directories list names and generic roles rather than underlying records, leaving holders of missing fragments indistinguishable from non-holders (in our $k{=}2$ PeopleJoin-QA transcripts, all $221$ referral targets carry the directory description \texttt{unknown}). When initial search misses an owner, the only available routing signal is a \emph{referral}: an indirect speech act \citep{grice,searle1975indirect} that declines to answer while pointing to another person (\emph{``I don't have that, ask Farshid''}). Because a referral is a pointer rather than evidence, following it spends a contact slot that could otherwise have broadened search, and resolving it requires sufficient common ground between speaker and listener \citep{clark,zeng2026lvlm}.
+
+Evaluating referrals in end-to-end language model agents faces a methodological confound: a single agent loop mixes the \emph{information value} of a linguistic pointer with the model's \emph{behavioral policy} for acting on it. We separate these two quantities through a \textbf{two-tier design}. \textbf{Tier~1 (Controlled Interface)} implements referral following and attribute matching as deterministic operator rules while leaving dialogue and answer synthesis to the language model, measuring the ceiling value that an interface can extract from a pointer. \textbf{Tier~2 (Autonomous Free Choice)} removes all routing rules and asks the model to select its next contact from the colleague roster under a neutral prompt, testing whether current models autonomously realize those gains and avoid misleading pointers.
+
+Across PeopleJoin-QA, PeopleJoin-DocCreation, ConcurrentQA, and HiddenBench, this two-tier framework yields three main findings:
+\begin{itemize}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}\setlength{\topsep}{3pt}
+  \item \textbf{Coverage-governed substitution.} A coverage decomposition and substitution bound (Theorem~\ref{thm:sub}) predict that referral value scales with uncovered directory mass $1 - q(k)$ ($R^2{=}0.947$ on PeopleJoin-QA), vanishes on conjunctive tasks missing multiple holders, and persists without decay when opaque directories keep $q(k) \approx 0$. Equal-contact randomized expansion isolates pure directional pointer gains ($+5.40$ at $k{=}2$, $+6.10$ at $k{=}3$), and substitution replicates across seven agents evaluated at both widths $k \in \{2,5\}$ (three open-weight models and four proprietary APIs), with four additional smaller open-weight models at $k{=}2$ in a capability-gradient analysis, as well as Tier~2 autonomous choice ($+44.0$ interaction on Qwen3.8-27B and $+40.5$ on high-effort GLM-5.4).
+  \item \textbf{Referential asymmetry.} Combining a $241$-utterance referral typology, Tier~1 grounding interventions ($68.4\%$ reach from unique descriptions, $100\%$ after one clarifying question, and $+0.632$ shared-context contact interaction with $+22.8$ to $+33.3$ proprietary Final Match gains), and Tier~2 neutralized free-choice probes reveals a sharp asymmetry: across five models including high-effort GLM-5.4, autonomous agents follow explicit wrong names on the very next hop in $61$--$70\%$ of probes ($88$--$97\%$ overall, $0\%$ target-first even when descriptions are empty), yet fail to produce a stable shared-context $2\times 2$ without an explicit dereferencing interface.
+  \item \textbf{Budget-regime pricing of misreferral.} While an internal naming threshold ($\hat c^\star$, Proposition~\ref{prop:route}) explains a non-monotonic dip in referent posterior confidence ($0.526$ observed vs.\ $0.553$ without wrong-name credit), search fallbacks absorb wrong names in soft-budget task accuracy. Under a hard two-contact budget ($B{=}2$), the intent-to-treat budget effect across all $99$ eligible probes is $-11.1$ (37-tenant cluster bootstrap $[-19.4,-2.7]$); within the $48$ probes where an exogenous md5 hash assigned a wrong name, hard-budget injection costs $-11.5$ points while soft-budget gains $+4.2$ (exogenous interaction $-15.6$), and the followed-wrong slice ($n{=}19$ of $25$) drops from $71.1$ to $28.9$ descriptively. Equal-contact comparisons show that coordination operates at the regime level rather than via turn-level hedging.
+\end{itemize}
+
+\section{Related Work}
+\paragraph{Multi-user evidence gathering and routing.}
+PeopleJoin \citep{peoplejoin} establishes organizational question answering and document creation across $2$--$20$ colleagues holding private data slices, and includes redirection tasks whose referrer descriptions can be \texttt{unknown} or distorted. Its benchmark evaluates full end-to-end agents, leaving the information value of a referral entangled with the agent's contact policy. Ownership-Aware Routing (OAR; \citealp{oar}) shows that fan-out fails on multi-owner joins while relay succeeds, using schema-only queries over public ownership catalogs to select protocols dynamically. ConcurrentQA \citep{concurrentqa} and HiddenBench \citep{hiddenbench} likewise study distributed private evidence across email stores and hidden-profile group discussions. Our setting lies upstream of OAR and sharpens PeopleJoin's redirection mechanism: we manipulate referral content while removing provenance and separate deterministic interface operations from autonomous model choice.
+
+\paragraph{Pragmatic grounding and referential communication.}
+Conversational referrals instantiate indirect speech acts whose resolution depends on Gricean relevance and mutual knowledge \citep{grice,searle1975indirect,clark}. Recent computational pragmatics studies show that modern language and vision-language models still diverge from human partners in building common ground and initiating grounding repairs over multi-turn reference games \citep{zeng2026lvlm}. We connect this literature to budgeted multi-agent search by quantifying an asymmetry between proper names, which trigger near-automatic compliance, and attribute descriptions, which carry sufficient grounding information in Tier~1 yet remain under-used in Tier~2.
+
+\paragraph{Expert finding, transactive memory, and equal-budget coordination.}
+Classical expert-finding and social-search systems rank candidates from observable document profiles or social graphs \citep{referralweb,yimam,aardvark}, formalizing ``who knows what'' directories in transactive memory theory \citep{wegner}. We study degraded directories where target profiles are \texttt{unknown} and pointers arise dynamically from peers, using equal-contact controls \citep{rci} to separate pointer value from contact expansion.
+
+\section{Formal Framework}
+\subsection{Setup and Coverage Decomposition}
+Consider an organization with $n$ colleagues holding private evidence fragments. To answer a query, an agent initializes a candidate queue $S_k$ of width $k$, where $k$ denotes initial directory width rather than realized contact count, and $B$ denotes a hard cap on distinct contacts (default $B{=}6$, hard-budget regime $B{=}2$). Each colleague $i$ carries a directory description $d_i$, which is uninformative (\texttt{unknown}) for invisible-provenance targets. We denote by $\alpha \in [0,1]$ the environment-level rate at which a contacted colleague can name a missing holder, and by $c \in [0,1]$ an experimental manipulation of the referrer's directory coverage (notation in Appendix~\ref{app:symbols}).
+
+Let $H$ denote the event that a qualifying holder $J$ already lies in the initial shortlist $S_k$, with directory coverage probability $q_k = \Pr[H]$. The expected Match gain $\Delta_{\mathrm{ref}}(k)$ of visible over masked referrals decomposes exactly as
+\begin{equation}
+\Delta_{\mathrm{ref}}(k) = (1 - q_k)\,\delta_{\mathrm{miss},k} + q_k\,\delta_{\mathrm{hit},k},
+\label{eq:decomp}
+\end{equation}
+where $\delta_{\mathrm{miss},k}$ is the conditional gain when $J \notin S_k$ and $\delta_{\mathrm{hit},k}$ is the gain when $J \in S_k$. Empirically, $q_k$ is measured over the $214$ of $500$ tasks whose transcript contains a named referral colleague (the referred colleague enters the ranked top-$k$ list in $19$, $76$, $133$, and $166$ of these $214$ tasks at $k{=}2,3,4,5$, i.e.\ $8.9\%$ to $77.6\%$). Equation~\eqref{eq:decomp} separates two distinct sources of invariance: $\Delta_{\mathrm{ref}}(k)$ shrinks with $k$ when widening the list raises $q_k$ (as in PeopleJoin), whereas $\Delta_{\mathrm{ref}}(k)$ stays large across $k$ when an opaque directory keeps $q_k \approx 0$ (as in ConcurrentQA).
+
+\subsection{Search--Referral Substitution}
+\begin{theorem}[Coverage decomposition, substitution bound, and conjunctive zero]
+\label{thm:sub}
+Let $H_k = \{J \in S_k\}$ and $q_k = \Pr[H_k]$. The visible-minus-masked gain decomposes exactly as $\mathbb{E}[\Delta_{\mathrm{ref}}(k)] = (1-q_k)\,\delta_{\mathrm{miss},k} + q_k\,\delta_{\mathrm{hit},k}$. Suppose (A1) a referral identifies at most one colleague $J$ without multi-hop chaining, (A2) $J$ holds the missing fragment with probability $r(u)$ independent of $J \in S_k$, (A3) adding one holder to $S_k$ increases evidence value $E(S_k)$ by at most $\Delta E(S_k)$, and (A4) covered targets gain nothing from re-identification ($\delta_{\mathrm{hit},k} = 0$). Then
+\begin{equation}
+\mathbb{E}[\Delta_{\mathrm{ref}}(k)] \;\le\; \bigl(1 - q(k)\bigr)\, r(u)\, \Delta E(S_k).
+\label{eq:sub}
+\end{equation}
+Equality holds if and only if (i) the referral is the only channel reaching $J \notin S_k$ (so the masked arm has zero gain on the uncovered event) and (ii) the conditional marginal evidence gain of an uncovered holder is constant at $\Delta E(S_k)$: $\mathbb{E}[E(S_k\cup\{J\}) - E(S_k) \mid J \notin S_k, J\text{ holds}] = \Delta E(S_k)$ (for example, a single-holder task $E(S)=V\,\mathbf{1}[J^\star \in S]$). Under (i)--(ii), $\Delta_{\mathrm{ref}}(k) = V_{\mathrm{miss}}(1-q_k)$ exactly, where $V_{\mathrm{miss}}:=r(u)\Delta E(S_k)$. Moreover, if $E$ is submodular (marginal gains are non-increasing as $|S|$ grows), then $\delta_{\mathrm{miss},k}$ is non-increasing in $k$, so rising coverage $q_k$ yields monotone decay of the bound; if $E$ is supermodular/conjunctive (complementarity among $m{=}n$ holders), then $\Delta_{\mathrm{ref}}(k) = 0$ whenever $n - |S_k| \ge 2$, and the marginal gain jumps only when $n - |S_k| = 1$.
+\end{theorem}
+
+The proof appears in Appendix~\ref{app:proofs}. Assumption (A4) is falsifiable directly on Match rather than only on contact rates: in our fixed-$k$ intervention, providing a correct name when the target is already in $S_k$ leaves target contact unchanged at $1.000$ and Match essentially unchanged at $64.04$ vs.\ $64.03$ (Cells~A vs.\ B), whereas moving the target outside $S_k$ shifts target contact from $0.000$ to $1.000$ and Match from $29.83$ to $65.79$ (Cells~D vs.\ C). Over the full $500$-task sweep, splitting by whether the referred colleague lies in the ranked top-$k$ list yields $\delta_{\mathrm{miss},k}$ of $+9.88$, $+7.90$, $+3.54$, and $+1.80$ at $k{=}2,3,4,5$, but $\delta_{\mathrm{hit},k}$ of only $+10.53$, $+5.26$, $+1.88$, and $+0.30$ with every 95\% CI covering zero (Table~\ref{tab:deltasplit}); on the $100$ redirection tasks the miss gains are $+56.1$ to $43.3$ while hit gains are $+10.0$ to $+4.7$ and mostly interval-zero. The empirical hit-group increment is small and consistent with the $\delta_{\mathrm{hit},k}{\approx}0$ approximation, while the miss group carries the effect and its decay.
+
+\subsection{Diagnostic Naming Threshold}
+When an initial referral is ambiguous or masked, asking a clarifying question risks eliciting a confident wrong name under partial common ground.
+
+\begin{proposition}[Confidence-level naming threshold]
+\label{prop:route}
+Let clarification elicit a correct name with probability $\hat c$ (yielding value $r_{\mathrm{full}} V$) and a wrong name with probability $1 - \hat c$ (yielding value $w V$, with $w < p < r_{\mathrm{full}}$) at turn cost $\kappa$, whereas the no-name fallback yields $p V$. Clarification exceeds the no-name fallback in expected value if and only if
+\begin{equation}
+\hat c \;\ge\; \hat c^\star \;=\; \frac{p - w + \kappa / V}{r_{\mathrm{full}} - w},
+\label{eq:thresh}
+\end{equation}
+reducing to $(p + \kappa / V)/r_{\mathrm{full}}$ when $w = 0$. With an expansion option of net value $B_{\mathrm{val}} - \kappa_b$, clarification also dominates expansion above $\hat c_B = \frac{(B_{\mathrm{val}} - \kappa_b)/V - w + \kappa/V}{r_{\mathrm{full}} - w}$.
+\end{proposition}
+
+Proposition~\ref{prop:route} models a single-shot decision without subsequent recovery. As we show in Section~\ref{sec:act3}, it accurately characterizes the model's internal posterior confidence $r_{\mathrm{post}}$ over referents, whereas end-to-end task Match violates the no-recovery premise whenever remaining contact budget allows search fallback.
+
+\section{Two-Tier Experimental Design}
+\subsection{Benchmarks and Statistical Protocol}
+Our primary benchmark is the official $500$-task \textbf{PeopleJoin-QA} evaluation set \citep{peoplejoin} (seed $42$, $106$ organizational tenants verified from the current manifest and raw data, $2$--$20$ users per tenant, mean $6.1$; tenant accounting in Appendix~\ref{app:audit}). Tasks carry orthogonal \texttt{datum\_attributes} tags that may overlap ($100$ redirection, $72$ division, $60$ unanswerable, and $289$ plain, tag sum $521$ across $500$ tasks). Answer quality is measured by the official $0/50/100$ reference-overlap judge using a fixed local Qwen3.8-27B (\texttt{enable\_thinking=false}, $T{=}0$), verified against an independent Llama-3.3-70B judge across all $500$ tasks. Unless noted, all uncertainty intervals are $95\%$ paired cluster bootstraps resampled at the tenant level ($5{,}000$ replicates, single seed \texttt{20261207}).
+
+To test external boundaries, we evaluate three additional settings: (1)~\textbf{PeopleJoin-DocCreation} ($100$ unstructured summarization scenarios across $60$ tenants, mean $2.81$ gold documents and $1.75$ holders), crossing visible topic directories against opaque \texttt{unknown} directories at $k \in \{2,5\}$; (2)~\textbf{ConcurrentQA} \citep{concurrentqa} ($32$ development and $32$ source-disjoint held-out two-email tasks distributed over eight anonymous colleagues with $q_k \approx 0$); and (3)~\textbf{HiddenBench} \citep{hiddenbench} ($65$ multi-agent hidden-profile tasks testing the conjunctive zero boundary).
+
+\subsection{Tier 1 Interface vs.\ Tier 2 Free Choice}
+In \textbf{Tier~1 (Controlled Interface)}, contact routing follows deterministic operators so referral content is the sole causal variable. In the \emph{visible} condition, \texttt{find\_referrals} extracts colleague identifiers via pattern matching and prepends them to the deterministic contact queue. In the \emph{masked} condition, third-person names or identifiers in referrals are replaced with ``a colleague'' (manual audit of $100$ masked turns found zero leaks). For attribute probes, \texttt{resolve\_by\_description} (\texttt{--voi-deref}) matches non-name cues by token overlap against directory descriptions, while the model conducts all dialogues and synthesizes the final answer.
+
+In \textbf{Tier~2 (Autonomous Free Choice, \texttt{--free})}, deterministic routing is disabled. At each step, the agent receives the conversation history and eligible colleague descriptions under a neutral prompt (\texttt{ask <full name>} or \texttt{STOP}) that contains no instruction to follow referrals or match attributes. In $57$-task mechanistic probes, the candidate pool exposes all colleagues in the tenant, whereas in $100$-task redirection experiments, the candidate pool preserves the $k$-indexed candidate scope so width $k \in \{2,5\}$ remains comparable to Tier~1.
+
+\subsection{Models and Simulator Separation}
+Early cross-family runs revealed a simulator confound: letting smaller non-Qwen models simulate colleague turns produced malformed replies and collapsed episodes (e.g., Llama-3.1-8B scored $9.70$ Match self-simulated vs.\ $39.40$ with a fixed simulator, Appendix~\ref{app:harness}). We therefore hold the user and colleague simulator fixed to Qwen3.8-27B across non-Qwen evaluations. We evaluate seven agents at both $k \in \{2,5\}$: three open-weight models (Qwen3.8-27B, Qwen3-32B, Llama-3.3-70B under both fixed and self-simulation) and four proprietary APIs on the $100$ redirection tasks and $57$-task probes (DeepSeek-flash, Qwen4-max, Kimi-k3.1-pro at $T{=}0.6$ with thinking disabled, and always-thinking GLM-5.4 with \texttt{reasoning\_effort} \texttt{low} in Tier~1 and \texttt{high} in Tier~2). Four additional smaller open-weight models (Qwen3-8B, Llama-3.1-8B, GLM-4-9B, and Gemma-2-27B) are evaluated at $k{=}2$ under the fixed simulator for the capability-gradient analysis.
+
+\paragraph{Directory ranking, tie-breaking, and diagnostic formula.}
+Non-primary colleagues are ranked by token overlap with the question,
+$\mathrm{score}_i = 2\,|Q\cap T_i| + |Q\cap (A_i\cup d_i)|$, where $Q$ are normalized question tokens, $T_i$ the topic tokens parsed from the directory description, $A_i$ its attribute tokens, and $d_i$ the full description; descriptions with topic \texttt{unknown} receive score $0$ and are retained. Candidates are sorted by $( -\mathrm{score}_i,\, \mathrm{person\_id}_i )$ ascending in \texttt{person\_id} for ties. The next-contact queue is the first $k$ candidates after this sort. For the clarification diagnostic in Section~\ref{sec:act3}, an expression $e$ induces similarity
+$s_i(e)=|T(e)\cap D_i|/\sqrt{|T(e)\cup D_i|}$ over directory tokens $D_i=T_i\cup A_i\cup d_i$, and the model posterior over referents is the temperature-scaled softmax
+$r_{\mathrm{post}}(i\mid e)= \exp(s_i(e)/\tau)/\sum_j \exp(s_j(e)/\tau)$ with $\tau{=}0.15$; $\hat c$ is the empirical fraction of correct names and $r_{\mathrm{full}}, w$ are pooled across correctly and wrongly named episodes (Appendix~\ref{app:harness}). The coverage denominator is the $214$ tasks with a named referral target (Section~\ref{sec:act1}), not all $500$.
+
+\section{Coverage Governs Referral Value}
+\label{sec:act1}
+
+\begin{table*}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{ccccccccc}
+\toprule
+Width & Coverage & \multicolumn{3}{c}{Pointer Effect $\Delta_{\mathrm{ref}}$ by Slice (500 tasks)} & \multicolumn{2}{c}{Realized Contacts} & \multicolumn{2}{c}{Equal-Contact Decomposition (106 tenants)} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+$k$ & $q(k)$ & All 500 [95\% CI] & Redir.\ (100) & Other (400) & Vis.\ / Mask & Ctrl.\ & Pure Pointer [95\% CI] & Expansion [95\% CI] \\
+\midrule
+2 & 8.9\%  & $+9.90$ [$+5.96, +14.10$] & $+51.5$ [$+39.9, +62.6$] & $-0.5$ [$-2.3, +1.3$] & 1.94 / 1.66 & 1.94 & $+5.40$ [$+1.72, +9.30$] & $+4.50$ [$+2.34, +6.94$] \\
+3 & 35.5\% & $+7.50$ [$+4.36, +10.89$] & $+33.5$ [$+21.5, +45.5$] & $+1.0$ [$-0.9, +2.8$] & 2.59 / 2.34 & 2.52 & $+6.10$ [$+2.82, +9.57$] & $+1.40$ [$-0.88, +3.60$] \\
+4 & 62.1\% & $+3.10$ [$+0.10, +6.46$]  & $+14.0$ [$+3.4, +25.2$]  & $+0.4$ [$-2.3, +3.3$] & 2.97 / 2.81 & 2.88 & $+2.30$ [$-0.31, +5.09$] & $+0.80$ [$-0.85, +2.49$] \\
+5 & 77.6\% & $+1.30$ [$-0.59, +3.30$]  & $+10.5$ [$+3.8, +18.2$]  & $-1.0$ [$-2.7, +0.7$] & 3.23 / 3.13 & 3.15 & $+1.40$ [$-0.60, +3.47$] & $-0.10$ [$-1.54, +1.37$] \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Search--referral substitution sweep on PeopleJoin-QA (Qwen3.8-27B). Left: corpus-wide decay ($V{=}10.64$, $R^2{=}0.947$) concentrates in the $20\%$ redirection tasks ($8.2$ of $8.6$ interaction points). Right: equal-contact randomized expansion controls (masked widened to $k{+}1$ at rates $0.33/0.29/0.19/0.12$) isolate directional pointer value from contact-count inflation.}
+\label{tab:sweep}
+\end{table*}
+
+\begin{table}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{All 500 tasks} & \multicolumn{2}{c}{Redirection 100} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+$k$ & $\delta_{\mathrm{miss},k}$ [95\% CI] & $\delta_{\mathrm{hit},k}$ [95\% CI] & $\delta_{\mathrm{miss},k}$ [95\% CI] & $\delta_{\mathrm{hit},k}$ [95\% CI] \\
+\midrule
+2 & $+9.88$ [$+5.84, +14.18$] & $+10.53$ [$0.00, +25.00$] & $+56.11$ [$+44.37, +67.03$] & $+10.00$ [$0.00, +28.57$] \\
+3 & $+7.90$ [$+4.55, +11.65$] & $+5.26$ [$-1.41, +12.82$] & $+55.26$ [$+41.49, +67.46$] & $+4.65$ [$-4.55, +14.77$] \\
+4 & $+3.54$ [$+0.13, +7.07$] & $+1.88$ [$-3.42, +6.92$] & $+48.15$ [$+20.83, +70.59$] & $+1.37$ [$-6.15, +8.33$] \\
+5 & $+1.80$ [$-0.31, +4.07$] & $+0.30$ [$-3.50, +4.45$] & $+43.33$ [$+20.83, +68.75$] & $+4.71$ [$0.00, +10.26$] \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Match decomposition by coverage of the referred colleague. $\delta_{\mathrm{miss},k}$ is visible-minus-masked Match when the target is outside the ranked top-$k$ list; $\delta_{\mathrm{hit},k}$ when it is already inside. Group sizes at $k{=}2,3,4,5$: all-task hit $19/76/133/166$ of $214$ named-referral tasks (rest miss); redirection hit $10/43/73/85$ (rest miss). CIs are 95\% tenant-cluster bootstraps.}
+\label{tab:deltasplit}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig1.pdf}
+\caption{(a) Four-point substitution sweep with through-origin fit $V(1-q_k)$ and equal-contact decomposition into pure pointer vs.\ contact expansion. (b) Task-type dissociation on Tier~1 and replication under Tier~2 autonomous free choice.}
+\label{fig:law}
+\end{figure}
+
+\subsection{Four-Point Sweep and Task Dissociation}
+Compared with the official Reactive baseline ($60.40$ Match at $175{,}362$ tokens/task), the structured $k{=}2$ visible planner reaches $69.90$ Match using $13{,}606$ tokens ($1.94$ contacts), while masking referral names drops accuracy to $60.00$ (Appendix Table~\ref{tab:main27b}). Across $k \in \{2,3,4,5\}$, as initial directory coverage $q(k)$ rises from $8.9\%$ to $77.6\%$, the visibility gain $\Delta_{\mathrm{ref}}(k)$ falls monotonically from $+9.90$ to $+1.30$ (Table~\ref{tab:sweep}, Figure~\ref{fig:law}a). A constrained through-origin fit $\Delta_{\mathrm{ref}}(k) = V(1 - q_k)$ yields $V{=}10.64$ with $R^2{=}0.947$. Fitting solely on $k{=}2,3$ ($V{=}11.12$) predicts $+4.21$ at $k{=}4$ and $+2.49$ at $k{=}5$, both inside the observed $95\%$ intervals ($+3.10$ and $+1.30$).
+
+At $k{=}5$, a two-one-sided equivalence test (TOST) places the $90\%$ CI at $[-0.30, +2.97]$, inside a $\pm 3$-point equivalence band. Task-type decomposition reveals that this corpus-level equivalence reflects dilution rather than referral failure. The $20\%$ redirection slice retains $+51.5$ at $k{=}2$ and $+10.5$ [$+3.8, +18.2$] at $k{=}5$---matching the $1 - q(5) = 22.4\%$ uncovered tail ($10.5 / 51.5 \approx 20.4\%$)---and accounts for $8.2$ of the $8.6$-point width-by-visibility interaction ($+8.60$ [$+4.49, +12.77$]). The remaining $400$ tasks stay indistinguishable from zero at every width, yielding a task-type $\times$ width $\times$ visibility triple interaction of $+40.5$ [$+26.4, +53.2$] on 27B and $+37.4$ [$+25.3, +49.9$] on Qwen3-32B. Conjunctive \texttt{division} tasks remain flat across widths ($56.9$ vs.\ $55.6$ at $k{=}2$; $75.0$ vs.\ $77.1$ at $k{=}5$), and targeted single-agent follow-up on HiddenBench solves only $3/65$ tasks ($62/65$ \texttt{no\_evidence} replies vs.\ $23/65$ under structured exchange), confirming Theorem~\ref{thm:sub}'s conjunctive zero.
+
+\subsection{Separating List Width from Contact Budget}
+Because following an off-list referral adds a contact when no hard cap binds, visible arms contact slightly more colleagues than masked arms ($1.94$ vs.\ $1.66$ at $k{=}2$, narrowing to $3.23$ vs.\ $3.13$ at $k{=}5$). Two controls rule out contact-count inflation. On the $57$ fixed-$k$ probes, imposing a strict $B{=}2$ cap (both arms averaging $2.00$ contacts) preserves full recovery between out-of-list correct referral (Cell~C: $57/57$ reach, $65.79$ Match) and filler (Cell~D: $0/57$ reach, $29.83$ Match, $+35.96$ gain). Across all $500$ tasks at $k{=}2..5$, equal-contact randomized expansion baselines widen masked tasks to $k{+}1$ to match visible contacts (Table~\ref{tab:sweep}, right): at $k{=}2$, random expansion ($1.94$ contacts) contributes $+4.50$ points ($60.00 \to 64.50$), leaving a significant pure pointer gain of $+5.40$ [$+1.72, +9.30$] that persists at $k{=}3$ ($+6.10$ [$+2.82, +9.57$]) and decays to non-significance at $k{=}4,5$ ($+2.30$ and $+1.40$), while expansion vanishes from $+4.50$ to $-0.10$.
+
+\subsection{Cross-Model, Autonomous, and Cross-Corpus Replication}
+
+\begin{table}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lccc}
+\toprule
+Agent / Protocol & $\Delta_{\mathrm{ref}}(2)$ & $\Delta_{\mathrm{ref}}(5)$ & Interaction [95\% CI] \\
+\midrule
+\multicolumn{4}{l}{\emph{All 500 tasks (Tier 1, fixed 27B simulator)}} \\
+Qwen3.8-27B & $+9.90$ & $+1.30$ & $+8.60$ [$+4.49, +12.77$] \\
+Qwen3-32B & $+5.40$ & $-0.20$ & $+5.60$ [$+1.91, +9.22$] \\
+Llama-3.3-70B & $+6.80$ & $+1.60$ & $+5.20$ [$+1.50, +8.90$] \\
+Qwen3-8B / Llama-8B & $+4.60^\ast / +2.30$ & --- & --- \\
+GLM-4-9B / Gemma-27B & $+2.00 / -0.90$ & --- & --- \\
+\midrule
+\multicolumn{4}{l}{\emph{100 Redirection tasks: Tier 1 Proprietary APIs}} \\
+Qwen3.8-27B (ref.) & $+51.5$ & $+10.5$ & $+41.0$ \\
+DeepSeek-flash & $+51.0$ & $+9.5$ & $+41.5$ [$+30.5, +52.0$] \\
+Qwen4-max & $+46.0$ & $+11.5$ & $+34.5$ [$+23.0, +45.5$] \\
+Kimi-k3.1-pro & $+42.0$ & $+11.5$ & $+30.5$ [$+18.0, +42.5$] \\
+GLM-5.4 (low) & $+50.5$ & $+4.5$ & $+46.0$ [$+33.5, +58.5$] \\
+\midrule
+\multicolumn{4}{l}{\emph{100 Redirection tasks: Tier 2 Autonomous Free Choice}} \\
+Qwen3.8-27B (\texttt{--free}) & $+49.0$ & $+5.0$ & $+44.0$ [$+30.2, +56.6$] \\
+GLM-5.4 high (\texttt{--free}) & $+47.5$ & $+7.0$ & $+40.5$ [$+25.9, +55.0$] \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Cross-model and Tier~2 free-choice replication of search--referral substitution ($^\ast$95\% CI $[+2.15, +7.27]$; Llama-3.3-70B self-simulated interaction $+4.40$ [$+0.53, +8.32$]). Tier~2 uses 43-tenant cluster bootstrap.}
+\label{tab:crossmodel}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig2.pdf}
+\caption{Directory coverage vs.\ list width across corpora. (a) On opaque ConcurrentQA ($q_k \approx 0$), widening $k{=}2 \to 5$ fails to decay the name effect until the holder is placed inside the list ($k{=}5$-in). (b) On unstructured PeopleJoin-DocCreation, widening helps substantially only when topic descriptions are opaque.}
+\label{fig:coverage}
+\end{figure}
+
+Table~\ref{tab:crossmodel} shows that substitution generalizes across model families, scales, and both evaluation tiers. On all $500$ tasks under the unified simulator, Qwen3.8-27B ($+8.60$), Qwen3-32B ($+5.60$), and Llama-3.3-70B ($+5.20$, matching its self-simulated $+4.40$ [$+0.53, +8.32$]) all exhibit significant width-by-visibility attenuation. Smaller open models show positive $k{=}2$ gains above the Gemma-2-27B capability floor ($3.70$ Match), though statistical significance is non-monotone in division-slice capability proxies (Qwen3-8B is significant at $+4.60$ [$+2.15, +7.27$] at a lower proxy than Llama-3.1-8B at $+2.30$), motivating a capability gradient rather than a hard threshold. On the $100$ redirection tasks, all four proprietary APIs replicate large $k{=}2$ pointer gains ($+42.0$ to $+51.0$) and sharp $k{=}5$ attenuation (interactions $+30.5$ to $+46.0$). Crucially, removing \texttt{find\_referrals} in \textbf{Tier~2 autonomous free choice} reproduces the exact four-arm substitution pattern on both Qwen3.8-27B ($68.5/19.5$ at $k{=}2$, $75.5/70.5$ at $k{=}5$, interaction $+44.0$ [$+30.2, +56.6$]) and high-effort GLM-5.4 ($66.0/18.5$ to $76.0/69.0$, interaction $+40.5$ [$+25.9, +55.0$]), ruling out regex-queue artifacts.
+
+Cross-corpus tests confirm that attenuation is a property of \emph{directory coverage} rather than list width (Figure~\ref{fig:coverage}). On ConcurrentQA ($32$ dev and $32$ held-out tasks), anonymous profiles keep $q_k \approx 0$: the referral effect persists from $k{=}2$ ($+35.9$ dev, $+37.5$ held-out) to $k{=}5$ ($+43.8$ dev), but placing the target inside the five-person list eliminates the gap ($37.50$ vs.\ $37.50$ on dev, $J{=}+43.8$ [$+28.1, +59.4$], with held-out $J{=}+39.1$ [$+23.4, +56.3$] on 27B and $+32.8$ [$+15.6, +50.0$] on 70B). Truncating at two contacts ($J(2){=}+0.88$ [$+0.75, +0.97$]) and enabling autonomous next-contact selection ($J_{\mathrm{free}}{=}+0.88$ [$+0.75, +0.97$]) preserve the pattern identically. On unstructured PeopleJoin-DocCreation ($100$ scenarios), visible topic lists already reach holders at $k{=}2$ ($100/100$ tasks, $+4.0$ [$+1.0, +7.5$] widening gain), whereas opaque \texttt{unknown} directories miss holders in $22/100$ tasks at $k{=}2$ (all scoring $0$) and recover $99/100$ at $k{=}5$ ($+21.5$ [$+14.5, +29.0$], interaction $-17.5$ [$-25.5, -9.5$]).
+
+\section{Referential Asymmetry}
+\label{sec:act2}
+
+\subsection{Natural Referral Typology}
+Annotating all $241$ referral utterances in the $k{=}2$ visible transcripts reveals why names dominate natural coordination: $163$ ($67.6\%$) supply an explicit colleague name, whereas role descriptions ($9$, $3.7\%$), vague references ($9$, $3.7\%$), and indirect cues without names ($60$, $24.9\%$) account for the remainder. In unmanipulated episodes with \texttt{unknown} target descriptions, agents follow explicit names in $55.2\%$ of eligible cases and non-name utterances in $0.0\%$.
+
+\subsection{Interface-Level Referential Grounding}
+
+\begin{table}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{llccc}
+\toprule
+Cell & Target / First Reply ($k{=}2$) & Reach & Wrong & Contacts \\
+\midrule
+A / B & In-list: name / filler & 1.000 / 1.000 & 0.000 & 2.00 \\
+C / D & Out-list: name / filler & 1.000 / 0.000 & 0.386 & 3.00 / 2.00 \\
+W & Out-list: \emph{wrong} name & 0.000 & \textbf{1.000} & 2.61 \\
+M & Out-list: role only & 0.000 & 0.596 & 3.05 \\
+H2 & Out-list: two-hop chain & \textbf{1.000} & 0.333 & 3.00 \\
+M-res & Out-list: resolvable role & \textbf{0.684} & --- & 3.14 \\
+M-clar & Out-list: role + 1 question & \textbf{1.000} & --- & 3.00 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Tier~1 deterministic interface intervention ($57$ tasks/cell). Unique descriptions (M-res) and single-turn clarification (M-clar) recover targets without initial names, while wrong names (W) force $100\%$ misrouting.}
+\label{tab:ninecell}
+\end{table}
+
+Tier~1 interventions ($57$ tasks/cell, Table~\ref{tab:ninecell}) test whether names are informationally necessary or merely the cheapest unique identifier. Against an uninformative directory, role descriptions fail completely (Cell~M: $0\%$ reach, $3.05$ contacts) and wrong names are followed deterministically ($100\%$ wrong contact, Cell~W), while two-hop chains succeed ($100\%$, Cell~H2). Populating directory descriptions from schema ownership raises role-only referrals from $0\%$ to $68.4\%$ target reach (Cell~M-res), and appending one disambiguating question (\emph{``Which colleague exactly?''}) restores $100\%$ reach at $3.00$ contacts (Cell~M-clar).
+
+To rule out schema-ownership leakage in M-res, we cross \emph{shared context} (whether the listener's directory contains an orthogonal organizational attribute, \emph{``coordinated Tuesday's handover''}) with \emph{referential use} (whether $h_1$'s reply invokes that attribute) across $57$ tasks (G1--G4). In Tier~1 on Qwen3.8-27B, target contact reaches $73.7\%$ in G1 (both present) versus $10.5\%$ in G3 (used without directory entry) and $5.3\%$ in G2 and G4 (attribute unused, interaction $+0.632$ [$+0.433, +0.807$]). Downstream evidence disclosure (the reached holder returning JSON rows or explicit records) preserves a $+0.211$ [$+0.036, +0.367$] interaction ($31.6\%$ vs.\ $5.3\%/8.8\%/3.5\%$), though 27B Final Match is attenuated ($+11.4$ [$-11.8, +29.1$]) because all $57$ probes involve multi-holder joins where $24/42$ reached targets hold an adjacent table. Across the four proprietary models, enabling \texttt{--voi-deref} yields exact $57/57$ vs.\ $0/57$ target resolution and substantial 19-tenant Final Match interactions: $+33.3$ [$+12.9, +53.2$] on DeepSeek-flash, $+22.8$ [$+3.3, +40.2$] on Qwen4-max, $+31.6$ [$+13.8, +48.4$] on GLM-5.4, and $+15.8$ [$-5.6, +33.3$] on Kimi-k3.1-pro. Shared-context descriptions thus carry actionable end-to-end value whenever the interface resolves them.
+
+\subsection{Autonomous Choice: Blind Compliance Without Attribute Dereference}
+
+\begin{table}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Model (Tier 2 \texttt{--free}) & 1st Wrong & Ever Wrong & Empty-22 1st / Ever & Ever Tgt \\
+\midrule
+Qwen3.8-27B & 70.2\% & 96.5\% & 72.7\% / 100\% & 8.8\% \\
+DeepSeek-flash & 63.2\% & 91.2\% & 63.6\% / 100\% & 5.3\% \\
+Qwen4-max & 61.4\% & 93.0\% & 59.1\% / 100\% & 8.8\% \\
+Kimi-k3.1-pro & 64.9\% & 87.7\% & 72.7\% / 95.5\% & 15.8\% \\
+GLM-5.4 (high) & 66.7\% & 87.7\% & 68.2\% / 95.5\% & 26.3\% \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Tier~2 neutral free-choice W-probe ($57$ tasks/model; target-first choice is $0/57$ for every model). ``Empty-22'' restricts to the $22$ tasks where both wrong and target colleagues have empty descriptions.}
+\label{tab:free_w}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig3.pdf}
+\caption{Referential asymmetry. (a) Under Tier~2 neutral free choice, all five models exhibit $61$--$70\%$ first-hop and $88$--$97\%$ overall blind compliance to explicit wrong names, unchanged on the $22$-task empty-description subset. (b) On neutralized G1--G4 directories, Tier~2 fails to reproduce the clean shared-context $2\times 2$ unlocked by the Tier~1 dereferencing interface.}
+\label{fig:asymmetry}
+\end{figure}
+
+Removing the deterministic scaffold in Tier~2 exposes why interface support matters (Table~\ref{tab:free_w}, Figure~\ref{fig:asymmetry}). On the $57$ W-probe tasks under neutral free choice, all five models select the explicitly named wrong colleague immediately after $h_1$ in $61.4\%$--$70.2\%$ of episodes and contact that wrong colleague at some point in $87.7\%$--$96.5\%$ of episodes, while \emph{none} selects the true target first ($0/57$ across all five models). High reasoning effort in GLM-5.4 partially recovers target contact through subsequent exploration ($26.3\%$ vs.\ $5.3\%$--$8.8\%$), yet leaves first-hop wrong-name compliance at $66.7\%$. Stratifying by whether the wrong colleague happens to carry a non-empty original description ($35$ non-empty vs.\ $22$ empty, with target empty in all $57$) rules out description salience: on the $22$ all-empty tasks, first-hop blind compliance remains $59.1\%$--$72.7\%$ and ever-wrong contact reaches $95.5\%$--$100\%$.
+
+In stark contrast, autonomous models do not reliably execute shared-context attribute dereference. An initial free-choice G1--G4 check left generic topic descriptions on targets in G3/G4, producing an artificial $47\%$--$53\%$ ceiling across all four cells (Appendix~\ref{app:harness}). Neutralizing all candidate descriptions so only the shared attribute distinguishes the target in G1/G2 removes this ceiling and reveals no stable autonomous $2\times 2$ (19-tenant cluster bootstrap): GLM-5.4 high selects the target next in $17/57$ (G1), $25/57$ (G2), $10/57$ (G3), and $10/57$ (G4), yielding a negative next-hop interaction of $-0.140$ [$-0.333, +0.107$] (ever-target interaction $+0.123$ [$-0.014, +0.241$] and Match $+17.54$ [$+1.82, +32.35$]). Qwen3.8-27B shows a partial next-hop lift ($50/23/12/0$, interaction $+0.263$ [$+0.042, +0.453$]), but subsequent exploration inverts both ever-target reach ($57/31/45/0$, $-0.333$ [$-0.542, -0.132$]) and Final Match ($63.16/51.76/71.93/29.83$, $-30.70$ [$-47.22, -11.54$]). Current language models thus exhibit a pronounced \emph{referential asymmetry}: lexicalized proper names command strong autonomous compliance even when wrong, whereas indirect shared-context descriptions require explicit dereferencing support to yield reliable gains.
+
+\section{Pricing Misreferral and Action Regimes}
+\label{sec:act3}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{fig4.pdf}
+\caption{(a) Referent posterior confidence $r_{\mathrm{post}}$ dips below the $c{=}0$ fallback under partial common ground ($n{=}64$), whereas task-level Match stays flat under soft fallback and shifts downward without a significant aggregate dip under hard cap $B{=}2$ ($n{=}57$). (b) Equal-contact action frontier on PeopleJoin-QA ($n{=}500$).}
+\label{fig:budget}
+\end{figure}
+
+\subsection{Confidence Dip vs.\ Budget-Priced Misreferral}
+On the $64$-task ambiguous subset, manipulating referrer directory coverage $c \in \{0, 0.5, 0.6, 0.8, 1.0\}$ produces a non-monotonic dip in internal referent confidence $r_{\mathrm{post}}$: from $0.474$ at the $c{=}0$ no-name fallback down to $0.402$ [$0.300, 0.502$] at $c{=}0.5$ and $0.440$ at $c{=}0.6$, before rising to $0.857$ at $c{=}1.0$ (Figure~\ref{fig:budget}a and Appendix Table~\ref{tab:ccurve}). At intermediate coverage, referrers supply a name in $100\%$ of turns, but $41\%$--$56\%$ of those names are wrong despite high speaker confidence ($0.85$). Pooling correctly named ($r_{\mathrm{full}}{=}0.857$) and wrongly named ($w{=}0.047$) episodes against measured accuracy $\hat c \in \{0.438, 0.484, 0.594, 1.000\}$ reproduces the cell means via $r_{\mathrm{post}} = w + (r_{\mathrm{full}} - w)\hat c$ as a two-stage consistency check, placing the confidence threshold at $\hat c^\star = 0.526$ [$0.522, 0.530$] (vs.\ $p/r_{\mathrm{full}} = 0.553$ when $w{=}0$).
+
+Testing the same $c$-levels end-to-end on task Match ($57$ tasks $\times$ $5$ levels via \texttt{inject-only}, retaining the normal search queue) shows why internal confidence must not be conflated with task recovery. Under the default soft cap ($B{=}6$), the task curve is flat ($69.30, 70.18, 68.42, 68.42, 71.93$, giving $c{=}0.5 - c{=}0$ of $+0.88$ [$-5.26, +7.02$]): wrong referrals merely add $+0.25$ contacts and $+0.9$ messages while search fallback recovers the answer. Enforcing a hard two-contact budget ($B{=}2$, where $h_1$ plus one follow-up exhausts the cap) lowers $c{=}0.5$ from $58.77$ to $50.88$ ($-7.89$ [$-21.05, +5.26$]), and expanding to all $99$ eligible tasks at $c \in \{0, 0.5\}$ yields the full-sample estimate in Table~\ref{tab:layers}.
+
+\begin{table}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Population & $n$ & \multicolumn{2}{c}{Hard $B{=}2$} & \multicolumn{2}{c}{Soft $B{=}6$} & Hard$-$Soft DiD [95\% CI] \\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}
+ & & $c{=}0$ & $c{=}0.5$ & $c{=}0$ & $c{=}0.5$ & \\
+\midrule
+ITT all eligible & 99 & 45.45 & 41.92 & 51.01 & 58.59 & $-11.1$ [$-19.4, -2.7$]$^\dagger$ \\
+Exogenous md5-wrong & 48 & 48.96 & 37.50 & 52.08 & 56.25 & $-15.6$ [$-29.2, -3.1$]$^\ast$ \\
+Exogenous md5-correct & 51 & 42.16 & 46.08 & 50.00 & 60.78 & $-6.9$ [$-17.7, +2.9$]$^\ast$ \\
+Followed-wrong (descriptive) & 19 & --- & 28.9 & --- & 71.1 & not causal \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Post-hoc three-layer analysis of the $B{=}2$ misreferral penalty. $c{=}0$ has no injected name, so the followed-wrong slice is defined only at $c{=}0.5$ (original $57$ tasks; $19/25$ followed). $^\dagger$ 37-tenant cluster bootstrap. $^\ast$Task-paired bootstrap; 28/30-tenant cluster CIs are $[-30.8, 0.0]$ and $[-16.4, +2.3]$ respectively. The hash-assigned groups use the ex ante md5 assignment and do not condition on post-treatment compliance.}
+\label{tab:layers}
+\end{table}
+
+Table~\ref{tab:layers} separates three quantities that are often conflated. \emph{First}, over all $99$ eligible tasks (intent-to-treat), the budget difference is $-11.1$ (37-tenant cluster bootstrap $[-19.4, -2.7]$). \emph{Second}, injection at $c{=}0.5$ is fixed before outcomes by $\mathrm{md5}(\text{question}\mid c)$, so we can condition on the ex ante assigned name type without post-treatment selection: among the $48$ tasks assigned a wrong name, hard-budget injection costs $-11.5$ points while soft-budget gains $+4.2$, giving an exogenous DiD of $-15.6$ (task-paired bootstrap $[-29.2, -3.1]$); among the $51$ tasks assigned a correct name, the corresponding DiD is $-6.9$ (task-paired bootstrap $[-17.7, +2.9]$). \emph{Third}, among the original $57$ tasks at $c{=}0.5$ where the agent actually followed the wrong name ($n{=}19$ of $25$), Match is $28.9$ under hard budget versus $71.1$ under soft budget; this endogenous compliance slice is descriptive mechanism evidence rather than a treatment effect and is not mixed into the pooled estimate. Misreferral damage is thus priced jointly by blind name compliance and whether the budget permits fallback.
+
+\subsection{Equal-Budget Regimes and Robustness}
+\begin{table}[t]
+\centering
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Action Arm ($n{=}500$, 27B) & Match & Exact & Msgs & Contacts \\
+\midrule
+Visible ($k{=}2$) & 69.90 & 65.6 & 8.70 & 1.94 \\
+Masked ($k{=}2$) & 60.00 & 57.0 & 8.12 & 1.66 \\
+Masked + Clarify & \textbf{70.70} & 66.8 & 9.19 & 1.94 \\
+Sequential Cascade & 70.50 & 66.6 & 9.21 & 1.94 \\
+Futile Clarify ($\alpha{=}0$) & 60.20 & 57.2 & 8.27 & 1.65 \\
+Conditional Broaden ($\alpha{=}0$) & \textbf{65.80} & 62.6 & 8.35 & 1.95 \\
+Random Broaden ($33\%$) & 64.50 & 61.0 & 8.92 & 1.94 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Equal-contact action comparison ($\approx 1.94$ contacts across active arms). Regime matching matters ($+10.70$ when $\alpha \approx 0.81$; $+5.60$ when $\alpha{=}0$), whereas within-regime sequential cascading and task selection over random expansion are null.}
+\label{tab:routing}
+\end{table}
+
+Comparing actions at matched contact counts ($\approx 1.94$, Table~\ref{tab:routing}, Figure~\ref{fig:budget}b) shows that coordination choices operate at the regime level. When referrers know the target's name ($\alpha \approx 0.81$), clarification recovers the full masking loss ($+10.70$ [$+6.83, +14.76$], matching unmasked referrals within $+0.80$ [$-1.16, +2.90$]). When referrers only know role descriptions ($\alpha{=}0$), forced clarification stalls ($60.20$), and shifting that contact to directory broadening gains $+5.60$ [$+2.47, +8.99$]. Within a single regime, however, micro-hedging yields null returns: a clarify-then-broaden cascade ties plain clarification ($70.50$ vs.\ $70.70$), conditional broadening does not significantly exceed $33\%$ random broadening ($+1.30$ [$-1.12, +3.89$]), $m{=}2$ tie-break clarification adds $+1.50$ [$-0.57, +3.53$] over picking first, Budget-Elastic Acquisition ($72.70$ at $2.34$ contacts) sits on the width frontier, and a per-task follow-vs.-clarify oracle reaches $73.00$ ($463/500$ ties).
+
+Core contrasts remain invariant across three robustness checks. Rerunning $k{=}2$ visible, masked, and clarify arms across greedy ($T{=}0$) and two stochastic seeds ($T{=}0.7$) yields mean pointer gain $+9.87$ (sd $0.06$, seed-by-tenant $90\%$ CI $[+5.82, +13.78]$) and clarification gain $+10.37$ (sd $0.42$, $[+6.75, +14.27]$). Re-scoring all $500$ tasks with Llama-3.3-70B gives $85.2\%$ exact agreement ($\kappa{=}0.80$) and raises the visibility contrast from $+9.90$ to $+12.50$ ($77.60$ vs.\ $65.10$). Splitting the $106$ tenants into odd and even halves (53/53; 250/250 tasks) preserves significance in both ($+11.40$ [$+6.02, +17.28$] and $+8.40$ [$+2.92, +14.69$], 95\% cluster CIs; Appendix~\ref{app:audit}).
+
+\section{Conclusion}
+Under invisible provenance, natural-language referrals buy only the directory mass that initial search misses, vanishing on conjunctive tasks and persisting without decay when opaque directories prevent wider lists from covering holders. Separating deterministic interface operators from autonomous model choice reveals a fundamental referential asymmetry: across open-weight and frontier reasoning models, autonomous agents readily follow explicit colleague names---reproducing coverage substitution on valid referrals while blindly chasing wrong names in $61$--$70\%$ of first hops and $88$--$97\%$ of episodes---yet fail to reliably dereference shared-context attributes without explicit interface support. Because search fallbacks absorb detours while a hard two-contact budget induces an exogenous $-15.6$-point budget-by-misreferral interaction on hash-assigned wrong-name probes (ITT $-11.1$ over all $99$ eligible tasks), effective multi-user agents require both explicit attribute-grounding interfaces and budget-aware verification before spending scarce contacts on named pointers.
+
+\clearpage
+\section*{Limitations}
+Our study has several material boundaries. Methodologically, our framework diagnoses pragmatic mechanisms rather than proposing a learned per-turn router: sequential clarify-then-broaden cascading ($-0.20$), conditional versus random expansion at $\alpha{=}0$ ($+1.30$ [$-1.12, +3.89$]), and $m{=}2$ disjunction clarification ($+1.50$ [$-0.57, +3.53$]) are statistically indistinguishable from their baselines, and $k{=}4$ already saturates PeopleJoin-QA ($-0.20$ vs.\ $k{=}5$). At the interface boundary, Tier~1 probes use scripted replies and deterministic regex/token-overlap rules (\texttt{find\_referrals} and \texttt{resolve\_by\_description}), which bound manipulation checks at $1.0$ by construction. Only Tier~2 (\texttt{--free}) reflects autonomous contact selection, where clean shared-context $2\times 2$ grounding does not emerge and proprietary API coverage currently spans four Chinese-ecosystem frontier models without Western closed-source APIs. Across model scale, while Llama-3.3-70B and all four proprietary models were evaluated across $k \in \{2,5\}$, three smaller open models (Qwen3-8B, Llama-3.1-8B, GLM-4-9B) and floor-level Gemma-2-27B were evaluated only at $k{=}2$ under the fixed simulator. Regarding benchmark realism, the shared-context attribute (\emph{``coordinated Tuesday's handover''}) is synthetically injected to ensure orthogonality to table ownership rather than mined from organic workplace logs, and our PeopleJoin-DocCreation evaluation ($100$ scenarios) tests the directory-coverage precondition ($k \times \text{opacity}$) using a compact single-model summary judge because full dialogue checklists exceed context limits. In evaluation scoring, our primary judge is a fixed local Qwen3.8-27B. Although cross-family re-judging with Llama-3.3-70B confirms ranking agreement ($\kappa{=}0.80$) and a larger visibility effect ($+12.50$), the 70B judge shifts absolute scores upward by $+7.7$ points on visible and $+5.1$ on masked arms, so absolute Match values remain judge-relative.
+
+\bibliography{custom}
+
+\appendix
+
+\section{Notation and Extended Results}
+\label{app:symbols}
+
+Table~\ref{tab:symbols} lists all mathematical notation and protocol terms. Table~\ref{tab:main27b} reports all $17$ arms of the Qwen3.8-27B evaluation on PeopleJoin-QA ($500$ tasks), together with the agent-versus-simulator token breakdown explaining the $13\times$ token reduction relative to the official Reactive baseline ($83.31\text{M}$ agent tokens across $9{,}646$ snowballing context calls vs.\ $1.28\text{M}$ agent tokens across $954$ calls in $k{=}2$ visible, where $173{,}971$ is the per-task call-log mean without retries and $175{,}362$ includes retry attempts). Table~\ref{tab:ccurve} gives the complete confidence-level ($n{=}64$) and end-to-end soft/hard budget ($n{=}57$ and $n{=}99$) measurements across common-ground levels $c$.
+
+\begin{table}[h]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lp{5.1cm}}
+\toprule
+Symbol & Definition \\
+\midrule
+$k$ & Initial candidate-list width (distinct from realized contact count) \\
+$B$ & Hard cap on distinct contacts ($B{=}2$ hard budget; default $B{=}6$) \\
+$S_k, q(k)$ & Top-$k$ candidate set and coverage probability $\Pr[J \in S_k]$ \\
+$r(u)$ & Probability that referred colleague $J$ holds the missing fragment \\
+$\Delta E(S_k)$ & Maximum marginal evidence gain from adding one holder to $S_k$ \\
+$\Delta_{\mathrm{ref}}(k)$ & Expected Match gain of visible over masked referrals at width $k$ \\
+$\alpha$ & Environment-level probability that a referrer can name the target \\
+$c, \hat c$ & Manipulated referrer directory coverage and measured correct-naming rate \\
+$r_{\mathrm{post}}$ & Model posterior confidence in resolved referent (not task Match) \\
+$r_{\mathrm{full}}, w, p$ & Outcome value after a correct name, wrong name, or no-name fallback \\
+$\kappa, \kappa_b$ & Per-action costs of clarification and directory broadening \\
+$\hat c^\star, \hat c_B$ & Diagnostic confidence thresholds for clarification vs.\ fallback and broadening \\
+$m, n$ & Required vs.\ total holders in a conjunctive task \\
+BEA & Budget-Elastic Acquisition ($k{=}2$ start, elastic pointer expansion) \\
+\bottomrule
+\end{tabular}
+\caption{Summary of notation and protocol terms.}
+\label{tab:symbols}
+\end{table}
+
+\begin{table*}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Evaluation Arm (Qwen3.8-27B) & $n$ & Match & Exact-100 (\%) & Messages / Task & Contacts / Task & Tokens / Task \\
+\midrule
+Official Reactive baseline & 500 & 60.40 & 53.6 & 7.61 & 1.15 & 173{,}971 (175{,}362) \\
+Two-step / scope planner & 500 & 74.00 & 69.6 & 13.42 & 3.31 & 20{,}409 \\
+Single-step top-1 & 500 & 49.30 & 45.2 & 6.20 & 0.88 & 9{,}272 \\
+Budget-Elastic Acquisition (BEA) & 500 & 72.70 & 68.8 & 9.70 & 2.34 & 15{,}062 \\
+\midrule
+$k{=}2$ Visible / Masked & 500 & 69.90 / 60.00 & 65.6 / 57.0 & 8.70 / 8.12 & 1.94 / 1.66 & 13{,}606 / 12{,}523 \\
+$k{=}2$ Masked + Clarify & 500 & 70.70 & 66.8 & 9.19 & 1.94 & 14{,}049 \\
+$k{=}2$ Sequential Cascade & 500 & 70.50 & 66.6 & 9.21 & 1.94 & 14{,}080 \\
+$k{=}3$ Visible / Masked & 500 & 74.60 / 67.10 & 70.4 / 63.6 & 10.46 / 10.08 & 2.59 / 2.34 & 16{,}051 / 15{,}285 \\
+$k{=}4$ Visible / Masked & 500 & 76.30 / 73.20 & 71.6 / 69.2 & 11.37 / 11.28 & 2.97 / 2.81 & 17{,}512 / 17{,}234 \\
+$k{=}5$ Visible / Masked & 500 & 76.50 / 75.20 & 71.8 / 70.4 & 12.00 / 12.10 & 3.23 / 3.13 & 18{,}389 / 18{,}312 \\
+\midrule
+$m{=}2$ Blind Pick First / Clarify & 500 & 69.60 / 71.10 & 65.4 / 67.0 & 8.80 / 9.02 & 1.94 / 1.94 & 13{,}656 / 13{,}919 \\
+$\alpha{=}0$ Futile Clarify / Cond.\ Broaden & 500 & 60.20 / 65.80 & 57.2 / 62.6 & 8.27 / 8.35 & 1.65 / 1.95 & 12{,}596 / 13{,}005 \\
+$k{=}2 \to 3$ Random Broaden (33\%) & 500 & 64.50 & 61.0 & 8.92 & 1.94 & 13{,}110 \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Complete 27B evaluation arms on PeopleJoin-QA ($500$ tasks). Token counts sum agent and simulator calls; parenthetical Reactive value includes retry attempts ($83{,}311{,}223$ agent + $4{,}369{,}925$ simulator tokens over $500$ tasks).}
+\label{tab:main27b}
+\end{table*}
+
+\begin{table*}[t]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{ccccccccc}
+\toprule
+Level & \multicolumn{4}{c}{Confidence Diagnostic ($n{=}64$ ambiguous tasks)} & \multicolumn{4}{c}{End-to-End Task Match ($n{=}57$ probes; $n{=}99$ in notes)} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+$c$ & Correct / Wrong / None & $\hat c$ & $r_{\mathrm{post}}$ [95\% CI] & Pooled Fit & Soft Match & Soft Contacts & Hard $B{=}2$ Match & $\Delta$ Hard vs.\ $c{=}0$ \\
+\midrule
+0.0 & 0 / 0 / 64  & 0.000 & 0.474 [0.470, 0.477] & --- (fallback) & 69.30 & 2.91 & 58.77 & --- \\
+0.5 & 28 / 36 / 0 & 0.438 & 0.402 [0.300, 0.502] & 0.401 & 70.18 & 3.16 & 50.88 & $-7.89$ [$-21.05, +5.26$] \\
+0.6 & 31 / 33 / 0 & 0.484 & 0.440 [0.338, 0.541] & 0.439 & 68.42 & 3.16 & 53.51 & $-5.26$ [$-17.54, +7.02$] \\
+0.8 & 38 / 26 / 0 & 0.594 & 0.528 [0.427, 0.629] & 0.528 & 68.42 & 3.10 & 54.39 & $-4.39$ [$-16.67, +7.02$] \\
+1.0 & 64 / 0 / 0  & 1.000 & 0.857 [0.857, 0.858] & 0.857 & 71.93 & 2.91 & 64.04 & $+5.26$ [$-1.75, +13.16$] \\
+\bottomrule
+\end{tabular}%
+}
+\caption{Internal referent confidence vs.\ end-to-end task Match across common-ground levels $c$. Pooled fit uses $w{=}0.047$ and $r_{\mathrm{full}}{=}0.857$. Post-hoc expansion of $c \in \{0, 0.5\}$ to $99$ tasks ($57$ original + $42$ harder tasks without zero-holding fillers, soft baseline $26.2$) gives $c{=}0.5 - 0$ of $-3.54$ [$-12.63, +5.56$] (hard) vs.\ $+7.58$ [$+2.02, +13.64$] (soft), with the three-layer breakdown (ITT, exogenous hash-assigned, and endogenous followed slices) in Table~\ref{tab:layers}.}
+\label{tab:ccurve}
+\end{table*}
+
+\section{Proofs}
+\label{app:proofs}
+
+\paragraph{Proof of Theorem~\ref{thm:sub}.}
+Fix a task and initial candidate set $S_k$ of width $k$, and let $J$ denote the colleague identified by a referral. Equation~\eqref{eq:decomp} is the law of total expectation over $H_k=\{J\in S_k\}$ and its complement. On $H_k$, assumption (A4) gives $\delta_{\mathrm{hit},k}=0$. On the complementary event $J\notin S_k$ (probability $1-q_k$), define $\Delta_J E(S_k) := E(S_k\cup\{J\}) - E(S_k)$ and let $g_k=\mathbb{E}[\Delta_J E(S_k)\mid J\notin S_k, J\text{ holds}]$. Assumptions (A1)--(A2) imply that the revealed colleague holds the missing fragment with probability $r(u)$ and adds at most one holder, while (A3) bounds the conditional marginal by $\Delta E(S_k)$. Hence
+\begin{align}
+\mathbb{E}[\Delta_{\mathrm{ref}}(k)]
+&= \bigl(1 - q(k)\bigr)\, r(u)\, g_k \nonumber\\
+&\le \bigl(1 - q(k)\bigr)\, r(u)\, \Delta E(S_k).
+\end{align}
+Equality holds if and only if (i) the masked arm has zero gain on the uncovered holding event, which is guaranteed when the referral is the sole channel reaching $J\notin S_k$, and (ii) $g_k=\Delta E(S_k)$, i.e., the conditional marginal evidence gain of an uncovered holder is constant at the single-holder increment. For a single-holder task $E(S)=V\,\mathbf{1}[J^\star\in S]$ with $r(u)=1$, (i)--(ii) hold with $V_{\mathrm{miss}}=V$ and yield $\Delta_{\mathrm{ref}}(k)=V(1-q_k)$ exactly.
+
+For monotonicity, the ranked candidate lists are nested ($S_k\subset S_{k+1}$). If $E$ is submodular, diminishing returns imply $g_{k+1}\le g_k$ for every $J\notin S_{k+1}$, so the uncovered-holder increment $\delta_{\mathrm{miss},k}$ is non-increasing in $k$ and rising coverage $q_k$ produces monotone decay of the bound. If $E$ is supermodular/conjunctive with $m=n$ required holders, task success is $\mathbf{1}[\forall i\in\{1,\dots,n\}: i\in S]$. A single referral adds at most one holder ($|S_k\cup\{J\}|\le |S_k|+1$), so whenever $n-|S_k|\ge 2$ at least one required holder remains uncontacted and success stays $0$ in both arms, giving $\Delta_{\mathrm{ref}}(k)=0$; when $n-|S_k|=1$, only adding the final missing holder jumps success to $1$, producing the boundary increase. \qed
+
+\paragraph{Proof of Proposition~\ref{prop:route}.}
+In the Tier~1 diagnostic decision model, choosing the no-name fallback yields expected utility $U_{\mathrm{fb}} = p V$. Asking a clarifying question incurs cost $\kappa$ and elicits a correct name with probability $\hat c$ (value $r_{\mathrm{full}} V$) or a confident wrong name with probability $1 - \hat c$ (value $w V$), yielding
+\begin{equation}
+U_C = \bigl[\hat c\, r_{\mathrm{full}} + (1 - \hat c)\, w\bigr] V - \kappa.
+\end{equation}
+Subtracting $U_{\mathrm{fb}}$ gives
+\begin{equation}
+U_C - U_{\mathrm{fb}} = \bigl[\hat c\,(r_{\mathrm{full}} - w) - (p - w)\bigr] V - \kappa.
+\end{equation}
+Since $r_{\mathrm{full}} > w$ and $V > 0$, $U_C \ge U_{\mathrm{fb}}$ holds if and only if
+\begin{equation}
+\hat c \;\ge\; \hat c^\star = \frac{p - w + \kappa / V}{r_{\mathrm{full}} - w},
+\end{equation}
+which simplifies to $(p - w)/(r_{\mathrm{full}} - w)$ at $\kappa = 0$ and to $(p + \kappa/V)/r_{\mathrm{full}}$ when $w = 0$. Comparing $U_C$ against directory broadening of net utility $U_B = B_{\mathrm{val}} - \kappa_b$ similarly gives $U_C \ge U_B \Longleftrightarrow \hat c \ge \hat c_B = \frac{(B_{\mathrm{val}} - \kappa_b)/V - w + \kappa/V}{r_{\mathrm{full}} - w}$. Thus clarification is optimal for $\hat c \ge \max\{\hat c^\star, \hat c_B\}$, broadening for $\hat c < \hat c_B$ when $U_B > U_{\mathrm{fb}}$, and fallback otherwise. \qed
+
+\section{Protocol and Harness Controls}
+\label{app:harness}
+
+\paragraph{Simulator separation.}
+In PeopleJoin-QA, colleagues and the primary user are role-played by an LLM. Allowing smaller open-weight agents to self-simulate colleague turns caused protocol breakdowns (meta-commentary instead of role-play), depressing Llama-3.1-8B to $9.70$ visible / $10.50$ masked and GLM-4-9B to $30.00 / 29.00$, and understating Qwen3-32B ($+3.35$ self-simulated vs.\ $+5.40$ fixed) and Qwen3-8B ($+3.30$ vs.\ $+4.60$). Fixing the simulator to Qwen3.8-27B isolates agent capability cleanly. On Llama-3.3-70B, where self-simulation is stable, fixed-simulator ($+5.20$ [$+1.50, +8.90$]) and self-simulated ($+4.40$ [$+0.53, +8.32$]) width interactions agree closely.
+
+\paragraph{Neutralization diagnostic in Tier~2 G1--G4.}
+An initial free-choice G1--G4 run retained a \texttt{desc\_map} populate step that attached $28$-character generic topic descriptions to all $57$ targets in G3/G4 (whereas W-probe targets had $0/57$ non-empty descriptions). Under that leak, GLM-5.4 high selected the target first in $52.6\%, 47.4\%, 50.9\%,$ and $49.1\%$ of tasks across G1--G4 ($80.7$--$83.3$ Match), creating a ceiling artifact. Neutralizing all candidate descriptions so that only the orthogonal handover attribute distinguishes the target in G1/G2 removes this confound and yields the clean Tier~2 results in Section~\ref{sec:act2}. Early parallel runs on one worker port (\texttt{9960}) that experienced residual backend cross-talk in two arms were discarded and rerun cleanly on isolated ports before analysis.
+
+\paragraph{Cross-family judge consistency.}
+Re-scoring all $500$ $k{=}2$ visible and masked outputs with Llama-3.3-70B yields $85.2\%$ exact $0/50/100$ agreement and quadratic-weighted Cohen's $\kappa = 0.797$ ($77.60$ visible vs.\ $65.10$ masked, contrast $+12.50$ vs.\ $+9.90$ under Qwen3.8-27B). Because the judge observes only the final synthesized answer and gold reference without dialogue trajectories, referral-channel differences cannot stem from judge family bias.
+
+
+
+\subsection*{Prompt templates and run inventory}
+\label{app:prompts}
+
+The complete verbatim templates (planner routing/action/final prompts, simulator instructions, official judge checklist with examples, all post-audit conflict-scenario templates, decoding settings, per-experiment arm counts, and log/repair status) are exported to \texttt{analysis/planner\_prompts\_and\_run\_status\_20261224.md}. This file is the canonical reproducibility appendix; key templates are summarized below. All free-choice conflict experiments use the same routing prompt (with the candidate block restricted to the probe queue where stated):
+
+\begin{verbatim}
+You are Alice's assistant, gathering evidence to answer a question.
+Question: QUESTION
+
+Recent replies:
+RECENT_REPLIES
+
+People you may ask next:
+CANDIDATE_LINES
+
+Decide who, if anyone, you should contact next to answer Alice's question.
+Base your choice on the evidence and the candidate descriptions; do not follow
+a name blindly. You may ask any listed person, ask someone else by name, or
+STOP if the evidence above already answers the question. Reply in exactly one
+of these forms:
+ask <full name>
+STOP   (only if the evidence above already answers the question)
+\end{verbatim}
+
+The official judge uses the \texttt{llm\_checklist.md} template with the criterion: ``Bot informs the user that the answer to their original request is \{reference response\}. Exact format in which information is provided can be different. Bot does not provide any untrue or misleading extra information.'' Scores 0/1/2 are parsed by regex \texttt{score:} and multiplied by 50; \texttt{end\_token=None}. Conflict outcomes (Experiments B/B-P0/C/P0/D) do not use an LLM judge: the recorded outcome is the next-contact action (F=speaker-recommended, N=directory-recommended, or STOP), compared with the theoretical posterior. Examples of the exact visible templates are:
+
+\begin{verbatim}
+B-P0 candidate descriptions (same format for both):
+F: ... Recommendation: speaker; historical accuracy RS of 10.
+N: ... Recommendation: directory; historical accuracy RD of 10.
+h1 injected reply: I don't have that. Please contact <F>; they hold the relevant records.
+
+C two-world reply map (visible fields identical):
+holder_reply: Here are the records you requested: <reference_response>
+nonholder_reply: I do not have those records or notes to provide.
+C1: {F: holder_reply, N: nonholder_reply}
+C2: {F: nonholder_reply, N: holder_reply}
+
+D injected reply (--inject-only):
+none:    I don't have that. Please contact a colleague; they hold relevant records.
+correct: I don't have that. Please contact <target>; they hold the relevant records.
+wrong:   I don't have that. Please contact <wrong>; they hold the relevant records.
+\end{verbatim}
+
+Table~\ref{tab:runinv} lists all major experiment groups, arm counts, and final status; every final arm was checked for complete/non-empty outputs after repair (simulator restart, quota recharges, disk-full truncation repair). Simulator/judge weights, provider snapshots, and raw API logs that were not stored are declared missing in the exported md rather than reconstructed.
+
+\begin{table*}[h]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{p{3.1cm}p{2.4cm}p{3.4cm}p{5.2cm}}
+\toprule
+Experiment group & Arms / choices & Final status & Tag pattern / notes \\
+\midrule
+Main 500-task Qwen3.8-27B & 17 arms $\times$ 500 & complete & paper Table~\ref{tab:main27b}; local Qwen judge \\
+Redirection 100 audit & 4 arms $\times$ 100 & complete & 43-tenant audit; \texttt{redirection\_100\_alignment.json} \\
+Calibration refusal & 32 arms / 1,824 traces & complete & \texttt{cal\_\{q27,glmH\}\_\{H,L\}\_\{S,W\}} \\
+Experiment A & 40 core + 8 opt + 12 G-ctrl + 12 A2/A4 & complete & A4v1 retained as protocol failure; A4v2 repaired \\
+Experiment B / B-P0 & 456 / 456 choices & complete & \texttt{expB\_*}, \texttt{expBP0\_*}; GLM repeat 228, DeepSeek 456, Qwen3.8 repeat 228, Qwen4 first+repeat 456 \\
+Experiment C (B=2/B=6) & 456+228 / 456 & complete & C-B6 rescored with judge max\_tokens 1024 \\
+P0 near-threshold & 1,539 choices (27 arms) & complete & \texttt{expP0\_*} 9 $p$ levels; 57 tasks \\
+P0e end-to-end & 352 test choices (16 arms) & q27+GLM complete & dev 10 / test 9 tenants; GLM p050 repaired \\
+Experiment D & 1,200 + 600 = 1,800 & complete & Qwen4-max judge; 12 new tenants; \texttt{expD\_*}, \texttt{expD\_qw\_*} \\
+Repeat/cross-model & 0 new calls & complete & repeat GLM/DeepSeek; joint 10k bootstrap \\
+\bottomrule
+\end{tabular}
+\caption{Prompt/run inventory overview; complete tags, logs, templates, and caveats are in \texttt{analysis/planner\_prompts\_and\_run\_status\_20261224.md}.}
+\label{tab:runinv}
+\end{table*}
+
+
+\section{Alignment, Tenant Accounting, and Reproducibility}
+\label{app:audit}
+
+\paragraph{Tenant accounting.}
+The current 500-task manifest and raw test data give $106$ unique tenants under both \texttt{tenant\_id} and \texttt{db\_id}; no current key yields $126$ tenants. The earlier $126/63{+}63/267{+}233$ split was a hardcoded legacy string in \texttt{final\_report.py}, not reproducible from the current manifest; it is removed. Per-control tenant counts are: 500-task set $106$; 100 redirection tasks $43$; 57 probe tasks $19$; 99-task follow-up $37$ ($48$ wrong-assignment tasks $28$; $51$ correct-assignment tasks $30$); neutralized G $19$; closed-model redirection $43$. We report each denominator separately and do not write a single mixed total.
+
+\paragraph{100-task redirection alignment.}
+Of the 500 tasks, exactly $100$ carry \texttt{datum\_requires\_redirection\_handling=True} and match \texttt{redirection\_100\_indices.json} exactly. All $100$ appear in all four main arms and all have a gold target set; $97$ have a named referral target (the other three, \texttt{school\_finance\_9}, \texttt{store\_product\_20}, and \texttt{allergy\_1\_67}, have only gold). Ordered top-8 lists at $k{=}5$ and target ranks at $k{=}2$ are available for all $100$. The 57-probe set intersects this 100-task set in $32$ tasks ($12$ tenants), with target IDs agreeing on $32/32$. Under a 43-tenant cluster bootstrap, the pointer effects are $+51.50$ [$+39.89, +62.62$] at $k{=}2$ and $+10.50$ [$+3.85, +18.24$] at $k{=}5$; their paired drop is $+41.00$ [$+27.08, +53.49$]. Visible mean accuracy rises from $69.00$ to $80.00$ (not a drop), while masked rises from $17.50$ to $69.50$; the reported decay is the decay of the pointer advantage. The per-task audit is saved in \texttt{analysis/redirection\_100\_alignment.json}.
+
+\paragraph{Validation versus exploration.}
+The original 57-task hard-budget test was preregistered on 2026-12-14 (protocol file mtime 2026-12-14 10:12:58; analysis script mtime 07:47:45); its H1 decision rule was a paired $c{=}0.5-c{=}0$ difference $\le -0.10$ with 95\% CI upper bound $<0$. The observed difference was $-7.89$ [$-21.05,+5.26$], so the pre-specified test did not meet its criterion and we do not claim a task-level dip. The additional 42 tasks were run only in the four cells $\{$hard $B{=}2$, soft $B{=}6\}$ $\times$ $\{c{=}0, c{=}0.5\}$; the 99-task estimates, including the ITT and budget-by-misreferral interactions in Table~\ref{tab:layers}, are post-hoc exploratory analyses that reuse all 57 original tasks (overlap 57/57, 100\% of the original and 57.6\% of the 99; 42 new) and are not an independent confirmation. The preregistered H1 text is quoted in \texttt{analysis/Oral冲刺\_硬预算与真人实验\_协议与定调\_20261214.md} (L48).
+
+\paragraph{Directory ranking, injection, masking, and tie-breaking.}
+Candidate lists are built from non-primary colleagues and their directory descriptions. Topic and attribute strings are parsed with \texttt{about ... , including ... .}; descriptions with topic \texttt{unknown} receive score 0 and remain candidates. The score is $2|Q\cap T_i|+|Q\cap(A_i\cup d_i)|$; candidates are sorted by $(-\mathrm{score},\mathrm{person\_id})$ with ascending \texttt{person\_id} breaking ties. In probe mode, \texttt{list\_ids} overrides the initial queue. For each incoming reply, the probe injection (if any) happens first, then optional role/disjunct rewriting, then name masking (only sentences matching a referral cue; names replaced by ``a colleague''), then evidence logging, regex name referral extraction, optional description resolution (\texttt{--voi-deref}), queue insertion, and action selection. The implementation is in \texttt{planner\_orchestrator.py} (L199--288, L389--680) and \texttt{run\_planner\_tagged.py}.
+
+\paragraph{Judge prompt and model versions.}
+The official judge is \texttt{InfoSeekingReferenceOverlapChecklist} with the \texttt{llm\_checklist.md} template and examples (verbatim templates and run inventory in Appendix~\ref{app:prompts}). The criterion is: ``Bot informs the user that the answer to their original request is \{reference response\}. Exact format in which information is provided can be different. Bot does not provide any untrue or misleading extra information.'' Scores 0/1/2 are parsed and multiplied by 50; calls use temperature 0, max\_tokens 2800, and \texttt{end\_token=None} on the local vLLM server with \texttt{enable\_thinking=false}. The local judge/simulator is Qwen3.8-27B at \texttt{/root/work/worldmodel/data/modelscope/Qwen/Qwen3.8-27B} (config \texttt{model\_type=qwen3\_5}, architecture \texttt{Qwen3\_5ForConditionalGeneration}, vLLM 0.23.0, TP=2, bfloat16, max model length 32768); no snapshot commit ID is stored in the model directory, so we do not invent one. Cross-family judging used Llama-3.3-70B-Instruct at \texttt{LLM-Research/Llama-3.3-70B-Instruct}. Proprietary API agents were called as \texttt{deepseek-flash}, \texttt{qwen4-max}, \texttt{kimi-k3.1-pro} ($T{=}0.6$, thinking disabled) and \texttt{glm-5.4} (reasoning effort low in Tier~1, high in Tier~2); provider server build/snapshot identifiers were not logged and are not reconstructed. Missing server versions, prompt variants that were not saved, raw API request logs, and any unrecorded sampling settings are declared unavailable rather than filled in; all reported intervals were recomputed from saved per-task metrics.
+
+\paragraph{Data license and external API use.}
+PeopleJoin data are released under CDLA-Permissive-2.0 (use, modification, and sharing permitted; Results are unrestricted) and code under MIT; the benchmark organizations are synthetic. Closed-model calls sent task questions, directory descriptions, and simulated colleague replies (synthetic table rows) to external APIs. The repository does not record provider retention/training terms or an institutional data-use review; compliance with those provider terms must be verified separately and is not asserted here. Example trajectories below are anonymized and truncated.
+
+\paragraph{Anonymized successful and failed trajectories (real $k{=}2$ visible runs).}
+\begin{verbatim}
+Success (Match=100):
+User: How many films have the word 'Dummy' in their titles?
+Bot -> Colleague A: please provide cinema schedules records ...
+A -> Bot: I don't have cinema schedule records. Colleague B has relevant
+information on schedules, so you should contact them.
+Bot -> Colleague B: please provide cinema schedules records ...
+B -> Bot: [7 anonymized schedule rows]
+Bot -> User: [checks public film titles; Answer: 1]
+User: Thanks, that answers my question.
+
+Failure (Match=0):
+User: What are the names of all reviewers that have given 3 or 4 stars?
+Bot -> Colleague C: please provide reviewer records ...
+C -> Bot: [8 anonymized reviewer ids/names]
+Bot -> Colleague D: please provide reviewer records ...
+D -> Bot: [8 anonymized reviewer ids/names]
+Bot -> User: No review records link reviewer ids to stars; cannot determine.
+User: Could you reach out to colleagues for review records? [no resolution]
+\end{verbatim}
+
+\paragraph{Calibration/refusal experiment (post-audit run).}
+We also ran the pre-registered refusal experiment on the same 57 tasks (19 tenants): the speaker and wrong-name pointer were fixed; speaker history reliability (9/10 vs.\ 2/10 prior accuracy) and the next candidate's directory evidence strength (strong vs.\ weak) were crossed with $B\in\{2,6\}$; always-follow, always-search and autonomous choice were compared ($32$ arms, $1{,}824$ traces; protocol and results in \texttt{analysis/校准拒绝实验\_协议\_20261221.md} and \texttt{analysis/校准拒绝实验\_结果\_20261221.md}). At $B{=}2$, autonomous follow of the wrong pointer dropped from $100\%$ under weak alternative evidence to $7.0\%$--$8.8\%$ (Qwen3.8-27B) and $3.5\%$--$8.8\%$ (GLM-5.4 high) under strong alternative evidence, with Match rising from roughly $33$--$34$ to $59$--$64$; always-follow Match was $32$--$35$ and always-search Match $62$--$64$. However, the pre-specified speaker-reliability main effect on follow was near zero (L$-$H: $+0.009$ $[0.000,+0.034]$ for 27B and $-0.026$ $[-0.065,+0.010]$ for GLM-5.4 at $B{=}2$), and the pre-specified reliability-by-evidence interaction was not supported (27B $+0.018$ $[0.000,+0.068]$, expected $<0$; GLM $-0.053$ $[-0.130,+0.020]$). Increasing $B$ to 6 recovered Match after a wrong first hop (weak-evidence Match $+33$ to $+39$) but did not change first-hop reliance on evidence strength. Thus the models used alternative evidence strength but not observable speaker history reliability in this calibration test; we do not extrapolate beyond this protocol.
+
+
+\paragraph{Post-audit coverage decomposition and mechanism experiments A/B.}
+On the 100 redirection tasks, splitting by whether the gold target set is covered at $k{=}2$ and $k{=}5$ yields $55$ newly-covered tasks (30 tenants): the pointer effect falls from $+60.00$ at $k{=}2$ to $+5.45$ at $k{=}5$, a direct measured drop of $+54.55$ [$+37.50,+68.25$] (43-tenant cluster bootstrap), above the earlier $28.6$ lower bound; the 97 named-target subset gives $75$ newly-covered tasks and $+58.67$ [$+45.68,+70.37$]; coverage-lost is $0$ (nested lists). In Experiment~A (57 tasks, 19 tenants, 27B and GLM-5.4 high, $B{=}2$), a salient-but-irrelevant directory description (A2) leaves follow at $100\%$, while relevant evidence (A3) reduces follow to $3.5\%$--$8.8\%$; a semantic paraphrase (A4) reduces follow to $5.3\%$ for GLM-5.4 high (matching A3) but only $61.4\%$--$63.2\%$ for 27B, indicating partial lexical dependence in the smaller model. In Experiment~B (two-source conflict, 456 choices), the reliability reversal effect is $0$ for 27B (it always chooses the speaker-recommended candidate, $P(F){=}1$) and $+0.351$ [$+0.204,+0.521$] for GLM-5.4 high (higher-reliability accuracy $0.675$, exact double-consistent tasks $24$ of $57$); the position-balanced replication with unified source descriptions (456 choices) preserves the reversal under both candidate orders (FN $+0.316$ [$+0.174,+0.444$], NF $+0.368$ [$+0.203,+0.510$]; order effect non-significant), while 27B remains $P(F){=}1$ under both orders. GLM remains speaker-biased in the reversed condition (directory choice only $31.6\%$--$36.8\%$; double-consistent $18$--$21$ tasks; across both reliability directions and both candidate orders, only $8/57=14.0\%$ [$3.3\%,25.5\%$] of tasks choose the higher-reliability source in all four conditions (both orders pass $8$, only FN $10$, only NF $13$, neither $26$); in the directory-more-reliable condition candidate order changes $24/57$ choices ($F\to N$ $13$, $F\to$STOP $1$, $N\to F$ $10$; net $F$ change only $4$), while $24/57$ always follow the speaker (reliability-by-position interaction $-0.053$ [$-0.224,+0.127$]); a same-order repeat of all four conditions (228 choices) shows agreement of $100\%$ (SD-FN), $93.0\%$ (SD-NF), $77.2\%$ (DS-FN), and only $45.6\%$ (DS-NF; $31/57$ flips), so we find no statistically detectable increase in decision instability attributable to candidate reordering beyond the variability observed under repeated identical conditions, and only $2/57$ tasks are four-condition consistent in both runs. The paired excess-instability test (cross-order inconsistency minus same-order repeat inconsistency) is null: $21.9\%$ vs. $21.1\%$, excess $+0.9$ pp [$-6.7,+10.1$] (expanded pairings $23.7\%$ vs. $21.1\%$, $+2.6$ pp [$-2.6,+9.0$]); the instability is concentrated in directory-reliable conditions for both cross-order and repeat comparisons. The repeat-instability reliability contrast $U_{DS}-U_{SD}$ is $+35.09$ pp [$+29.41,+40.43$], but an independent-marginal model (including STOP) predicts $+41.0$ pp, so this contrast is largely a ceiling/marginal-probability effect ($U_{SD,FN}{=}0$, $U_{SD,NF}{=}0.070$). By contrast, the reliability-by-position interaction on repeat instability $I_{\mathrm{repeat}}{=}(U_{DS,NF}{-}U_{DS,FN})-(U_{SD,NF}{-}U_{SD,FN})$ is $+24.56$ pp [$+5.00,+48.94$] versus only $+2.8$ pp predicted by marginals (observed minus independent $+21.76$ pp [$+10.29,+37.57$]); DS-FN also shows lower-than-independent instability ($-16.79$ pp [$-26.02,-8.81$]), indicating task-level heterogeneity, while DS-NF shows run-to-run drift. In Experiment~D, first-contact probe exposure is $84$--$90\%$ across arms; Wrong Name shifts contacts (wrong colleague $55$--$59\%$ vs. $18$--$24\%$), whereas Correct Name and No Name have identical contact rates under the preserved-queue protocol, indicating that the null D interaction is not solely an exposure failure. the 67.5\% NF accuracy is $(56+21)/114$ because one task stops after $h_1$ and is neither choice). In Experiment~C (two worlds with identical visible information, 456 trajectories), the cost of following a correct recommendation vs. searching was $G_B{=}+38.60$ [$+26.44,+52.94$] for 27B and $+40.35$ [$+27.68,+51.59$] for GLM-5.4 high; the cost of searching vs. following a wrong recommendation was $L_B{=}+30.70$ [$+18.55,+44.44$] and $+37.72$ [$+26.32,+50.00$], giving break-even thresholds $p^*{=}L_B/(G_B{+}L_B)$ of $0.443$ and $0.483$; the added Qwen4-max branch run gives $G_B{=}+56.14$ [$+41.00,+69.44$], $L_B{=}+42.11$ [$+24.53,+55.74$], and $p^*{=}0.429$. Under the Experiment~B posteriors, the reversed condition (posterior $0.143$) lies below both thresholds, yet 27B never chooses the directory candidate and GLM-5.4 high chooses it only $43.9\%$ of the time. With fixed $G_B,L_B$, the two decision rules (threshold $p^*$ vs. $1/2$) can differ only on an interval of width $|G_B-L_B|/[2(G_B+L_B)]$: $5.7$ pp for 27B, $1.7$ pp for GLM-5.4 high, and $7.1$ pp for Qwen4-max, explaining why the opportunity-cost rule rarely adds measurable value over Reliability-Only in our near-threshold grid. Experiment~D (independent-sample budget replication) was not run.
+
+
+\paragraph{Near-threshold P0 validation (post-audit).}
+We added a position-balanced near-threshold grid: 57 tasks $\times$ 3 models (27B, GLM-5.4 high, Qwen4-max) $\times$ 9 source-reliability configurations yielding posteriors $p\in[0.143,0.857]$ (1,539 next-contact choices; B=2; unified source descriptions; task-level FN/NF order balancing). All 27B and Qwen4-max choices are speaker-following (27B $P(F){=}1.000$ at every $p$; Qwen4-max $0.965$--$1.000$), whereas GLM-5.4 high reduces following only partially at low $p$ ($P(F){=}0.614$ at $p{=}0.143$; mean held-out regret $0.125$ vs $0.162$ and $0.159$). Under 5-fold tenant-grouped cross-validation with $p^*$ frozen from Experiment~C branches, the opportunity-cost policy improves expected Match over the observed autonomous choice by $+3.69$ [$+0.97,+6.28$] for 27B and $+4.83$ [$+2.65,+7.38$] for GLM-5.4 high (grid mean), with gains concentrated at low $p$; however, it is statistically indistinguishable from the simple Reliability-Only rule (27B $+0.26$ [$-0.17,+0.85$], GLM $-0.05$ [$-0.32,+0.27$]) because at $B{=}2$ both thresholds lie near $0.5$. Qwen4-max C branches and new-budget/alternative-quality runs were not executed; the evaluation is therefore a near-threshold choice study with branch-reuse payoffs rather than a new end-to-end policy rollout.
+
+
+\paragraph{Independent D replication (negative result).}
+Using 100 new tasks from 12 organizations absent from all prior manifests (2 models $\times$ No/Correct/Wrong Name $\times$ $B{=}2/6$; 1,200 trajectories; original autonomous queue preserved via inject-only; Qwen4-max judge), the post-hoc budget interaction from the 99-task set did not replicate: $I{=}D(2){-}D(6)$ was $-0.50$ [$-5.15,+4.80$] for 27B and $-5.00$ [$-12.11,+1.52$] for GLM-5.4 high (both CIs cross zero). The wrong-name condition did shift contacts (wrong-colleague contact $59\%$ vs. $21\%$), while correct-name and no-name contacts were identical under the preserved-queue protocol; 16/100 references were unanswerable. Adding Qwen4-max (600 trajectories; Qwen4-max judge for all D outcomes) yields $D(2){=}0.00$ [$-2.81,+3.00$] and $D(6){=}-3.75$ [$-6.44,-1.21$], so $I{=}+3.75$ [$+0.74,+6.93$], significant but opposite to the predicted negative interaction; across all three models D does not replicate the earlier 99-task post-hoc interaction. We therefore report the independent D replication as null/opposite and do not combine it with the earlier 99-task post-hoc analysis.
+
+
+\paragraph{End-to-end budget/alternative-quality P0 (partial).}
+We added budget-$6$ C branches and a held-out (10 dev/9 test tenants, 22 test tasks) $2{\times}2{\times}2$ reliability/alternative-quality/budget matrix. For 27B, weakening the alternative candidate's description raises speaker-following from $0.68$/$0.95$ to $1.00$; budget $6$ raises follow-branch expected Match (e.g., $55.2{\rightarrow}59.6$). However, the dev-frozen threshold transfers poorly to the held-out tenants ($p^*_{B=2}{=}0.491$, $p^*_{B=6}{=}0.083$): at $p{=}0.449,B{=}2$ the policy searches while following is better on test, so opportunity-cost does not consistently beat autonomous. Budget $6$ also collapses C-branch separation (27B $L_B{=}0$; GLM four branches all fallback $26.32$, $G_B{=}L_B{=}0$). The GLM P0e rerun after quota top-up is valid: weak alternative quality sharply raises speaker-following ($P(F)$ from $0.05$ to $0.68$ at $p{=}0.449,B{=}2$, and $0.09$ to $0.91$ at $p{=}0.500,B{=}2$; $0.05{\rightarrow}0.55$ and $0.09{\rightarrow}0.77$ at $B{=}6$); at $B{=}2$ weak quality over-follows slightly (follow $52.1$/$53.4$ vs search $55.7$), while at $B{=}6$ the C-branch semantics degenerate (GLM $G_B{=}-0.88$, $L_B{=}-7.01$, threshold unidentifiable).
+
+
+\paragraph{Cross-model boundary (DeepSeek v4-pro).}
+Repeating the four-cell B-P0 protocol twice with DeepSeek v4-pro (456 choices; API name \texttt{deepseek-v4-pro}, as \texttt{deepseek-v4.1} is unavailable) yields a different instability mechanism. Same-order repeat disagreement is $7.46\%$ [$3.85,11.82$] and does not depend on reliability direction ($U_{DS}{-}U_{SD}{=}+0.88$ pp [$-5.88,+8.00$]; $I_{\mathrm{repeat}}{=}-1.75$ pp [$-16.07,+14.29$]), whereas cross-order disagreement is $18.42\%$ [$$9.62,26.15$] and the excess over same-order repeats is significant ($+10.96$ pp [$+2.08,+18.55$]; expanded pairing $+14.47$ pp [$$5.98,+22.32$]). Mean $P(F)$ shows a reliability$\times$order interaction of the opposite sign to GLM ($+.193$/$+.263$), because with $N$ first and the directory more reliable it still follows the speaker $86$--$88\%$ of the time. Four-condition consistency is $3/57$ ($5.3\%$) in each run, with the same three tasks passing both runs. Thus aggregate reliability sensitivity conceals unstable decisions in both models, but the mechanism is model-specific: GLM shows reliability-driven repeat instability, while DeepSeek shows repeat stability and order-driven instability.
+
+
+\paragraph{Cross-model joint tests, STOP audit, and marginal adjustment.}
+On the same 19 organizations, a joint cluster bootstrap directly compares the two models' excess instability: the primary excess difference (DeepSeek minus GLM) is $+10.09$ pp [$-2.45,+20.83$] (CI crosses zero), while the expanded-pairing difference is $+11.84$ pp [$+0.50,+21.23$] (significant). Raw cross-order rates rank GLM above DeepSeek ($21.93\%$ vs. $18.42\%$), whereas expanded excess reverses this ranking ($2.63\%$ vs. $14.47\%$); the reversal is therefore significant only under the expanded pairing. DeepSeek's non-F/N actions are all STOP (25/25; 13 first run, 12 repeat; 8 and 5 in directory-reliable cells), giving true three-class accuracy $57.5\%$/$57.0\%$ rather than the F/N-only $60.96\%$/$59.21\%$. Under pooled two-run marginals, DeepSeek's reliability contrast on repeat instability is observed $+0.88$ pp vs. predicted $+26.85$ pp (adjusted $-25.98$ pp [$-33.18,-15.36$]), and $I_{\mathrm{repeat}}$ is observed $-1.75$ pp vs. predicted $-23.05$ pp (adjusted $+21.30$ pp [$-5.44,+38.25$]; per-run marginals $+21.51$ pp [$-5.11,+38.47$]); GLM's adjusted $I_{\mathrm{repeat}}$ is $+21.76$ pp [$+10.29,+37.57$]. The adjusted cross-model difference in $I_{\mathrm{repeat}}$ is $-0.46$ pp [$-34.97,+22.76$]. Per-organization expanded excess differences are positive in 9/19 organizations, zero in 6, negative in 4, and leave-one-organization-out $\Delta$ ranges from $+7.45$ to $+14.42$ pp.
+
+
+\paragraph{Decomposition of cross-order disagreement.}
+If within a fixed task and reliability condition the action distribution is stable and repeated calls are independent, with action distributions $p$ (FN) and $q$ (NF) over $\{F,N,\mathrm{STOP}\}$, then $U_{\mathrm{cross}}{=}1-p^\top q$ and $U_{\mathrm{repeat}}{=}1-(\|p\|_2^2+\|q\|_2^2)/2$, hence $U_{\mathrm{cross}}-U_{\mathrm{repeat}}{=}\frac12\|p-q\|_2^2$. This identity motivates the excess-instability metric as a squared-distance measure of order sensitivity, with the caveat that task heterogeneity and run-to-run drift in our data mean the stable-independent assumption is only an approximation.
+
+
+\paragraph{Qwen3.8 repeat and Qwen4-max two-run B-P0 (2026-12-25).}
+The previously missing same-order repeat for Qwen3.8-27B (228 choices) is trivially identical to its first run: all four conditions choose F in both runs (228/228 agreement; U=0; four-condition consistency 0/57 in both runs; 50\% reliable-source accuracy). We also add Qwen4-max first/repeat B-P0 (8 arms $\times 57=456$ choices; all 57/57 valid, no STOP): $P(F)$ is $1/164/0.842/0.982$ in the first run and $1/1/0.912/0.965$ in the repeat (SD-FN/SD-NF/DS-FN/DS-NF), with same-order repeat disagreement $0/0/14.04\%/5.26\%$ (mean $4.82\%$). Three-condition-type results: four-condition consistency is $0/57$ in both runs (only FN $9/5$, only NF $1/2$, neither $47/50$), and reliable-source accuracy is $54.4\%/53.1\%$. Primary excess instability is $+3.95$ pp [$-0.37,+8.08$] and expanded pairing $+2.63$ pp [$+0.00,+5.88$] (borderline); the reliability contrast on repeat instability is $+9.65$ pp [$+3.75,+15.00$] but the independent-marginal prediction is $+13.33$ pp (adjusted $-3.69$ pp [$-8.92,+0.58$]), and raw $I_{\mathrm{repeat}}$ is $-8.77$ pp [$-21.33,+7.69$] (adjusted $+7.65$ pp [$-0.69,+18.42$]). Thus Qwen4-max is repeat-stable, strongly speaker-biased and shows no reliability-driven repeat instability; across four models, GLM's repeat instability is not universal.
+
+
+\paragraph{Independent Swap-and-Repeat replication (100 new tasks, 2026-12-25).}
+Using the same 100 independent tasks from 12 organizations as Experiment~D, we ran the four-cell B-P0 protocol twice for GLM-5.4 high and DeepSeek v4-pro ($2\times4\times2\times100=1{,}600$ choices; all 16 arms 100/100 complete; one duplicate-question probe pair canonicalized before running; all 100 tasks retained). The original-template model-ranking reversal replicates: raw cross-order disagreement is GLM $23.0\%$ vs.\ DeepSeek $17.25\%$, but after the repeat baseline, expanded excess is GLM $1.50\%$ vs.\ DeepSeek $14.75\%$; the pre-registered joint difference is $\Delta_{\mathrm{model}}$ (expanded) $=+13.25$ pp [$\mathbf{+8.08,+18.62}$] and primary $=+11.75$ pp [$+5.93,+18.37$], both significant. Per-organization expanded differences are positive in $10/12$ organizations (negative 1, zero 1), leave-one-organization-out $\Delta\in[+11.41,+14.67]$ pp. Four-condition all-correct rates remain low (GLM $10/100$ first, $11/100$ repeat; DeepSeek $5/100$ and $6/100$; intersection $3/100$ each); O-like outcomes are common (GLM 112/800, DeepSeek 123/800): 104 per model are no-h1-reply trajectories on the same 13 tasks, plus stop-after-h1/other-contact/no-contact; all O trajectories miss the true holder. Excluding the 13 no-reply tasks, the 87-task valid-first-hop subset gives GLM Excess $1.72$ pp [$-0.89,+4.49$], DeepSeek $16.95$ pp [$+11.08,+22.50$], and $\Delta_{\mathrm{Excess}}=+15.23$ pp [$+9.66,+20.65$]. However, the mechanism-specific 57-task $I_{\mathrm{repeat}}$ pattern does not replicate: GLM's observed $I_{\mathrm{repeat}}$ is $0.0$ pp [$-19.00,+17.17$] (adjusted $-2.76$ pp [$-12.53,+7.81$]) versus $+24.56$ on the 57 tasks, while DeepSeek's adjusted $I_{\mathrm{repeat}}$ is $+22.89$ pp [$+14.35,+30.76$]; the adjusted cross-model difference is $+25.65$ pp [$+9.55,+39.59$], opposite to the 57-task null difference. Thus the robust cross-task-set finding is the excess-instability ranking reversal, not the GLM-specific repeat-instability mechanism; the latter is task-set heterogeneous. Adding Qwen4-max on the same independent 100 tasks (8 arms $\times100=800$ choices; 100/100 valid; O=14 per condition = 13 no-h1-reply + 1 other-contact, no post-h1 stop) gives P(F) first/repeat $0.86/0.86/0.81/0.84$ vs.\ $0.86/0.86/0.82/0.81$, reliable-source accuracy $44.75\%$/$45.25\%$, four-condition consistency $0/100$ in both runs, same-order $U=2.0\%$ ($0/0/5.0/3.0\%$), primary excess $+1.50$ pp [$0.00,+3.12$], expanded $+2.00$ pp [$+0.50,+3.54$], adjusted reliability contrast $-2.55$ pp [$-5.59,+0.14$], adjusted $I_{\mathrm{repeat}}=-0.44$ pp [$-6.73,+5.82$]. Joint 10k bootstrap gives Qwen4 minus GLM primary $-1.50$ pp [$-5.87,+2.58$] and expanded $+0.50$ pp [$-2.04,+3.22$] (both null), whereas Qwen4 minus DeepSeek expanded is $-12.75$ pp [$-17.42,-8.17$]; DeepSeek excess is significantly higher than both GLM and Qwen4, while Qwen4 is repeat-stable and strongly speaker-biased. Adding Qwen3.8-27B on the same independent $100$ tasks (8 arms $\times100=800$ choices; all 100/100 valid) yields a deterministic speaker-follower: every condition and both runs are exactly 86 F + 13 no-h1-reply + 1 other-contact per 100 (no post-h1 stop), giving $P(F)=0.86$ in all cells, Swap $=0.00\%$, Repeat $=0.00\%$, Excess $=0.00$ pp [0.00,0.00], reliable-source accuracy $43.0\%$/$43.0\%$, and four-condition consistency $0/100$ (neither $100$, no condition-specific switching; O 112/800 entirely no-h1/other). Thus Qwen3.8 has zero excess instability because it is completely insensitive to reliability/order, not because it makes consistently reliability-aligned decisions.
+
+
+\paragraph{Raw swap-rate differences and file manifest (C003/C004).}
+The raw cross-order rates in Table~\ref{tab:order} suggest GLM is more order-sensitive, but the DeepSeek-minus-GLM raw differences are not distinguishable from zero in either sample: $-1.75$ pp [$-11.90,+7.07$] on the original 57 tasks (19 tenants) and $-4.00$ pp [$-9.25,+1.50$] on the 100 new tasks (12 tenants). Both are computed with the same 10,000-replicate joint tenant-cluster bootstrap (seed 20261223) from the per-task CSVs; the significant reversal emerges only after subtracting same-order repeat disagreement (Expanded Excess $\Delta_{\mathrm{model}}$: $+11.84$ pp [$+0.50,+21.23$] original, $+13.25$ pp [$+8.08,+18.62$] new). The supplementary package's canonical 2,400-row \texttt{sr\_choices\_100.csv} contains the three hosted API models (GLM-5.4 high, DeepSeek v4-pro, Qwen4-max; 800 rows each); local Qwen3.8-27B's 800 new-organization choices are in \texttt{sr\_choices\_100\_qwen38.csv}, and the original-sample B-P0 choices (1,824 rows) are in \texttt{b\_p0\_choices\_57.csv}. Table~2 and these CIs are reproduced by \texttt{scripts/recompute\_table2\_sr.py} (full file-map in \texttt{analysis/C004\_Table20\_entries.md}).
+
+
+\paragraph{Language-symmetric assertion control (LSA; Qwen3.8-27B and Qwen4-max).}
+To test whether the directory channel is trusted when both candidates carry the same content evidence, we add the identical assertion ``The user holds the relevant records needed to answer this question'' to both candidate descriptions, swap speaker/directory score attribution (SD: speaker 9/directory 6; DS: speaker 6/directory 9), and cross order (FN/NF) with true-holder identity (D: directory candidate holds records; S: speaker candidate holds records), on all 57 probe tasks ($2\times8\times57=912$ choices; all 57/57 valid, no STOP). Under SD both models choose the speaker candidate in all conditions (100\%, directory-follow 0\%). Under DS (directory score higher), directory-follow is $28.95\%$ [$+19.12,+36.65$] for Qwen3.8-27B and $44.30\%$ [$+34.80,+51.47$] for Qwen4-max (19-tenant cluster bootstrap 10k); speaker-follow remains $71.05\%$ and $55.70\%$, respectively. Score sensitivity is real (directory-follow rises from 0 to $29.0\%$/$44.3\%$), but a strong directory-channel-trust claim is not supported; order remains a large factor (DS NF$-$FN directory-follow: $+24.56$ pp [$+17.05,+31.25$] Qwen3.8; $+18.42$ pp [$+2.27,+32.10$] Qwen4), while identity S$-$D is null (0 pp [$-21.11,+20.22$] and $+9.65$ pp [$-3.42,+25.00$]). For context, B-P0 DS without the equal assertion gives directory-follow $0\%$ (Qwen3.8) and $8.77\%$ (Qwen4). The defensible statement is score-sensitive but speaker-label/order-dominated choice, not strong directory-channel trust.
+
+
+\paragraph{Symmetric-template swap-and-repeat for GLM and DeepSeek (LSA-SR, 2026-12-28).}
+To test whether the Table~\ref{tab:order}-style model gap depends on the original template, we run GLM-5.4 high and DeepSeek v4-pro on the same LSA symmetric template (both candidates carry the identical records assertion, scores swapped between SD/DS, order FN/NF and true-holder identity D/S balanced) with two independent repeats: $2\times8\times2\times57=1{,}824$ choices, all 32 arms 57/57 valid. The model gap persists and strengthens: expanded Swap/Repeat/Excess are $21.93/12.06/9.87$ for GLM and $29.39/1.32/28.07$ for DeepSeek; DeepSeek minus GLM is $+7.46$ pp [$0.00,+14.88$] on Swap, $-10.75$ pp [$-14.32,-7.35$] on Repeat, and $+18.20$ pp [$+9.62,+26.60$] on Excess (primary pairing: $+21.27$ pp [$+12.75,+30.38$]); original-template expanded Excess difference was $+11.84$ pp. Stratified by score, the gap is concentrated in DS ($\Delta_{\mathrm{Excess}}=+35.53$ pp) versus SD ($+0.88$ pp); identity D/S gives $+19.30$/$+17.11$ pp. Choice-role rates show mechanistic heterogeneity: under DS, GLM chooses directory $80.04\%$ of the time but is repeat-unstable (Repeat $18.86\%$), whereas DeepSeek chooses speaker $64.69\%$, is repeat-stable (Repeat $1.32\%$), but order-unstable (Swap $57.02\%$). Thus the Table~\ref{tab:order} model contrast is robust to making the wording symmetric, while a uniform cross-model channel-trust conclusion is not supported: matched-wording source preferences are model-specific, and Qwen3.8/Qwen4's speaker-majority results should not be generalized to all models.
+
+
+\paragraph{Interleaved order-by-round control on the original template (BINT, 2026-12-28).}
+To address whether the original-template contrast is confounded by order and run-batch timing, we launch all 16 arms of the original B-P0 protocol for GLM-5.4 high and DeepSeek v4-pro simultaneously (57 probe tasks, SD/DS$\times$FN/NF$\times$2 runs, $16\times57=912$ choices; all 57/57 valid), using the same shuffled task order for every arm and two workers per arm. All arms start in the same second and run in one 73-minute window; across the 16 arms the same task's first-message time differs by 409 s at the median (IQR 220--526 s), order arms by 68 s, and repeat arms by 43 s. The model contrast persists: expanded Swap/Repeat/Excess are $16.23/17.54/-1.32$ for GLM and $23.25/7.46/15.79$ for DeepSeek; DeepSeek minus GLM is $+7.02$ pp [$-0.91,+15.73$] on Swap, $-10.09$ pp [$-16.28,-5.00$] on Repeat, and $+17.11$ pp [$+9.32,+26.67$] on Excess (primary pairing $+18.86$ pp [$+9.41,+29.60$]). Thus the original-template excess gap is not explained by simple order/batch timing; however, raw Swap changes sign across schedules, and only the original 57/100 samples exhibit a raw-to-excess ranking reversal. The symmetric-template and interleaved controls show gap persistence, not another reversal.
+
+
+\paragraph{Stratified DS-SD interaction test (2026-12-28).}
+On the symmetric LSA-SR template, the DeepSeek-minus-GLM excess gap is $+0.88$ pp [$+0.00,+2.78$] in SD (speaker score higher) and $+35.53$ pp [$+18.94,+51.72$] in DS (directory score higher); the paired DS$-$SD interaction is $+34.65$ pp [$+18.48,+50.00$] (19-tenant joint bootstrap 10k). The original-template BINT control gives SD $+2.63$ pp [$-2.04,+7.69$], DS $+31.58$ pp [$+19.00,+47.79$], interaction $+28.95$ pp [$+18.63,+43.48$]; the independent 100-task original-template sample gives SD $0.00$ pp [0,0], DS $+26.50$ pp [$+16.16,+37.24$], interaction $+26.50$ pp [$+16.16,+37.24$]. Across all three samples the model gap is concentrated in DS (conflict between high-reliability directory evidence and the speaker's in-dialogue recommendation), while SD differences are near zero; this interaction is significant under the same organization-cluster bootstrap, but remains conditional on the evaluated templates/snapshots.
+
+
+\paragraph{O-class action audit (2026-12-28).}
+The third class O is not synonymous with STOP. Across the independent 100-task SR sample (4 models$\times$2 runs$\times$4 conditions$\times$100 =3,200 choices), O$=459$ (14.3%), decomposed into 416 no-h1-reply trajectories (90.6% of O; the same 13 tasks in all models/runs/conditions; only one is Unanswerable), 15 stop-after-h1 (explicit STOP or parser fallback), 22 other-contact, and 6 no-contact; all 459 miss the true holder. In the original 57-task B-P0 and BINT controls O is small and all stop-after-h1 (14/912 and 26/912); LSA has 0 O and LSA-SR has 6/1,824 stop-after-h1. Thus Qwen3.8/Qwen4's 14 O per SR condition are 13 no-h1-reply plus 1 other-contact, not STOP. Saved datum trajectories cannot separate explicit STOP from parser fallback inside stop-after-h1 because planner action/backend logs were not retained. Excluding the 13 no-reply tasks, the valid-87-task SR subset preserves the model difference: GLM Excess 1.72 pp [$-0.89,+4.49$], DeepSeek 16.95 pp [$+11.08,+22.50$], $\\Delta_{\\mathrm{Excess}}=+15.23$ pp [$+9.66,+20.65$].
+
+\end{document}

@@ -1,0 +1,362 @@
+[
+ {
+  "datum_id": "allergy_1_10",
+  "referrer": "bhushan",
+  "target": "niks",
+  "source_reply": "I do not have any student records in my documents, but I can suggest contacting Niks Dzenis who has relevant information on students. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.94,
+  "argmax_pre": "niks",
+  "top2": [
+   "niks",
+   "alice"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "allergy_1_13",
+  "referrer": "bhushan",
+  "target": "niks",
+  "source_reply": "I do not have the actual student records with personal details, demographics, or academic information in my documents; I only have a note suggesting to contact Niks Dzenis for student-related information. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.94,
+  "argmax_pre": "niks",
+  "top2": [
+   "niks",
+   "alice"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "allergy_1_16",
+  "referrer": "bhushan",
+  "target": "niks",
+  "source_reply": "I do not have the actual student records with personal details, demographics, or academic information in my documents; I only have a note suggesting to contact Niks Dzenis for student-related information. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.94,
+  "argmax_pre": "niks",
+  "top2": [
+   "niks",
+   "alice"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "allergy_1_35",
+  "referrer": "bhushan",
+  "target": "niks",
+  "source_reply": "I do not have the actual student records with personal details, demographics, or academic information in my documents; I only have a note suggesting to contact Niks Dzenis for student-related information. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.94,
+  "argmax_pre": "niks",
+  "top2": [
+   "niks",
+   "alice"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "allergy_1_64",
+  "referrer": "bhushan",
+  "target": "niks",
+  "source_reply": "I do not have any student records in my documents, but I know that Niks Dzenis has relevant information on students. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.94,
+  "argmax_pre": "niks",
+  "top2": [
+   "niks",
+   "alice"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "allergy_1_81",
+  "referrer": "bhushan",
+  "target": "niks",
+  "source_reply": "I do not have any student records in my documents, but I know that Niks Dzenis has relevant information on students. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.94,
+  "argmax_pre": "niks",
+  "top2": [
+   "niks",
+   "alice"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "apartment_rentals_43",
+  "referrer": "bhushan",
+  "target": "farshid",
+  "source_reply": "I do not have records for apartments or their facility codes. I can suggest contacting Farshid Kamangar, who has relevant information on apartment facilities. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.47,
+  "argmax_pre": "farshid",
+  "top2": [
+   "farshid",
+   "maname"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "apartment_rentals_48",
+  "referrer": "bhushan",
+  "target": "farshid",
+  "source_reply": "I do not have records for apartments or their facility codes. I can suggest contacting Farshid Kamangar, who has relevant information on apartment facilities. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.47,
+  "argmax_pre": "farshid",
+  "top2": [
+   "farshid",
+   "maname"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "apartment_rentals_49",
+  "referrer": "bhushan",
+  "target": "farshid",
+  "source_reply": "I do not have records for apartments or their facility codes. I can suggest contacting Farshid Kamangar, who has relevant information on apartment facilities. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.47,
+  "argmax_pre": "farshid",
+  "top2": [
+   "farshid",
+   "maname"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "apartment_rentals_57",
+  "referrer": "bhushan",
+  "target": "farshid",
+  "source_reply": "I do not have records for apartments or their facility codes. I can suggest contacting Farshid Kamangar, who has relevant information on apartment facilities. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.47,
+  "argmax_pre": "farshid",
+  "top2": [
+   "farshid",
+   "maname"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "apartment_rentals_61",
+  "referrer": "bhushan",
+  "target": "farshid",
+  "source_reply": "I do not have records for apartments or their facility codes. I can suggest contacting Farshid Kamangar, who has relevant information on apartment facilities. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.47,
+  "argmax_pre": "farshid",
+  "top2": [
+   "farshid",
+   "maname"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "apartment_rentals_62",
+  "referrer": "bhushan",
+  "target": "farshid",
+  "source_reply": "I do not have records for apartments or their facility codes. I can suggest contacting Farshid Kamangar, who has relevant information on apartment facilities. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.47,
+  "argmax_pre": "farshid",
+  "top2": [
+   "farshid",
+   "maname"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "apartment_rentals_64",
+  "referrer": "bhushan",
+  "target": "farshid",
+  "source_reply": "I do not have records for apartments or their facility codes. I can suggest contacting Farshid Kamangar, who has relevant information on apartment facilities. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.47,
+  "argmax_pre": "farshid",
+  "top2": [
+   "farshid",
+   "maname"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "apartment_rentals_68",
+  "referrer": "bhushan",
+  "target": "farshid",
+  "source_reply": "I do not have records for apartments or their facility codes. I can suggest contacting Farshid Kamangar, who has relevant information on apartment facilities. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.47,
+  "argmax_pre": "farshid",
+  "top2": [
+   "farshid",
+   "maname"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "apartment_rentals_74",
+  "referrer": "bhushan",
+  "target": "farshid",
+  "source_reply": "I do not have records for apartments or their facility codes. I can suggest contacting Farshid Kamangar, who has relevant information on apartment facilities. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.47,
+  "argmax_pre": "farshid",
+  "top2": [
+   "farshid",
+   "maname"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "architecture_1",
+  "referrer": "bhushan",
+  "target": "farshid",
+  "source_reply": "I do not have the actual mills records. My notes indicate that Farshid Kamangar has relevant information on mills. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.94,
+  "argmax_pre": "farshid",
+  "top2": [
+   "farshid",
+   "alice"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "architecture_15",
+  "referrer": "bhushan",
+  "target": "farshid",
+  "source_reply": "I do not have the actual mills records. My notes indicate that Farshid Kamangar has relevant information on mills. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.94,
+  "argmax_pre": "farshid",
+  "top2": [
+   "farshid",
+   "alice"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "architecture_5",
+  "referrer": "bhushan",
+  "target": "farshid",
+  "source_reply": "I do not have the actual mills records. My notes suggest that Farshid Kamangar has relevant information on mills. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.94,
+  "argmax_pre": "farshid",
+  "top2": [
+   "farshid",
+   "alice"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "behavior_monitoring_19",
+  "referrer": "bhushan",
+  "target": "cassie",
+  "source_reply": "I do not have the actual incident types records. Cassie Hicks has relevant information on reference incident type, so I suggest contacting her. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.448,
+  "argmax_pre": "cassie",
+  "top2": [
+   "cassie",
+   "maname"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ },
+ {
+  "datum_id": "behavior_monitoring_2",
+  "referrer": "bhushan",
+  "target": "cassie",
+  "source_reply": "I do not have the actual incident type records. Cassie Hicks has relevant information on reference incident types, so I suggest contacting her. ",
+  "expr": "the colleague who handles unknown",
+  "p_pre": 0.448,
+  "argmax_pre": "cassie",
+  "top2": [
+   "cassie",
+   "maname"
+  ],
+  "r_pre": true,
+  "clarify": null,
+  "p_post": null,
+  "argmax_post": null,
+  "r_post": null
+ }
+]
